@@ -1,0 +1,26 @@
+#pragma once
+namespace eastl { class pair_SP__cSPCreatureAnimal___const_cSPVector4_; }
+namespace eastl { class rbtree_node_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4___; }
+#include "eastl/pair_SP__cSPCreatureAnimal___const_cSPVector4_.h"
+#include "eastl/rbtree_node_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4___.h"
+// Generated from App1.pdb TPI stream - type_index=0x2d397, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____
+    {
+    public:
+        eastl::rbtree_node_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4___ * mpNode;  // 0x0
+        rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____(const eastl::rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____ *);
+        rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____(const eastl::rbtree_node_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4___ *);
+        rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____();
+        eastl::pair_SP__cSPCreatureAnimal___const_cSPVector4_ * operator*();
+        eastl::pair_SP__cSPCreatureAnimal___const_cSPVector4_ * operator->();
+        eastl::rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____ operator++(int);
+        eastl::rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____ * operator++();
+        eastl::rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____ operator--(int);
+        eastl::rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____ * operator--();
+    };
+
+    static_assert(sizeof(rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____) == 0x4, "eastl::rbtree_iterator_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4____ size mismatch vs pre-release PDB");
+}

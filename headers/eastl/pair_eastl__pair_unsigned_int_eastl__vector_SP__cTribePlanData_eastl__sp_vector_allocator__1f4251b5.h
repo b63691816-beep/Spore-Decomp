@@ -1,0 +1,20 @@
+#pragma once
+namespace eastl { class pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator___; }
+#include "eastl/pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator___.h"
+#include "eastl/vector_SP__cTribePlanData_eastl__sp_vector_allocator_.h"
+// Generated from App1.pdb TPI stream - type_index=0x2881a, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class pair_eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______
+    {
+    public:
+        eastl::pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator___ * first;  // 0x0
+        eastl::pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator___ * second;  // 0x4
+        pair_eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______(const eastl::pair_eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______ *);
+        pair_eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______(eastl::pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator___ * *, eastl::pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator___ * *);
+        pair_eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______();
+    };
+
+    static_assert(sizeof(pair_eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______) == 0x8, "eastl::pair_eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______eastl__pair_unsigned_int_eastl__vector_SP__cTribePlanData_eastl__sp_vector_allocator______ size mismatch vs pre-release PDB");
+}

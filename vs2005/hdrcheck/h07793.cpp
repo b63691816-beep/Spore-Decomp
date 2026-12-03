@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__AutoRefCount_SP__cCombatant__EA__AutoRefCount_SP__cCombatant__bool_.h
+#include "eastl/binary_function_EA__AutoRefCount_SP__cCombatant__EA__AutoRefCount_SP__cCombatant__bool_.h"

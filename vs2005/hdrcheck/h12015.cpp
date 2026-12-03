@@ -1,0 +1,2 @@
+// eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__enum_SP__cSPBadgeManager__eBadgeStatu_aa339b60.h
+#include "eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__enum_SP__cSPBadgeManager__eBadgeStatu_aa339b60.h"

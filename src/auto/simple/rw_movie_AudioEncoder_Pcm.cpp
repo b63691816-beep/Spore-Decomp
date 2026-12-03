@@ -1,0 +1,14 @@
+#include "compat.h"
+#include "rw/movie/AudioEncoder_Pcm.h"
+// rw_movie_AudioEncoder_Pcm_SetSamplesPerSecond @0x18 (App1_named.c:2998534, offset+name verified vs header)
+void rw::movie::AudioEncoder_Pcm::SetSamplesPerSecond(unsigned int value)
+{
+    mSamplesPerSecond = value;
+}
+
+// rw_movie_AudioEncoder_Pcm_SetNumChannels @0x1c (App1_named.c:2998543, offset+name verified vs header)
+void rw::movie::AudioEncoder_Pcm::SetNumChannels(unsigned int value)
+{
+    mNumChannels = value;
+}
+

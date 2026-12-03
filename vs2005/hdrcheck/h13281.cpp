@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_unsigned_int_const__EA__Audio__IEmitter______cdecl___void____.h
+#include "eastl/use_first_eastl__pair_unsigned_int_const__EA__Audio__IEmitter______cdecl___void____.h"

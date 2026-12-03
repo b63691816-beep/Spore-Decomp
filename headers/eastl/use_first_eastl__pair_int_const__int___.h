@@ -1,0 +1,15 @@
+#pragma once
+namespace eastl { class pair_int_const__int_; }
+#include "eastl/pair_int_const__int_.h"
+// Generated from App1.pdb TPI stream - type_index=0x24ee7, size=0x1
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class use_first_eastl__pair_int_const__int___
+    {
+    public:
+        const int * operator()(const eastl::pair_int_const__int_ *);
+    };
+
+    static_assert(sizeof(use_first_eastl__pair_int_const__int___) == 0x1, "eastl::use_first_eastl__pair_int_const__int___ size mismatch vs pre-release PDB");
+}

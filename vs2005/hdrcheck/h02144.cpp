@@ -1,0 +1,2 @@
+// EA/Text/Lexer/MatchExpression_EA__Text__Lexer__Alternative_EA__Text__Lexer__Character_10__EA__Text__Lexe_46c5f1e4.h
+#include "EA/Text/Lexer/MatchExpression_EA__Text__Lexer__Alternative_EA__Text__Lexer__Character_10__EA__Text__Lexe_46c5f1e4.h"

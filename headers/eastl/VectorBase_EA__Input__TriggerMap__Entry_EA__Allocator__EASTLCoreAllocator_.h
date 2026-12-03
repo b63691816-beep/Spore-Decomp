@@ -1,0 +1,42 @@
+#pragma once
+#include "EA/Input/TriggerMap_Entry.h"
+#include "EA/Allocator/EASTLCoreAllocator.h"
+// Generated from App1.pdb TPI stream - type_index=0x13e32, size=0x18
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace EA {
+    namespace Allocator {
+        class EASTLCoreAllocator;
+    }
+}
+
+namespace eastl {
+    class VectorBase_EA__Input__TriggerMap__Entry_EA__Allocator__EASTLCoreAllocator_
+    {
+    public:
+        static const unsigned int kAlignment;  // static const/member (value not captured)
+        static const unsigned int kAlignmentOffset;  // static const/member (value not captured)
+        static const unsigned int npos;  // static const/member (value not captured)
+        static const unsigned int kMaxSize;  // static const/member (value not captured)
+    protected:
+        EA::Input::TriggerMap_Entry * mpBegin;  // 0x0
+        EA::Input::TriggerMap_Entry * mpEnd;  // 0x4
+        EA::Input::TriggerMap_Entry * mpCapacity;  // 0x8
+        EA::Allocator::EASTLCoreAllocator mAllocator;  // 0xc
+    public:
+        VectorBase_EA__Input__TriggerMap__Entry_EA__Allocator__EASTLCoreAllocator_(const eastl::VectorBase_EA__Input__TriggerMap__Entry_EA__Allocator__EASTLCoreAllocator_ *);
+        VectorBase_EA__Input__TriggerMap__Entry_EA__Allocator__EASTLCoreAllocator_(unsigned int, const EA::Allocator::EASTLCoreAllocator *);
+        VectorBase_EA__Input__TriggerMap__Entry_EA__Allocator__EASTLCoreAllocator_(const EA::Allocator::EASTLCoreAllocator *);
+        ~VectorBase_EA__Input__TriggerMap__Entry_EA__Allocator__EASTLCoreAllocator_();
+        EA::Allocator::EASTLCoreAllocator * get_allocator();
+        void set_allocator(const EA::Allocator::EASTLCoreAllocator *);
+    protected:
+        EA::Input::TriggerMap_Entry * DoAllocate(unsigned int);
+        void DoFree(EA::Input::TriggerMap_Entry *, unsigned int);
+        unsigned int GetNewCapacity(unsigned int);
+    public:
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(VectorBase_EA__Input__TriggerMap__Entry_EA__Allocator__EASTLCoreAllocator_) == 0x18, "eastl::VectorBase_EA__Input__TriggerMap__Entry_EA__Allocator__EASTLCoreAllocator_ size mismatch vs pre-release PDB");
+}

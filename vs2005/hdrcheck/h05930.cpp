@@ -1,0 +1,2 @@
+// SP/cUnion_SP__cUnionType5_SP__cGraphicsResourceFactory__cArenaLoadState_SP__cGraphicsResource_ed13b1e1.h
+#include "SP/cUnion_SP__cUnionType5_SP__cGraphicsResourceFactory__cArenaLoadState_SP__cGraphicsResource_ed13b1e1.h"

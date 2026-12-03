@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_eastl__pair_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_c_cfd9170b.h
+#include "eastl/use_first_eastl__pair_eastl__pair_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_c_cfd9170b.h"

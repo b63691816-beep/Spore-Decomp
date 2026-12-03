@@ -1,0 +1,2 @@
+// rw/SharedResource_rw__FixedVector_rw__BasicFixedString_char__rw__MemoryDumpTraits_rw__BasicFi_5c4e7f92.h
+#include "rw/SharedResource_rw__FixedVector_rw__BasicFixedString_char__rw__MemoryDumpTraits_rw__BasicFi_5c4e7f92.h"

@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_unsigned_int_const__EA__AutoRefCount_nSPCreatureAnim__latest_version_c7c02e43.h
+#include "eastl/use_first_eastl__pair_unsigned_int_const__EA__AutoRefCount_nSPCreatureAnim__latest_version_c7c02e43.h"

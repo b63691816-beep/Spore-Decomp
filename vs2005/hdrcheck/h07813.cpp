@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__ResourceMan__PFHoleTable__HoleRecord_EA__ResourceMan__PFHoleTable__Hol_80e300a8.h
+#include "eastl/binary_function_EA__ResourceMan__PFHoleTable__HoleRecord_EA__ResourceMan__PFHoleTable__Hol_80e300a8.h"

@@ -1,0 +1,2 @@
+// eastl/rbtree_node_eastl__pair_EA__ResourceMan__Key_const__SP__cSPArchetypesDebugWindow__cSpecies_92efffed.h
+#include "eastl/rbtree_node_eastl__pair_EA__ResourceMan__Key_const__SP__cSPArchetypesDebugWindow__cSpecies_92efffed.h"

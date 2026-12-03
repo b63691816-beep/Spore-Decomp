@@ -1,0 +1,14 @@
+#include "compat.h"
+#include "EA/UTFWin/IWindow.h"
+#include "SP/cSPUISearchBox.h"
+
+// SP_cSPUISearchBox_SetVisibility (SporeApp(V2).c:339902, name via by_body, retail body typed by App1.pdb layout)
+void SP::cSPUISearchBox::SetVisibility(bool8 visibility)
+{
+  mIsVisible = (char)visibility;
+  if (mWinParent.mpObject != 0) {
+    mWinParent.mpObject->SetFlag(1, visibility);
+  }
+  return;
+}
+

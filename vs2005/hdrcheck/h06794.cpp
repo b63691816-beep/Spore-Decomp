@@ -1,0 +1,2 @@
+// eastl/VectorBase_EA__AutoRefCount_EA__Audio__PrimitiveRegister__eastl__fixed_vector_allocator_4__04c6d534.h
+#include "eastl/VectorBase_EA__AutoRefCount_EA__Audio__PrimitiveRegister__eastl__fixed_vector_allocator_4__04c6d534.h"

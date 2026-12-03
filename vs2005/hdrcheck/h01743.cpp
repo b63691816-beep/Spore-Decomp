@@ -1,0 +1,2 @@
+// EA/RefCounted_EA__Messaging__IHandlerRC_EA__Thread__AtomicInt_int__0_.h
+#include "EA/RefCounted_EA__Messaging__IHandlerRC_EA__Thread__AtomicInt_int__0_.h"

@@ -1,0 +1,2 @@
+// eastl/hash_map_wchar_t_const___EA__AutoRefCount_EA__XHTML__Resource__IProtocolHandler__eastl__ha_28c6a23f.h
+#include "eastl/hash_map_wchar_t_const___EA__AutoRefCount_EA__XHTML__Resource__IProtocolHandler__eastl__ha_28c6a23f.h"

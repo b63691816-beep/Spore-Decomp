@@ -1,0 +1,2 @@
+// SP/cSPToolStrategy/RegisterToolClasses/__l108/cCOMFactory_SP_SimulatorcGenesisDeviceToolStrategy0.h
+#include "SP/cSPToolStrategy/RegisterToolClasses/__l108/cCOMFactory_SP_SimulatorcGenesisDeviceToolStrategy0.h"

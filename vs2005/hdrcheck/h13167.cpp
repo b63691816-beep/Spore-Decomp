@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_SP__cSpatialObject___const_SP__SPCreatureProxy_____.h
+#include "eastl/use_first_eastl__pair_SP__cSpatialObject___const_SP__SPCreatureProxy_____.h"

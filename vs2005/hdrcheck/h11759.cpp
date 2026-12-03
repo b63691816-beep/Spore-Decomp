@@ -1,0 +1,2 @@
+// eastl/pair_unsigned_int_const__eastl__vector_unsigned_int_EA__Allocator__EASTLCoreAllocator___.h
+#include "eastl/pair_unsigned_int_const__eastl__vector_unsigned_int_EA__Allocator__EASTLCoreAllocator___.h"

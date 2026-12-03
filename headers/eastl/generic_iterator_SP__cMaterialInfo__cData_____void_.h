@@ -1,0 +1,30 @@
+#pragma once
+#include "SP/cMaterialInfo_cData.h"
+// Generated from App1.pdb TPI stream - type_index=0x3820a, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class generic_iterator_SP__cMaterialInfo__cData_____void_
+    {
+    protected:
+        SP::cMaterialInfo_cData * * mIterator;  // 0x0
+    public:
+        generic_iterator_SP__cMaterialInfo__cData_____void_(const eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ *);
+        generic_iterator_SP__cMaterialInfo__cData_____void_(SP::cMaterialInfo_cData * * *);
+        generic_iterator_SP__cMaterialInfo__cData_____void_();
+        SP::cMaterialInfo_cData * * operator*();
+        SP::cMaterialInfo_cData * * operator->();
+        eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ operator++(int);
+        eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ * operator++();
+        eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ operator--(int);
+        eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ * operator--();
+        SP::cMaterialInfo_cData * * operator[](const int *);
+        eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ * operator+=(const int *);
+        eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ operator+(const int *);
+        eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ * operator-=(const int *);
+        eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ operator-(const int *);
+        SP::cMaterialInfo_cData * * * base();
+    };
+
+    static_assert(sizeof(generic_iterator_SP__cMaterialInfo__cData_____void_) == 0x4, "eastl::generic_iterator_SP__cMaterialInfo__cData_____void_ size mismatch vs pre-release PDB");
+}

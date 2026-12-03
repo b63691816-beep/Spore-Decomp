@@ -1,0 +1,29 @@
+{
+ "EA::IO::FileStream": {
+  "ctor": "FUN_00609790",
+  "retail_size": 176,
+  "pdb_size": 552,
+  "same": false,
+  "sizes": {
+   "176": 3
+  }
+ },
+ "EA::Internet::HTTPMultipartRelatedPostBodyStream": {
+  "ctor": "FUN_0060c510",
+  "retail_size": 72,
+  "pdb_size": 72,
+  "same": true,
+  "sizes": {
+   "72": 1
+  }
+ },
+ "EA::UTFWinControls::IWinGrid::CellFormat": {
+  "ctor": "FUN_00970190",
+  "retail_size": 48,
+  "pdb_size": 48,
+  "same": true,
+  "sizes": {
+   "48": 2
+  }
+ }
+}

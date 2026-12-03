@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__COM__IUnknown32___EA__COM__IUnknown32___bool_.h
+#include "eastl/binary_function_EA__COM__IUnknown32___EA__COM__IUnknown32___bool_.h"

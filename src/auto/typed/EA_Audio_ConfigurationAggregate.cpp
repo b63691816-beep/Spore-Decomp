@@ -1,0 +1,198 @@
+#include "compat.h"
+#include "EA/Audio/ConfigurationAggregate.h"
+#include "EA/Audio/IConfiguration.h"
+
+// EA_Audio_ConfigurationAggregate_IncludesConfiguration (SporeApp(V2).c:969674, name via by_body, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::IncludesConfiguration(unsigned int id)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->IncludesConfiguration(id), cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->IncludesConfiguration(id), cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// EA_Audio_ConfigurationAggregate_RemoveProperty (SporeApp(V2).c:969692, name via by_body, retail body typed by App1.pdb layout)
+void EA::Audio::ConfigurationAggregate::RemoveProperty(unsigned int id)
+{
+  if (mpPrimaryConfig.mpObject != 0) {
+    mpPrimaryConfig.mpObject->RemoveProperty(id);
+  }
+  if (mpSecondaryConfig.mpObject != 0) {
+    mpSecondaryConfig.mpObject->RemoveProperty(id);
+  }
+  return;
+}
+
+// EA_Audio_ConfigurationAggregate_HasProperty (SporeApp(V2).c:969706, name via by_body, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::HasProperty(unsigned int id)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->HasProperty(id), cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->HasProperty(id), cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// EA_Audio_ConfigurationAggregate_GetPropertyAsBool (SporeApp(V2).c:969760, name via by_body, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::GetPropertyAsBool(unsigned int id, bool8 * result)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->GetPropertyAsBool(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->GetPropertyAsBool(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// EA_Audio_ConfigurationAggregate_GetPropertyAsInt (SporeApp(V2).c:969778, name via by_body, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::GetPropertyAsInt(unsigned int id, int * result)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->GetPropertyAsInt(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->GetPropertyAsInt(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// EA_Audio_ConfigurationAggregate_GetPropertyAsUint32 (SporeApp(V2).c:969796, name via by_body, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::GetPropertyAsUint32(unsigned int id, unsigned int * result)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->GetPropertyAsUint32(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->GetPropertyAsUint32(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// EA_Audio_ConfigurationAggregate_GetPropertyAsFloat (SporeApp(V2).c:969814, name via by_body, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::GetPropertyAsFloat(unsigned int id, float * result)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->GetPropertyAsFloat(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->GetPropertyAsFloat(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// EA_Audio_ConfigurationAggregate_GetPropertyAsKey (SporeApp(V2).c:969832, name via by_body, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::GetPropertyAsKey(unsigned int id, EA::ResourceMan::Key * result)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->GetPropertyAsKey(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->GetPropertyAsKey(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// EA_Audio_ConfigurationAggregate_GetPropertyAsKeyInstance (SporeApp(V2).c:969850, name via by_body, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::GetPropertyAsKeyInstance(unsigned int id, unsigned int * result)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->GetPropertyAsKeyInstance(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->GetPropertyAsKeyInstance(id, result), cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// FUN_00a10d40 (SporeApp(V2).c:969904, name via vtable-strict, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::GetPropertyAsFloatArray(unsigned int id, int * numElts, float * * result)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->GetPropertyAsFloatArray(id, numElts, result),
+     cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->GetPropertyAsFloatArray(id, numElts, result),
+     cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// FUN_00a10da0 (SporeApp(V2).c:969925, name via vtable-strict, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::GetPropertyAsUint32Array(unsigned int id, unsigned int * numElts, unsigned int * * result)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->GetPropertyAsUint32Array(id, numElts, result),
+     cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->GetPropertyAsUint32Array(id, numElts, result),
+     cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+
+// FUN_00a10e00 (SporeApp(V2).c:969946, name via vtable-strict, retail body typed by App1.pdb layout)
+bool8 EA::Audio::ConfigurationAggregate::GetPropertyAsKeyArray(unsigned int id, unsigned int * numElts, EA::ResourceMan::Key * * result)
+{
+  char cVar1;
+  
+  if ((mpPrimaryConfig.mpObject != 0) &&
+     (cVar1 = mpPrimaryConfig.mpObject->GetPropertyAsKeyArray(id, numElts, result),
+     cVar1 != '\0')) {
+    return 1;
+  }
+  if ((mpSecondaryConfig.mpObject != 0) &&
+     (cVar1 = mpSecondaryConfig.mpObject->GetPropertyAsKeyArray(id, numElts, result),
+     cVar1 != '\0')) {
+    return 1;
+  }
+  return 0;
+}
+

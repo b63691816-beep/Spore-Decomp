@@ -1,0 +1,2 @@
+// eastl/rbtree_node_eastl__pair_nSPCreatureAnim__creature_static_data_const___const_unsigned_int___.h
+#include "eastl/rbtree_node_eastl__pair_nSPCreatureAnim__creature_static_data_const___const_unsigned_int___.h"

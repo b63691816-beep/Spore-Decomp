@@ -1,0 +1,2 @@
+// eastl/pair_SP__cSPCreatureAnimManager__AnimLogMapKey_const__unsigned_int_.h
+#include "eastl/pair_SP__cSPCreatureAnimManager__AnimLogMapKey_const__unsigned_int_.h"

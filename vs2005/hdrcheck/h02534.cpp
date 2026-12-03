@@ -1,0 +1,2 @@
+// EA/UTFWin/SerGetterSetter/GSCustomPropInfo_EA__Point2DT_int_____thiscall_EA__UTFWin__Image_____void_const__void____t_f802285a.h
+#include "EA/UTFWin/SerGetterSetter/GSCustomPropInfo_EA__Point2DT_int_____thiscall_EA__UTFWin__Image_____void_const__void____t_f802285a.h"

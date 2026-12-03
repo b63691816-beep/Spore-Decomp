@@ -1,0 +1,2 @@
+// eastl/hash_code_base_EA__Text__TextStyle_EA__Text__TextStyle_eastl__use_self_EA__Text__TextStyle_f33aa200.h
+#include "eastl/hash_code_base_EA__Text__TextStyle_EA__Text__TextStyle_eastl__use_self_EA__Text__TextStyle_f33aa200.h"

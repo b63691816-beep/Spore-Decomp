@@ -1,0 +1,20 @@
+{
+ "_comment": "VA -> reason: force lifted retail code (FUNCI_) instead of Ghidra C. store = Ghidra lost stores to stack locals (uninit_frame_locals.py + uninit_vs_retail.py); impargs = Ghidra C calls an import with a void prototype without its arguments (D3DXVec3Transform)",
+ "0041fb20": "store",
+ "00420b50": "store",
+ "00421950": "store",
+ "004cdad0": "store",
+ "004d8c10": "store",
+ "004e0b00": "store",
+ "004e0be0": "store",
+ "004e0f80": "store",
+ "004e14e0": "store",
+ "005528c0": "store",
+ "005529d0": "store",
+ "00552f80": "store",
+ "00553090": "store",
+ "00553510": "store",
+ "005538f0": "store",
+ "00864050": "store",
+ "011fb950": "impargs"
+}

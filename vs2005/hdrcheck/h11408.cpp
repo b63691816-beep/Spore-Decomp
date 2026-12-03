@@ -1,0 +1,2 @@
+// eastl/pair_eastl__rbtree_iterator_eastl__pair_enum_SP__cSPBadgeManager__eBadgeEventType_const__i_1c45872d.h
+#include "eastl/pair_eastl__rbtree_iterator_eastl__pair_enum_SP__cSPBadgeManager__eBadgeEventType_const__i_1c45872d.h"

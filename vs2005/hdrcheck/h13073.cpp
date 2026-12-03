@@ -1,0 +1,2 @@
+// eastl/type_select_1_eastl__pair_eastl__rbtree_iterator_EA__ResourceMan__Manager__ChangeNotificat_6f306a6b.h
+#include "eastl/type_select_1_eastl__pair_eastl__rbtree_iterator_EA__ResourceMan__Manager__ChangeNotificat_6f306a6b.h"

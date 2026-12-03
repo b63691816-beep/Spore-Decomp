@@ -1,0 +1,2 @@
+// eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cSpeciesArchetype__eastl___c0346e76.h
+#include "eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cSpeciesArchetype__eastl___c0346e76.h"

@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_eastl__basic_string_char_eastl__allocator__const__EA__Swarm__cResour_285b2021.h
+#include "eastl/use_first_eastl__pair_eastl__basic_string_char_eastl__allocator__const__EA__Swarm__cResour_285b2021.h"

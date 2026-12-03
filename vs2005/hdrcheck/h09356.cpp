@@ -1,0 +1,2 @@
+// eastl/hash_node_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_EA__ResourceMan__Database____0_.h
+#include "eastl/hash_node_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_EA__ResourceMan__Database____0_.h"

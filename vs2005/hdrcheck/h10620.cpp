@@ -1,0 +1,2 @@
+// eastl/map_EA__ResourceMan__Key_SP__cSPArchetypesDebugWindow__cSpeciesQueryInfo_eastl__less_EA__R_ea3f16de.h
+#include "eastl/map_EA__ResourceMan__Key_SP__cSPArchetypesDebugWindow__cSpeciesQueryInfo_eastl__less_EA__R_ea3f16de.h"

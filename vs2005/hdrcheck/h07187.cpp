@@ -1,0 +1,2 @@
+// eastl/VectorBase_SP__cObstacleManager__cAlphaObjectData_eastl__sp_vector_allocator_.h
+#include "eastl/VectorBase_SP__cObstacleManager__cAlphaObjectData_eastl__sp_vector_allocator_.h"

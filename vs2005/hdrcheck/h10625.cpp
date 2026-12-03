@@ -1,0 +1,2 @@
+// eastl/map_EA__ResourceMan__Key_int_eastl__less_EA__ResourceMan__Key__eastl__fixed_node_pool_32_1_47bc2eaa.h
+#include "eastl/map_EA__ResourceMan__Key_int_eastl__less_EA__ResourceMan__Key__eastl__fixed_node_pool_32_1_47bc2eaa.h"

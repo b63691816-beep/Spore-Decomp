@@ -1,0 +1,2 @@
+// eastl/pair_EA__ResourceMan__Key_const__SP__Thumbnail__cImportExport__AssetGUID_.h
+#include "eastl/pair_EA__ResourceMan__Key_const__SP__Thumbnail__cImportExport__AssetGUID_.h"

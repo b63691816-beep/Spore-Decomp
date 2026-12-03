@@ -1,0 +1,29 @@
+#pragma once
+#include "EA/Text/TextStyleReader_NameStringHash.h"
+namespace eastl { class equal_to_eastl__fixed_string_char_12_1___; }
+namespace eastl { class fixed_hashtable_allocator_17_40_15_4_0_1_; }
+namespace eastl { class fixed_string_char_12_1_; }
+#include "eastl/equal_to_eastl__fixed_string_char_12_1___.h"
+#include "eastl/fixed_hashtable_allocator_17_40_15_4_0_1_.h"
+#include "eastl/fixed_string_char_12_1_.h"
+#include "eastl/hashtable_eastl__fixed_string_char_12_1__eastl__pair_eastl__fixed_string_char_12_1__const__8f8ef046.h"
+#include "eastl/pair_eastl__fixed_string_char_12_1__const__unsigned_int_.h"
+#include "eastl/use_first_eastl__pair_eastl__fixed_string_char_12_1__const__unsigned_int___.h"
+// Generated from App1.pdb TPI stream - type_index=0x4efae, size=0x34
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_eastl__fixed_string_char_12_1__unsigned_int_EA__Text__TextStyleReader__NameStringHash_eastl__equal_to_eastl__fixed_string_char_12_1____eastl__fixed_hashtable_allocator_17_40_15_4_0_1__0_ : public eastl::hashtable_eastl__fixed_string_char_12_1__eastl__pair_eastl__fixed_string_char_12_1__const__unsigned_int__eastl__fixed_hashtable_allocator_17_40_15_4_0_1__eastl__use_first_eastl__pair_eastl__fixed_string_char_12_1__const__unsigned_int____eastl__equal_to_eastl__fixed_string_char_12_1____EA__Text__TextStyleReader__NameStringHash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_eastl__fixed_string_char_12_1__unsigned_int_EA__Text__TextStyleReader__NameStringHash_eastl__equal_to_eastl__fixed_string_char_12_1____eastl__fixed_hashtable_allocator_17_40_15_4_0_1__0_(const eastl::hash_map_eastl__fixed_string_char_12_1__unsigned_int_EA__Text__TextStyleReader__NameStringHash_eastl__equal_to_eastl__fixed_string_char_12_1____eastl__fixed_hashtable_allocator_17_40_15_4_0_1__0_ *);
+        hash_map_eastl__fixed_string_char_12_1__unsigned_int_EA__Text__TextStyleReader__NameStringHash_eastl__equal_to_eastl__fixed_string_char_12_1____eastl__fixed_hashtable_allocator_17_40_15_4_0_1__0_(unsigned int, const EA::Text::TextStyleReader_NameStringHash *, const eastl::equal_to_eastl__fixed_string_char_12_1___ *, const eastl::fixed_hashtable_allocator_17_40_15_4_0_1_ *);
+        hash_map_eastl__fixed_string_char_12_1__unsigned_int_EA__Text__TextStyleReader__NameStringHash_eastl__equal_to_eastl__fixed_string_char_12_1____eastl__fixed_hashtable_allocator_17_40_15_4_0_1__0_(const eastl::fixed_hashtable_allocator_17_40_15_4_0_1_ *);
+        unsigned int * operator[](const eastl::fixed_string_char_12_1_ *);
+        ~hash_map_eastl__fixed_string_char_12_1__unsigned_int_EA__Text__TextStyleReader__NameStringHash_eastl__equal_to_eastl__fixed_string_char_12_1____eastl__fixed_hashtable_allocator_17_40_15_4_0_1__0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_eastl__fixed_string_char_12_1__unsigned_int_EA__Text__TextStyleReader__NameStringHash_eastl__equal_to_eastl__fixed_string_char_12_1____eastl__fixed_hashtable_allocator_17_40_15_4_0_1__0_) == 0x34, "eastl::hash_map_eastl__fixed_string_char_12_1__unsigned_int_EA__Text__TextStyleReader__NameStringHash_eastl__equal_to_eastl__fixed_string_char_12_1____eastl__fixed_hashtable_allocator_17_40_15_4_0_1__0_ size mismatch vs pre-release PDB");
+}

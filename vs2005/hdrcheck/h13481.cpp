@@ -1,0 +1,2 @@
+// eastl/vector_EA__Audio__VoiceContainer__tBinding_eastl__fixed_vector_allocator_36_50_4_0_0___.h
+#include "eastl/vector_EA__Audio__VoiceContainer__tBinding_eastl__fixed_vector_allocator_36_50_4_0_0___.h"

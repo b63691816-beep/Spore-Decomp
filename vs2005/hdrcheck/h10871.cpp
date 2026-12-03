@@ -1,0 +1,2 @@
+// eastl/pair_EA__AutoRefCount_nSPCreatureAnim__latest_version__animation_static_data_const___enum__68fdb17d.h
+#include "eastl/pair_EA__AutoRefCount_nSPCreatureAnim__latest_version__animation_static_data_const___enum__68fdb17d.h"

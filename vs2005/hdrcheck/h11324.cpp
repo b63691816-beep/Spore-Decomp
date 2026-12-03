@@ -1,0 +1,2 @@
+// eastl/pair_eastl__rbtree_iterator_EA__ResourceMan__DatabaseDirectoryFiles___EA__ResourceMan__Dat_f2cd34f2.h
+#include "eastl/pair_eastl__rbtree_iterator_EA__ResourceMan__DatabaseDirectoryFiles___EA__ResourceMan__Dat_f2cd34f2.h"

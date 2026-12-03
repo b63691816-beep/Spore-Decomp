@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_unsigned_int_const__EA__AutoRefCount_SP__cSPSwatch_____.h
+#include "eastl/use_first_eastl__pair_unsigned_int_const__EA__AutoRefCount_SP__cSPSwatch_____.h"

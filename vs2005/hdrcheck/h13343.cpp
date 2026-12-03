@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_unsigned_int_const__SP__cICameraController______cdecl___SP__cPropert_10232f38.h
+#include "eastl/use_first_eastl__pair_unsigned_int_const__SP__cICameraController______cdecl___SP__cPropert_10232f38.h"

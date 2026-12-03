@@ -1,0 +1,31 @@
+#pragma once
+#include "eastl/vector_SP__cAppStateManager__cActionMessage_eastl__sp_vector_allocator_.h"
+#include "eastl/vector_SP__cAppStateManager__cAppFlagSetting_eastl__sp_vector_allocator_.h"
+#include "EA/AutoRefCount_SP__MessageBasicRC_5___.h"
+#include "SP/cAppStateManager_cTransitionHash.h"
+namespace eastl { class allocator; }
+namespace eastl { class equal_to_eastl__pair_unsigned_int_unsigned_int___; }
+namespace eastl { class pair_unsigned_int_unsigned_int_; }
+#include "eastl/equal_to_eastl__pair_unsigned_int_unsigned_int___.h"
+#include "eastl/hashtable_eastl__pair_unsigned_int_unsigned_int__eastl__pair_eastl__pair_unsigned_int_unsi_420b06e1.h"
+#include "eastl/pair_eastl__pair_unsigned_int_unsigned_int__const__unsigned_int_.h"
+#include "eastl/pair_unsigned_int_unsigned_int_.h"
+#include "eastl/use_first_eastl__pair_eastl__pair_unsigned_int_unsigned_int__const__unsigned_int___.h"
+// Generated from App1.pdb TPI stream - type_index=0x822e, size=0x20
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_eastl__pair_unsigned_int_unsigned_int__unsigned_int_SP__cAppStateManager__cTransitionHash_eastl__equal_to_eastl__pair_unsigned_int_unsigned_int____eastl__allocator_0_ : public eastl::hashtable_eastl__pair_unsigned_int_unsigned_int__eastl__pair_eastl__pair_unsigned_int_unsigned_int__const__unsigned_int__eastl__allocator_eastl__use_first_eastl__pair_eastl__pair_unsigned_int_unsigned_int__const__unsigned_int____eastl__equal_to_eastl__pair_unsigned_int_unsigned_int____SP__cAppStateManager__cTransitionHash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_eastl__pair_unsigned_int_unsigned_int__unsigned_int_SP__cAppStateManager__cTransitionHash_eastl__equal_to_eastl__pair_unsigned_int_unsigned_int____eastl__allocator_0_(const eastl::hash_map_eastl__pair_unsigned_int_unsigned_int__unsigned_int_SP__cAppStateManager__cTransitionHash_eastl__equal_to_eastl__pair_unsigned_int_unsigned_int____eastl__allocator_0_ *);
+        hash_map_eastl__pair_unsigned_int_unsigned_int__unsigned_int_SP__cAppStateManager__cTransitionHash_eastl__equal_to_eastl__pair_unsigned_int_unsigned_int____eastl__allocator_0_(unsigned int, const SP::cAppStateManager_cTransitionHash *, const eastl::equal_to_eastl__pair_unsigned_int_unsigned_int___ *, const eastl::allocator *);
+        hash_map_eastl__pair_unsigned_int_unsigned_int__unsigned_int_SP__cAppStateManager__cTransitionHash_eastl__equal_to_eastl__pair_unsigned_int_unsigned_int____eastl__allocator_0_(const eastl::allocator *);
+        unsigned int * operator[](const eastl::pair_unsigned_int_unsigned_int_ *);
+        ~hash_map_eastl__pair_unsigned_int_unsigned_int__unsigned_int_SP__cAppStateManager__cTransitionHash_eastl__equal_to_eastl__pair_unsigned_int_unsigned_int____eastl__allocator_0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_eastl__pair_unsigned_int_unsigned_int__unsigned_int_SP__cAppStateManager__cTransitionHash_eastl__equal_to_eastl__pair_unsigned_int_unsigned_int____eastl__allocator_0_) == 0x20, "eastl::hash_map_eastl__pair_unsigned_int_unsigned_int__unsigned_int_SP__cAppStateManager__cTransitionHash_eastl__equal_to_eastl__pair_unsigned_int_unsigned_int____eastl__allocator_0_ size mismatch vs pre-release PDB");
+}

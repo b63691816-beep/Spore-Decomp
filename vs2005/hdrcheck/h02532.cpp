@@ -1,0 +1,2 @@
+// EA/UTFWin/SerGetterSetter/GSAdaptor_EA__Point2DT_int_____thiscall_EA__UTFWin__Image_____void_const__void____thiscall_0e70fcf1.h
+#include "EA/UTFWin/SerGetterSetter/GSAdaptor_EA__Point2DT_int_____thiscall_EA__UTFWin__Image_____void_const__void____thiscall_0e70fcf1.h"

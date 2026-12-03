@@ -1,0 +1,2 @@
+// SP/cDataSerializerMemberVarDVT_EA__AutoRefCount_SP__cSPCreatureBase___.h
+#include "SP/cDataSerializerMemberVarDVT_EA__AutoRefCount_SP__cSPCreatureBase___.h"

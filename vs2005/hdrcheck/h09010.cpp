@@ -1,0 +1,2 @@
+// eastl/hash_code_base_SP__cSpeciesArchetype_const___SP__cSpeciesArchetype_const___eastl__use_self_d5ed7093.h
+#include "eastl/hash_code_base_SP__cSpeciesArchetype_const___SP__cSpeciesArchetype_const___eastl__use_self_d5ed7093.h"

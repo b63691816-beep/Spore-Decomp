@@ -1,0 +1,2 @@
+// eastl/pair_eastl__rbtree_iterator_EA__ResourceMan__Key_EA__ResourceMan__Key_const___EA__Resource_e4da1890.h
+#include "eastl/pair_eastl__rbtree_iterator_EA__ResourceMan__Key_EA__ResourceMan__Key_const___EA__Resource_e4da1890.h"

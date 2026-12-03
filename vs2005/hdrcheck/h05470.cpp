@@ -1,0 +1,2 @@
+// SP/cSPToolStrategy/RegisterToolClasses/__l38/cCOMFactory_SP_SimulatorcSPGetOutOfUFOToolStrategy0.h
+#include "SP/cSPToolStrategy/RegisterToolClasses/__l38/cCOMFactory_SP_SimulatorcSPGetOutOfUFOToolStrategy0.h"

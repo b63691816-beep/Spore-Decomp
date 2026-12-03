@@ -1,0 +1,35 @@
+#pragma once
+#include "EA/Allocator/EASTLCoreAllocator.h"
+#include "EA/Text/Typesetter.h"
+#include "EA/Text/GlyphMetrics.h"
+#include "EA/UTFWinControls/ConsoleWindow_Line.h"
+#include "eastl/intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__Consol_f3367dea.h"
+#include "eastl/iterator_std__bidirectional_iterator_tag_EA__UTFWinControls__ConsoleWindow__Line_int_EA__U_fdbc925e.h"
+// Generated from App1.pdb TPI stream - type_index=0x55f67, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ : public eastl::iterator_std__bidirectional_iterator_tag_EA__UTFWinControls__ConsoleWindow__Line_int_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line___
+    {
+    protected:
+        eastl::intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line___ mIterator;  // 0x0
+    public:
+        reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____(const eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ *);
+        reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____(eastl::intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line___);
+        reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____();
+        eastl::intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line___ base();
+        EA::UTFWinControls::ConsoleWindow_Line * operator*();
+        EA::UTFWinControls::ConsoleWindow_Line * operator->();
+        eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ operator++(int);
+        eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ * operator++();
+        eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ operator--(int);
+        eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ * operator--();
+        eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ operator+(int);
+        eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ * operator+=(int);
+        eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ operator-(int);
+        eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ * operator-=(int);
+        EA::UTFWinControls::ConsoleWindow_Line * operator[](int);
+    };
+
+    static_assert(sizeof(reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____) == 0x4, "eastl::reverse_iterator_eastl__intrusive_list_iterator_EA__UTFWinControls__ConsoleWindow__Line_EA__UTFWinControls__ConsoleWindow__Line___EA__UTFWinControls__ConsoleWindow__Line_____ size mismatch vs pre-release PDB");
+}

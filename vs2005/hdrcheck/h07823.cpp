@@ -1,0 +1,2 @@
+// eastl/binary_function_SP__Thumbnail__cImportExport__AssetGUID_SP__Thumbnail__cImportExport__Asse_5a06f401.h
+#include "eastl/binary_function_SP__Thumbnail__cImportExport__AssetGUID_SP__Thumbnail__cImportExport__Asse_5a06f401.h"

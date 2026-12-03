@@ -1,0 +1,24 @@
+#pragma once
+#include "SP/STLMapsInsertResult_eastl__map_unsigned_int_unsigned_int_eastl__less_unsigned_int__eastl___ae514dc6.h"
+namespace eastl { class pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__unsigned_int__eastl__pair_unsigned_int_const__unsigned_int____eastl__pair_unsigned_int_const__unsigned_int_____bool_; }
+namespace eastl { class rbtree_iterator_eastl__pair_unsigned_int_const__unsigned_int__eastl__pair_unsigned_int_const__unsigned_int____eastl__pair_unsigned_int_const__unsigned_int____; }
+#include "eastl/pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__unsigned_int__eastl__pair_unsi_00d5fb79.h"
+#include "eastl/pair_unsigned_int_const__unsigned_int_.h"
+#include "eastl/rbtree_iterator_eastl__pair_unsigned_int_const__unsigned_int__eastl__pair_unsigned_int_con_d8e56481.h"
+// Generated from App1.pdb TPI stream - type_index=0x25dc4, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace SP {
+    class STLMapsInsertResult_eastl__map_unsigned_int_unsigned_int_eastl__less_unsigned_int__eastl__allocator___
+    {
+    public:
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__unsigned_int__eastl__pair_unsigned_int_const__unsigned_int____eastl__pair_unsigned_int_const__unsigned_int____ first;  // 0x0
+        bool8 second;  // 0x4
+        STLMapsInsertResult_eastl__map_unsigned_int_unsigned_int_eastl__less_unsigned_int__eastl__allocator___(const SP::STLMapsInsertResult_eastl__map_unsigned_int_unsigned_int_eastl__less_unsigned_int__eastl__allocator___ *);
+        STLMapsInsertResult_eastl__map_unsigned_int_unsigned_int_eastl__less_unsigned_int__eastl__allocator___();
+        STLMapsInsertResult_eastl__map_unsigned_int_unsigned_int_eastl__less_unsigned_int__eastl__allocator___(eastl::rbtree_iterator_eastl__pair_unsigned_int_const__unsigned_int__eastl__pair_unsigned_int_const__unsigned_int____eastl__pair_unsigned_int_const__unsigned_int____ *);
+        STLMapsInsertResult_eastl__map_unsigned_int_unsigned_int_eastl__less_unsigned_int__eastl__allocator___(eastl::pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__unsigned_int__eastl__pair_unsigned_int_const__unsigned_int____eastl__pair_unsigned_int_const__unsigned_int_____bool_ *);
+    };
+
+    static_assert(sizeof(STLMapsInsertResult_eastl__map_unsigned_int_unsigned_int_eastl__less_unsigned_int__eastl__allocator___) == 0x8, "SP::STLMapsInsertResult_eastl__map_unsigned_int_unsigned_int_eastl__less_unsigned_int__eastl__allocator___ size mismatch vs pre-release PDB");
+}

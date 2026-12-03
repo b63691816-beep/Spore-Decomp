@@ -1,0 +1,2 @@
+// eastl/map_SP__cResourceHandle___int_eastl__less_SP__cResourceHandle____eastl__allocator_.h
+#include "eastl/map_SP__cResourceHandle___int_eastl__less_SP__cResourceHandle____eastl__allocator_.h"

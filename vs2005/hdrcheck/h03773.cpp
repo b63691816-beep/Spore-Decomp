@@ -1,0 +1,2 @@
+// SP/STLMapsInsertResult_eastl__map_unsigned_int_EA__AutoRefCount_SP__cStarRecord__eastl__less__0707eca2.h
+#include "SP/STLMapsInsertResult_eastl__map_unsigned_int_EA__AutoRefCount_SP__cStarRecord__eastl__less__0707eca2.h"

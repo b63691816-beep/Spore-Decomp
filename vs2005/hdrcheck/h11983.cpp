@@ -1,0 +1,2 @@
+// eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cSPCreatureBase__tBodySoundData___cc46ca26.h
+#include "eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cSPCreatureBase__tBodySoundData___cc46ca26.h"

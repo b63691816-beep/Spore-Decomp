@@ -1,0 +1,2 @@
+// eastl/iterator_traits_eastl__pair_unsigned_int_SP__cFishingHotSpot__const___.h
+#include "eastl/iterator_traits_eastl__pair_unsigned_int_SP__cFishingHotSpot__const___.h"

@@ -1,0 +1,2 @@
+// SP/STLMapsInsertResult_eastl__map_enum_SP__cSPBadgeManager__eBadgeEventType_int_eastl__less_e_fea61d03.h
+#include "SP/STLMapsInsertResult_eastl__map_enum_SP__cSPBadgeManager__eBadgeEventType_int_eastl__less_e_fea61d03.h"

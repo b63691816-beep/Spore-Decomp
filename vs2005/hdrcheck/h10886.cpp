@@ -1,0 +1,2 @@
+// eastl/pair_EA__ResourceMan__Key_const__EA__AutoRefCount_SP__cSPCreatureSpeciesMission___.h
+#include "eastl/pair_EA__ResourceMan__Key_const__EA__AutoRefCount_SP__cSPCreatureSpeciesMission___.h"

@@ -1,0 +1,2 @@
+// eastl/hashtable_iterator_base_EA__AutoRefCount_SP__cSpatialObject__0_.h
+#include "eastl/hashtable_iterator_base_EA__AutoRefCount_SP__cSpatialObject__0_.h"

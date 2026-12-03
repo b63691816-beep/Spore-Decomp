@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__Input__TriggerMap__Entry_unsigned_int_bool_.h
+#include "eastl/binary_function_EA__Input__TriggerMap__Entry_unsigned_int_bool_.h"

@@ -1,0 +1,2 @@
+// eastl/rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_EA__Audio__Resour_d80b2d1b.h
+#include "eastl/rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_EA__Audio__Resour_d80b2d1b.h"

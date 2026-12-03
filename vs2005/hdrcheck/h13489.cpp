@@ -1,0 +1,2 @@
+// eastl/vector_EA__AutoRefCount_EA__ResourceMan__Record__EA__Audio__eastl_tag_audio_.h
+#include "eastl/vector_EA__AutoRefCount_EA__ResourceMan__Record__EA__Audio__eastl_tag_audio_.h"

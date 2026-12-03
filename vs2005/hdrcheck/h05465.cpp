@@ -1,0 +1,2 @@
+// SP/cSPToolStrategy/RegisterToolClasses/__l18/cCOMFactory_SP_SimulatorcSPDropCargoToolStrategy0.h
+#include "SP/cSPToolStrategy/RegisterToolClasses/__l18/cCOMFactory_SP_SimulatorcSPDropCargoToolStrategy0.h"

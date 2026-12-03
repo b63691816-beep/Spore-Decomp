@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__Input__TriggerHook_EA__Input__TriggerHook_bool_.h
+#include "eastl/binary_function_EA__Input__TriggerHook_EA__Input__TriggerHook_bool_.h"

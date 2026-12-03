@@ -1,0 +1,2 @@
+// eastl/VectorBase_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_w_7c8309d3.h
+#include "eastl/VectorBase_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_w_7c8309d3.h"

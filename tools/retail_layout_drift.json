@@ -1,0 +1,838 @@
+{
+ "`anonymous-namespace'::cBakerCheat": {
+  "kind": "shifted",
+  "n": 18,
+  "match0": 0.556,
+  "best": {
+   "score": 1.0,
+   "threshold": 132,
+   "delta": 32
+  },
+  "pdb_size": 208
+ },
+ "cSPUIBehaviorTimeFunction": {
+  "kind": "stable",
+  "n": 9,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 72
+ },
+ "EA::RefCountVTemplate<int>": {
+  "kind": "drift",
+  "n": 18,
+  "match0": 0.444,
+  "best": {
+   "score": 0.556,
+   "threshold": 12,
+   "delta": 20
+  },
+  "pdb_size": 8
+ },
+ "EA::Internet::HTTPMultipartRelatedPostBodyStream": {
+  "kind": "stable",
+  "n": 68,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 72
+ },
+ "cSPUIBehaviorTimeFunctionDampedPeriodic": {
+  "kind": "stable",
+  "n": 8,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 80
+ },
+ "SP::cPropertyUI": {
+  "kind": "shifted",
+  "n": 12,
+  "match0": 0.833,
+  "best": {
+   "score": 1.0,
+   "threshold": 32,
+   "delta": 32
+  },
+  "pdb_size": 352
+ },
+ "EA::Text::FontServer": {
+  "kind": "shifted",
+  "n": 17,
+  "match0": 0.941,
+  "best": {
+   "score": 1.0,
+   "threshold": 2,
+   "delta": -16
+  },
+  "pdb_size": 12240
+ },
+ "EA::XHTML::Resource::HTTPHandler": {
+  "kind": "stable",
+  "n": 12,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 504
+ },
+ "EA::XML::XmlTextWriter": {
+  "kind": "stable",
+  "n": 14,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 32
+ },
+ "EA::IO::FileStream": {
+  "kind": "shifted",
+  "n": 33,
+  "match0": 0.848,
+  "best": {
+   "score": 1.0,
+   "threshold": 4,
+   "delta": 4
+  },
+  "pdb_size": 552
+ },
+ "EA::Swarm::cEffectCheat": {
+  "kind": "shifted",
+  "n": 145,
+  "match0": 0.917,
+  "best": {
+   "score": 0.959,
+   "threshold": 288,
+   "delta": 32
+  },
+  "pdb_size": 352
+ },
+ "EA::Swarm::cEffectsManagerCheat": {
+  "kind": "shifted",
+  "n": 65,
+  "match0": 0.8,
+  "best": {
+   "score": 1.0,
+   "threshold": 132,
+   "delta": 24
+  },
+  "pdb_size": 232
+ },
+ "EA::Swarm::cMapOperation": {
+  "kind": "drift",
+  "n": 62,
+  "match0": 0.855,
+  "best": {
+   "score": 0.935,
+   "threshold": 32,
+   "delta": 32
+  },
+  "pdb_size": 128
+ },
+ "hkRigidMotion": {
+  "kind": "stable",
+  "n": 98,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 240
+ },
+ "hkBoxShape": {
+  "kind": "stable",
+  "n": 9,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 32
+ },
+ "hkCapsuleShape": {
+  "kind": "stable",
+  "n": 14,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 48
+ },
+ "hkTriangleShape": {
+  "kind": "stable",
+  "n": 10,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 64
+ },
+ "hkCylinderShape": {
+  "kind": "stable",
+  "n": 67,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 96
+ },
+ "EA::Swarm::cBitImageMap": {
+  "kind": "stable",
+  "n": 11,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 72
+ },
+ "EA::XML::XmlReader": {
+  "kind": "stable",
+  "n": 11,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 108
+ },
+ "SP::cRTTCapture::cSceneViewParams": {
+  "kind": "stable",
+  "n": 10,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 40
+ },
+ "SP::tBuildingLinkEffect": {
+  "kind": "stable",
+  "n": 9,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 44
+ },
+ "EA::ResourceMan::PFRecordWrite": {
+  "kind": "stable",
+  "n": 24,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 632
+ },
+ "Snd::CMTBLKDecf": {
+  "kind": "stable",
+  "n": 12,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 3432
+ },
+ "EA::UTFWinControls::StdDrawable": {
+  "kind": "stable",
+  "n": 19,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 124
+ },
+ "EA::Swarm::cColorImageMap": {
+  "kind": "stable",
+  "n": 12,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 68
+ },
+ "EA::Swarm::cMetaParticlesEffect": {
+  "kind": "stable",
+  "n": 15,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 592
+ },
+ "EA::UTFWinTools::SerCollection": {
+  "kind": "stable",
+  "n": 6,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 124
+ },
+ "SP::cApp": {
+  "kind": "stable",
+  "n": 9,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 48
+ },
+ "hkContactPoint": {
+  "kind": "stable",
+  "n": 13,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 32
+ },
+ "rw::graphics::BlendShape": {
+  "kind": "stable",
+  "n": 9,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 64
+ },
+ "rw::collision::KDTree::BBoxQuery": {
+  "kind": "stable",
+  "n": 36,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 192
+ },
+ "rw::audio::core::Layer3Dec": {
+  "kind": "stable",
+  "n": 11,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 12080
+ },
+ "SP::cSPEditorHandleSpine": {
+  "kind": "stable",
+  "n": 6,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 128
+ },
+ "rw::core::filesys::Stream": {
+  "kind": "drift",
+  "n": 8,
+  "match0": 0.0,
+  "best": {
+   "score": 0.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 1
+ },
+ "rw::movie::MovieRenderer": {
+  "kind": "stable",
+  "n": 31,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 80
+ },
+ "rw::collision::VolumeBBoxQuery": {
+  "kind": "stable",
+  "n": 7,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 256
+ },
+ "rw::collision::FeatureEdge": {
+  "kind": "stable",
+  "n": 31,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 64
+ },
+ "EA::XHTML::Layout::Block": {
+  "kind": "stable",
+  "n": 42,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 196
+ },
+ "SP::cUfoReactionHelper": {
+  "kind": "stable",
+  "n": 12,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 24
+ },
+ "rw::movie::MovieDecoder": {
+  "kind": "stable",
+  "n": 13,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 76
+ },
+ "EA::UTFWinControls::IWinGrid::CellFormatExtra": {
+  "kind": "stable",
+  "n": 15,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 56
+ },
+ "EA::Text::TextStyleReader": {
+  "kind": "stable",
+  "n": 6,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 920
+ },
+ "EA::UTFWin::Transform": {
+  "kind": "stable",
+  "n": 38,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 68
+ },
+ "SP::cViewer": {
+  "kind": "stable",
+  "n": 14,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 372
+ },
+ "EA::Swarm::cBitImageCubeMap": {
+  "kind": "stable",
+  "n": 10,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 72
+ },
+ "rw::audio::core::DelayLine": {
+  "kind": "stable",
+  "n": 31,
+  "match0": 0.968,
+  "best": {
+   "score": 0.968,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 60
+ },
+ "hkQuaternion": {
+  "kind": "stable",
+  "n": 20,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 16
+ },
+ "SP::cLocalInputState": {
+  "kind": "stable",
+  "n": 30,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 72
+ },
+ "rw::movie::VideoRenderable": {
+  "kind": "stable",
+  "n": 20,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 84
+ },
+ "hkTransform": {
+  "kind": "stable",
+  "n": 38,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 64
+ },
+ "rw::movie::MoviePlayer": {
+  "kind": "stable",
+  "n": 8,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 584
+ },
+ "rw::movie::MovieTimer": {
+  "kind": "stable",
+  "n": 8,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 12
+ },
+ "rw::core::filesys::Device": {
+  "kind": "shifted",
+  "n": 9,
+  "match0": 0.889,
+  "best": {
+   "score": 1.0,
+   "threshold": 12,
+   "delta": 12
+  },
+  "pdb_size": 304
+ },
+ "SP::cGameCinematicsCameraController": {
+  "kind": "stable",
+  "n": 14,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 628
+ },
+ "hkMatrix3": {
+  "kind": "stable",
+  "n": 143,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 48
+ },
+ "SP::cSPAssetData": {
+  "kind": "stable",
+  "n": 6,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 28
+ },
+ "SP::cCreatureCameraBase": {
+  "kind": "stable",
+  "n": 13,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 504
+ },
+ "rw::collision::SphereVolume": {
+  "kind": "stable",
+  "n": 8,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 96
+ },
+ "rw::audio::core::VuMeter1": {
+  "kind": "stable",
+  "n": 18,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 352
+ },
+ "rw::collision::KDTree::LineQuery": {
+  "kind": "stable",
+  "n": 27,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 608
+ },
+ "hkWorldCinfo": {
+  "kind": "stable",
+  "n": 35,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 160
+ },
+ "SP::cEllipticalOrbit": {
+  "kind": "stable",
+  "n": 25,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 104
+ },
+ "EA::UTFWin::Renderable2DIterator": {
+  "kind": "stable",
+  "n": 10,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 32
+ },
+ "EA::UTFWinControls::TreeNode": {
+  "kind": "stable",
+  "n": 6,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 80
+ },
+ "hkRotation": {
+  "kind": "stable",
+  "n": 11,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 48
+ },
+ "EA::Text::OTFCoverage": {
+  "kind": "stable",
+  "n": 6,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 8
+ },
+ "SP::cMultiBlender": {
+  "kind": "stable",
+  "n": 6,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 84
+ },
+ "rw::movie::VideoEncoder_Jpeg": {
+  "kind": "stable",
+  "n": 6,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 60
+ },
+ "rw::collision::CapsuleVolume": {
+  "kind": "stable",
+  "n": 15,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 96
+ },
+ "EA::UTFWinControls::IWinGrid::CellFormat": {
+  "kind": "stable",
+  "n": 13,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 48
+ },
+ "rw::collision::BoxVolume": {
+  "kind": "stable",
+  "n": 24,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 96
+ },
+ "EA::Callstack::DWARF2File::LineSectionReader": {
+  "kind": "stable",
+  "n": 6,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 144
+ },
+ "rw::collision::VolumeLineQuery": {
+  "kind": "stable",
+  "n": 9,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 272
+ },
+ "hkSweptTransform": {
+  "kind": "stable",
+  "n": 19,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 80
+ },
+ "rw::collision::TriangleVolume": {
+  "kind": "stable",
+  "n": 35,
+  "match0": 1.0,
+  "best": {
+   "score": 1.0,
+   "threshold": null,
+   "delta": 0
+  },
+  "pdb_size": 96
+ }
+}

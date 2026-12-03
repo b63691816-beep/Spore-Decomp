@@ -1,0 +1,2 @@
+// eastl/pair_eastl__pair_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___unsigned_i_ea8d4faa.h
+#include "eastl/pair_eastl__pair_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___unsigned_i_ea8d4faa.h"

@@ -1,0 +1,2 @@
+// eastl/binary_function_eastl__fixed_string_char_12_1__eastl__fixed_string_char_12_1__bool_.h
+#include "eastl/binary_function_eastl__fixed_string_char_12_1__eastl__fixed_string_char_12_1__bool_.h"

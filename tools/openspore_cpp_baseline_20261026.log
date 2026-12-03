@@ -1,0 +1,35 @@
+  ...30/160
+  ...60/160
+  ...90/160
+  ...120/160
+  ...150/160
+
+=== Итог: 116/160 компилируются без ошибок (72.5%) ===
+
+Категории ошибок (по первой ошибке в файле):
+    44  expected_token
+        e.g. SPAIHelpers.cpp: expected ‘)’ before ‘(’ token
+        e.g. SPAdjectives.cpp: expected ‘)’ before ‘(’ token
+        e.g. SPBlobShadow.cpp: expected ‘)’ before ‘(’ token
+        e.g. SPBuildings.cpp: expected ‘)’ before ‘(’ token
+        e.g. SPCastingManager.cpp: expected ‘)’ before ‘(’ token
+        e.g. SPCheatObject.cpp: expected ‘)’ before ‘(’ token
+        e.g. SPCinematicActions.cpp: expected ‘)’ before ‘(’ token
+        e.g. SPCinematicManager.cpp: expected ‘)’ before ‘(’ token
+
+Топ-15 файлов по числу ошибок (сложнее всего чинить):
+     8  SPCastingManager.cpp
+     8  SPCinematicManager.cpp
+     8  SPGameTerrainCursor.cpp
+     8  SPWeaponsView.cpp
+     6  SPCheatObject.cpp
+     6  SPFormationUtilities.cpp
+     6  SPPlanetModel.cpp
+     4  SPCity.cpp
+     4  SPCivilization.cpp
+     4  SPCommunityEditor.cpp
+     4  SPEmpireGrowthSim.cpp
+     4  SPFruitManager.cpp
+     4  SPGameViewManager.cpp
+     4  SPGonzagoPhysics.cpp
+     4  SPObstacleManager.cpp

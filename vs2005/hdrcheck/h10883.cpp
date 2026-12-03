@@ -1,0 +1,2 @@
+// eastl/pair_EA__ResourceMan__Key_const__EA__AutoRefCount_EA__ResourceMan__Resource___.h
+#include "eastl/pair_EA__ResourceMan__Key_const__EA__AutoRefCount_EA__ResourceMan__Resource___.h"

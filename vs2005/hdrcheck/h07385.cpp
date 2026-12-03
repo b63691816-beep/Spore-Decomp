@@ -1,0 +1,2 @@
+// eastl/VectorBase_eastl__pair_EA__ResourceMan__Key_eastl__basic_string_char_eastl__allocator____e_0a2a227c.h
+#include "eastl/VectorBase_eastl__pair_EA__ResourceMan__Key_eastl__basic_string_char_eastl__allocator____e_0a2a227c.h"

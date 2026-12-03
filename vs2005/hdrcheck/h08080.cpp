@@ -1,0 +1,2 @@
+// eastl/fixed_hash_map_unsigned_int_EA__AutoRefCount_EA__Audio__PrimitiveRegister__20_21_1_eastl___1fab435f.h
+#include "eastl/fixed_hash_map_unsigned_int_EA__AutoRefCount_EA__Audio__PrimitiveRegister__20_21_1_eastl___1fab435f.h"

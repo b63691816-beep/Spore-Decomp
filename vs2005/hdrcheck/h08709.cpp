@@ -1,0 +1,2 @@
+// eastl/generic_iterator_SP__cGameModelEffect__cAnimationInfo___void_.h
+#include "eastl/generic_iterator_SP__cGameModelEffect__cAnimationInfo___void_.h"

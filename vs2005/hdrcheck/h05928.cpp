@@ -1,0 +1,2 @@
+// SP/cUnionType_SP__cGraphicsResourceFactory__cRasterFromGimexLoadState_SP__cUnionTypeVoid_.h
+#include "SP/cUnionType_SP__cGraphicsResourceFactory__cRasterFromGimexLoadState_SP__cUnionTypeVoid_.h"

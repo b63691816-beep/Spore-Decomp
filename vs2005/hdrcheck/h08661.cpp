@@ -1,0 +1,2 @@
+// eastl/generic_iterator_EA__UTFWin__IAnimationCurve__PathVertex___void_.h
+#include "eastl/generic_iterator_EA__UTFWin__IAnimationCurve__PathVertex___void_.h"

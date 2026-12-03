@@ -1,0 +1,2 @@
+// eastl/rb_base_void___eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____east_60545ff5.h
+#include "eastl/rb_base_void___eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____east_60545ff5.h"

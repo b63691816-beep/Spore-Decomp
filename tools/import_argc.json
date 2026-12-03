@@ -1,0 +1,8 @@
+{
+ "_comment": "stack argument count of imports whose Ghidra prototype is void (no type library), from retail call sites (analysis/import_argc.py) and the SDK; gen_c_tier/gen_lift use max(this, C call sites)",
+ "DirectInput8Create": 5,
+ "D3DXMatrixMultiplyTranspose": 3,
+ "D3DXVec3Transform": 3,
+ "ScriptBreak": 4,
+ "ScriptItemize": 7
+}

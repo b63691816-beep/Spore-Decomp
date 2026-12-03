@@ -1,0 +1,2 @@
+// eastl/intrusive_list_iterator_EA__Audio__ResourceConfiguration_EA__Audio__ResourceConfiguration__7197ada8.h
+#include "eastl/intrusive_list_iterator_EA__Audio__ResourceConfiguration_EA__Audio__ResourceConfiguration__7197ada8.h"

@@ -1,0 +1,2 @@
+// eastl/VectorBase_eastl__pair_EA__AutoRefCount_EA__COM__IUnknown32__EA__AutoRefCount_cSPUIPosseIt_c30e2098.h
+#include "eastl/VectorBase_eastl__pair_EA__AutoRefCount_EA__COM__IUnknown32__EA__AutoRefCount_cSPUIPosseIt_c30e2098.h"

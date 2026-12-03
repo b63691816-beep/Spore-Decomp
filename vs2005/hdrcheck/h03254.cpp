@@ -1,0 +1,2 @@
+// EA/XHTML/Style/PropertyFunc2_enum_EA__XHTML__Style__BorderStyle_enum_EA__XHTML__Style__EdgeIndex_.h
+#include "EA/XHTML/Style/PropertyFunc2_enum_EA__XHTML__Style__BorderStyle_enum_EA__XHTML__Style__EdgeIndex_.h"

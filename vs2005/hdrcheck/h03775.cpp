@@ -1,0 +1,2 @@
+// SP/STLMapsInsertResult_eastl__map_unsigned_int_SP__cSpacePlayerWarData_eastl__less_unsigned_i_0c30715d.h
+#include "SP/STLMapsInsertResult_eastl__map_unsigned_int_SP__cSpacePlayerWarData_eastl__less_unsigned_i_0c30715d.h"

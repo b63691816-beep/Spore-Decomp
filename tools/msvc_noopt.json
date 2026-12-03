@@ -1,0 +1,4 @@
+{
+ "_comment": "gen_c_tier.py: functions compiled with #pragma optimize(\"\", off) under MSVC (VS2005 Release /O1 internal compiler error C1001 on them)",
+ "007dd880": "C1001 P2/main.c line 182, c_007d5af0.c:4858 (FUN_007dd880_ghidra), Release build of update 5"
+}

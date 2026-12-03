@@ -1,0 +1,2 @@
+// eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__eastl__basic_string_wchar_t_ea_711a1573.h
+#include "eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__eastl__basic_string_wchar_t_ea_711a1573.h"

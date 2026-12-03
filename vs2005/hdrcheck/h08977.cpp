@@ -1,0 +1,2 @@
+// eastl/hash_code_base_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCou_b415e7b9.h
+#include "eastl/hash_code_base_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCou_b415e7b9.h"

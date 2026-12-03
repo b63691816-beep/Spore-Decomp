@@ -1,0 +1,7 @@
+#include "compat.h"
+#include "SP/cHitSphere.h"
+#include "SP/cMovableDestructibleOrnament.h"
+#include "SP/cRock.h"
+#include "SP/cTotemPole.h"
+#include "eastl/VectorBase_SP__cMWObject___eastl__sp_vector_allocator_.h"
+#include "eastl/generic_iterator_SP__cMWObject_____void_.h"

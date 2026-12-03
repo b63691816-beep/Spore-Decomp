@@ -1,0 +1,2 @@
+// eastl/rbtree_node_eastl__pair_EA__ResourceMan__Key_const__int___.h
+#include "eastl/rbtree_node_eastl__pair_EA__ResourceMan__Key_const__int___.h"

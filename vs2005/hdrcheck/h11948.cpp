@@ -1,0 +1,2 @@
+// eastl/rb_base_nSPCreatureAnim__creature_static_data_const___eastl__pair_nSPCreatureAnim__creatur_f3fb3388.h
+#include "eastl/rb_base_nSPCreatureAnim__creature_static_data_const___eastl__pair_nSPCreatureAnim__creatur_f3fb3388.h"

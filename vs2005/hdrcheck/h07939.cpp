@@ -1,0 +1,2 @@
+// eastl/binary_function_rw__audio__core__PlugIn___rw__audio__core__PlugIn___bool_.h
+#include "eastl/binary_function_rw__audio__core__PlugIn___rw__audio__core__PlugIn___bool_.h"

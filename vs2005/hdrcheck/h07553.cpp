@@ -1,0 +1,2 @@
+// eastl/VectorBase_nSPSkinner__cMesh__texture_chart__vbuffer_idxvertex_eastl__sp_vector_allocator_.h
+#include "eastl/VectorBase_nSPSkinner__cMesh__texture_chart__vbuffer_idxvertex_eastl__sp_vector_allocator_.h"

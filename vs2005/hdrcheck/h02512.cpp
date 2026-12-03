@@ -1,0 +1,2 @@
+// EA/UTFWin/SerBaseAdapter_cSPUIBehaviorActionWinInterpolator_cSPUIBehaviorActionBase_.h
+#include "EA/UTFWin/SerBaseAdapter_cSPUIBehaviorActionWinInterpolator_cSPUIBehaviorActionBase_.h"

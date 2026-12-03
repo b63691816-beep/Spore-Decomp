@@ -1,0 +1,2 @@
+// eastl/VectorBase_eastl__pair_unsigned_int_rw__math__fpu__Vector3Template_float_0____eastl__fixed_248278d0.h
+#include "eastl/VectorBase_eastl__pair_unsigned_int_rw__math__fpu__Vector3Template_float_0____eastl__fixed_248278d0.h"

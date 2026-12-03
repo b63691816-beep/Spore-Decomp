@@ -1,0 +1,2 @@
+// eastl/VectorBase_enum_rw__graphics__VertexDescriptor__ElementType_eastl__fixed_vector_allocator__a18a00a8.h
+#include "eastl/VectorBase_enum_rw__graphics__VertexDescriptor__ElementType_eastl__fixed_vector_allocator__a18a00a8.h"

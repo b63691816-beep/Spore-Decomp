@@ -1,0 +1,2 @@
+// eastl/hashtable_iterator_eastl__pair_wchar_t_const___const_EA__AutoRefCount_EA__XHTML__Resource__08c7cc45.h
+#include "eastl/hashtable_iterator_eastl__pair_wchar_t_const___const_EA__AutoRefCount_EA__XHTML__Resource__08c7cc45.h"

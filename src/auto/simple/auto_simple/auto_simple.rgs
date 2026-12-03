@@ -1,0 +1,11 @@
+HKCR
+{
+	NoRemove AppID
+	{
+		'%APPID%' = s 'auto_simple'
+		'auto_simple.DLL'
+		{
+			val AppID = s '%APPID%'
+		}
+	}
+}

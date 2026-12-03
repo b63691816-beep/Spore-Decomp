@@ -1,0 +1,2 @@
+// eastl/hash_map_EA__ResourceMan__Key_EA__AutoRefCount_EA__ResourceMan__Resource__EA__ResourceMan__afaccc24.h
+#include "eastl/hash_map_EA__ResourceMan__Key_EA__AutoRefCount_EA__ResourceMan__Resource__EA__ResourceMan__afaccc24.h"

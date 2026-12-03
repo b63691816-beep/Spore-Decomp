@@ -1,0 +1,51 @@
+  ...1000/15126
+  ...2000/15126
+  ...3000/15126
+  ...4000/15126
+  ...5000/15126
+  ...6000/15126
+  ...7000/15126
+  ...8000/15126
+  ...9000/15126
+  ...10000/15126
+  ...11000/15126
+  ...12000/15126
+  ...13000/15126
+  ...14000/15126
+  ...15000/15126
+
+Всего заголовков: 15126
+OK (компилируются изолированно): 13097
+С ошибками: 2029
+
+По категориям (по ПЕРВОЙ ошибке в файле):
+  undeclared_namespace_member: 906
+      e.g. EA/ArgScript/cParser.h: ‘cParser’ in namespace ‘EA::ArgScript’ does not name a type; did you mean ‘cIParser’?
+      e.g. EA/Audio/EmitterSndPlayer.h: ‘VoiceContainer’ in namespace ‘EA::Audio’ does not name a type
+      e.g. EA/Audio/ResourceVoiceTemplate.h: ‘ResourceVoiceTemplate’ in namespace ‘EA::Audio’ does not name a type
+  other: 475
+      e.g. ATL/_ATL_SAFE_ALLOCA_IMPL/CAtlSafeAllocBufferManager_ATL__CCRTAllocator_.h: invalid use of incomplete type ‘class ATL::_ATL_SAFE_ALLOCA_IMPL::CAtlSafeAllocBufferManager_ATL__CCRTAllocator_’
+      e.g. EA/Allocator/GeneralAllocatorDebug.h: ‘struct EA::Allocator::GeneralAllocatorDebug’ redeclared as different kind of entity
+      e.g. EA/App/IMEServer.h: ‘struct EA::App::IMEServer’ redeclared as different kind of entity
+  incomplete_type: 252
+      e.g. ATL/CComModule.h: field ‘m_sec’ has incomplete type ‘ATL::_RTL_CRITICAL_SECTION’
+      e.g. ATL/CComVariant.h: field ‘tagCY’ has incomplete type ‘ATL::CComVariant’
+      e.g. EA/Audio/Eapd/InstanceManager.h: field ‘mAllocator’ has incomplete type ‘EA::Audio::EA::Audio::Eapd::Allocator’
+  expected_token: 185
+      e.g. ATL/CAtlModuleT_ATL__CComModule_.h: expected ‘)’ before ‘*’ token
+      e.g. ATL/CAtlModule.h: expected ‘)’ before ‘*’ token
+      e.g. ATL/CComEnum_IEnumUnknown___GUID_00000100_0000_0000_c000_000000000046_IUnknown___ATL___CopyInt_31c7b073.h: expected template-name before ‘<’ token
+  expected_class_name: 183
+      e.g. ATL/CRegObject.h: expected class-name before ‘{’ token
+      e.g. EA/Audio/Eapd/intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode_.h: expected class-name before ‘{’ token
+      e.g. EA/COM/AutoRefCount_SP__cCinematicManager__cActionData_.h: expected class-name before ‘,’ token
+  template_not_declared: 25
+      e.g. ATL/CComPtrBase_IDispatch_.h: ‘_NoAddRefReleaseOnCComPtr’ in namespace ‘ATL’ does not name a template type
+      e.g. ATL/CComPtrBase_IUnknown_.h: ‘_NoAddRefReleaseOnCComPtr’ in namespace ‘ATL’ does not name a template type
+      e.g. ATL/CComPtr_IDispatch_.h: ‘_NoAddRefReleaseOnCComPtr’ in namespace ‘ATL’ does not name a template type
+  overload_differs_by_return: 3
+      e.g. EA/Swarm/cIEffectsWorld.h: ‘virtual const EA::Swarm::cGlobalParams* EA::Swarm::cIEffectsManager::GlobalParams()’ cannot be overloaded with ‘virtual EA::Swarm::cGlobalParams* EA::Swarm::cIEffectsManager::GlobalParams()’
+      e.g. SP/cSPEffectsWindow/UpdateList/__l8/cEffectsWorldInfo.h: ‘virtual const EA::Swarm::cGlobalParams* EA::Swarm::cIEffectsManager::GlobalParams()’ cannot be overloaded with ‘virtual EA::Swarm::cGlobalParams* EA::Swarm::cIEffectsManager::GlobalParams()’
+      e.g. eastl/vector_EA__Swarm__cIEffectsManager__cEffectInfo_eastl__sp_vector_allocator_.h: ‘virtual const EA::Swarm::cGlobalParams* EA::Swarm::cIEffectsManager::GlobalParams()’ cannot be overloaded with ‘virtual EA::Swarm::cGlobalParams* EA::Swarm::cIEffectsManager::GlobalParams()’
+
+Dumped 2029 failing paths to _tools/failing_list_cp24.txt

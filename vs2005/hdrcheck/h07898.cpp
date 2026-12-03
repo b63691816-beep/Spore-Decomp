@@ -1,0 +1,2 @@
+// eastl/binary_function_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___64069631.h
+#include "eastl/binary_function_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___64069631.h"

@@ -1,0 +1,2 @@
+// eastl/VectorBase_EA__AutoRefCount_SP__cSPPaletteItem__eastl__sp_vector_allocator_.h
+#include "eastl/VectorBase_EA__AutoRefCount_SP__cSPPaletteItem__eastl__sp_vector_allocator_.h"

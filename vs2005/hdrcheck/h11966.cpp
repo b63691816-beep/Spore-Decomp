@@ -1,0 +1,2 @@
+// eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__EA__AutoRefCount_nSPCreatureAnim__lat_2b670a99.h
+#include "eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__EA__AutoRefCount_nSPCreatureAnim__lat_2b670a99.h"

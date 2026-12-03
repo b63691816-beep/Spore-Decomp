@@ -1,0 +1,2 @@
+// EA/Text/Lexer/MatchExpression_EA__Text__Lexer__Both_EA__Text__Lexer__IsSpace_EA__Text__Lexer__LogicalNot_009ef79e.h
+#include "EA/Text/Lexer/MatchExpression_EA__Text__Lexer__Both_EA__Text__Lexer__IsSpace_EA__Text__Lexer__LogicalNot_009ef79e.h"

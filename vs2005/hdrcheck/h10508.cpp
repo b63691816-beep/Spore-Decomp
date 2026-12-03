@@ -1,0 +1,2 @@
+// eastl/less_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int___.h
+#include "eastl/less_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int___.h"

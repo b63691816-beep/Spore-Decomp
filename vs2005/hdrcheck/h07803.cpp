@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___EA__AutoRef_50d2bc6e.h
+#include "eastl/binary_function_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___EA__AutoRef_50d2bc6e.h"

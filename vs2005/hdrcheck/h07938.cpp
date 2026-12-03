@@ -1,0 +1,2 @@
+// eastl/binary_function_nSPCreatureAnim__creature_static_data_const___nSPCreatureAnim__creature_st_27f39ada.h
+#include "eastl/binary_function_nSPCreatureAnim__creature_static_data_const___nSPCreatureAnim__creature_st_27f39ada.h"

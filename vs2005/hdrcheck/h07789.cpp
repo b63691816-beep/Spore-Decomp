@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__AutoRefCount_EA__Swarm__cIVisualEffect__EA__AutoRefCount_EA__Swarm__cI_bf6ca60f.h
+#include "eastl/binary_function_EA__AutoRefCount_EA__Swarm__cIVisualEffect__EA__AutoRefCount_EA__Swarm__cI_bf6ca60f.h"

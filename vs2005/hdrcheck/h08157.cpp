@@ -1,0 +1,2 @@
+// eastl/fixed_map_EA__ResourceMan__Key_EA__AutoRefCount_EA__Audio__ResourceConfiguration__20000_1__59e3b248.h
+#include "eastl/fixed_map_EA__ResourceMan__Key_EA__AutoRefCount_EA__Audio__ResourceConfiguration__20000_1__59e3b248.h"

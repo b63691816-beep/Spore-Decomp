@@ -1,0 +1,2 @@
+// eastl/pair_eastl__rbtree_iterator_eastl__pair_SP__cResourceHandle___const_EA__ResourceMan__Key___aad616be.h
+#include "eastl/pair_eastl__rbtree_iterator_eastl__pair_SP__cResourceHandle___const_EA__ResourceMan__Key___aad616be.h"

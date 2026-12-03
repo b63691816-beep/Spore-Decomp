@@ -1,0 +1,2 @@
+// SP/STLMapsInsertResult_eastl__hash_map_unsigned_int_SP__tAnimalStage_eastl__hash_unsigned_int_acb6548e.h
+#include "SP/STLMapsInsertResult_eastl__hash_map_unsigned_int_SP__tAnimalStage_eastl__hash_unsigned_int_acb6548e.h"

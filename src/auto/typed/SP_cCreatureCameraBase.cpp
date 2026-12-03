@@ -1,0 +1,10 @@
+#include "compat.h"
+#include "SP/cCreatureCameraBase.h"
+
+// SP_cCreatureCameraBase_RotateLeftRight (SporeApp(V2).c:285169, name via by_body, retail body typed by App1.pdb layout)
+void SP::cCreatureCameraBase::RotateLeftRight(float radians)
+{
+  mCameraData.desiredPlayerTheta = radians + mCameraData.desiredPlayerTheta;
+  return;
+}
+

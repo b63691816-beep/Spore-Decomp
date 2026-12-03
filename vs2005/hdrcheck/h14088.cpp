@@ -1,0 +1,2 @@
+// eastl/vector_eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestSc_0bee3beb.h
+#include "eastl/vector_eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestSc_0bee3beb.h"

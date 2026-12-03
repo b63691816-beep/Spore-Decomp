@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_unsigned_int_const__eastl__pair_EA__ResourceMan__Record___int_____.h
+#include "eastl/use_first_eastl__pair_unsigned_int_const__eastl__pair_EA__ResourceMan__Record___int_____.h"

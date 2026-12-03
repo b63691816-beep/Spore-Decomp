@@ -1,0 +1,2 @@
+// eastl/binary_function_eastl__fixed_string_wchar_t_16_1__eastl__fixed_string_wchar_t_16_1__bool_.h
+#include "eastl/binary_function_eastl__fixed_string_wchar_t_16_1__eastl__fixed_string_wchar_t_16_1__bool_.h"

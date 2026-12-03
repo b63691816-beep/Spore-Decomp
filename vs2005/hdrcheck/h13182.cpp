@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_eastl__basic_string_char_eastl__allocator__const__EA__AutoRefCount_E_dc7b6fb0.h
+#include "eastl/use_first_eastl__pair_eastl__basic_string_char_eastl__allocator__const__EA__AutoRefCount_E_dc7b6fb0.h"

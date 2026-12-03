@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_unsigned_int_const__eastl__pair_eastl__bitset_3__EA__ResourceMan__Key_____.h
+#include "eastl/use_first_eastl__pair_unsigned_int_const__eastl__pair_eastl__bitset_3__EA__ResourceMan__Key_____.h"

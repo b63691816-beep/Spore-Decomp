@@ -1,0 +1,2 @@
+// eastl/map_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int__unsign_5f6cf9a6.h
+#include "eastl/map_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int__unsign_5f6cf9a6.h"

@@ -1,0 +1,2 @@
+// eastl/pair_EA__AutoRefCount_EA__Swarm__cIVisualEffect__const__EA__AutoRefCount_SP__cSpatialObject___.h
+#include "eastl/pair_EA__AutoRefCount_EA__Swarm__cIVisualEffect__const__EA__AutoRefCount_SP__cSpatialObject___.h"

@@ -1,0 +1,2 @@
+// eastl/pair_unsigned_int_const__eastl__vector_eastl__pair_EA__COM__AutoRefCount_EA__ResourceMan___c89d78da.h
+#include "eastl/pair_unsigned_int_const__eastl__vector_eastl__pair_EA__COM__AutoRefCount_EA__ResourceMan___c89d78da.h"

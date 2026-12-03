@@ -1,0 +1,2 @@
+// eastl/map_eastl__pair_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___unsigned_in_43a8d074.h
+#include "eastl/map_eastl__pair_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___unsigned_in_43a8d074.h"

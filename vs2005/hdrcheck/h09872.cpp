@@ -1,0 +1,2 @@
+// eastl/hashtable_iterator_eastl__pair_EA__ResourceMan__Key_const__cSPUIImageAtlasMap__AtlasMapInfo__1_0_.h
+#include "eastl/hashtable_iterator_eastl__pair_EA__ResourceMan__Key_const__cSPUIImageAtlasMap__AtlasMapInfo__1_0_.h"

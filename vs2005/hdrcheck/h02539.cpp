@@ -1,0 +1,2 @@
+// EA/UTFWin/SerGetterSetter/Marshaller_EA__RectT_float_____thiscall_EA__UTFWin__Image_____void_const__void____thiscall_055b42e6.h
+#include "EA/UTFWin/SerGetterSetter/Marshaller_EA__RectT_float_____thiscall_EA__UTFWin__Image_____void_const__void____thiscall_055b42e6.h"

@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_wchar_t_const___const_EA__AutoRefCount_EA__XHTML__Resource__IProtoco_9a3dfc8e.h
+#include "eastl/use_first_eastl__pair_wchar_t_const___const_EA__AutoRefCount_EA__XHTML__Resource__IProtoco_9a3dfc8e.h"

@@ -1,0 +1,2 @@
+// eastl/pair_EA__Text__Lexer__IStaticDefinition_char_const__enum_EA__Text__VAlignment__const___EA__f496e129.h
+#include "eastl/pair_EA__Text__Lexer__IStaticDefinition_char_const__enum_EA__Text__VAlignment__const___EA__f496e129.h"

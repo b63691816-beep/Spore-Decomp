@@ -1,0 +1,2 @@
+// eastl/rb_base_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocat_f627b47b.h
+#include "eastl/rb_base_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocat_f627b47b.h"

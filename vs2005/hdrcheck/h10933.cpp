@@ -1,0 +1,2 @@
+// eastl/pair_EA__Text__Lexer__IStaticDefinition_wchar_t_const__enum_EA__Text__DecorationFlags__con_5bb055be.h
+#include "eastl/pair_EA__Text__Lexer__IStaticDefinition_wchar_t_const__enum_EA__Text__DecorationFlags__con_5bb055be.h"

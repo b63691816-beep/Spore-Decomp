@@ -1,0 +1,2 @@
+// EA/UTFWin/SerBaseAdapter_cSPUISwarmEffect_EA__UTFWinControls__BiStateEffect_.h
+#include "EA/UTFWin/SerBaseAdapter_cSPUISwarmEffect_EA__UTFWinControls__BiStateEffect_.h"

@@ -1,0 +1,2 @@
+// SP/cSPToolStrategy/RegisterToolClasses/__l78/cCOMFactory_SP_SimulatorcSPRepairAOEToolStrategy0.h
+#include "SP/cSPToolStrategy/RegisterToolClasses/__l78/cCOMFactory_SP_SimulatorcSPRepairAOEToolStrategy0.h"

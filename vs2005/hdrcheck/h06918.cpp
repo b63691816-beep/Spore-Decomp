@@ -1,0 +1,2 @@
+// eastl/VectorBase_EA__AutoRefCount_SP__cTextureInstance__eastl__sp_vector_allocator_.h
+#include "eastl/VectorBase_EA__AutoRefCount_SP__cTextureInstance__eastl__sp_vector_allocator_.h"

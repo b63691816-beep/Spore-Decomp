@@ -1,0 +1,2 @@
+// eastl/map_enum_SP__cSPBadgeManager__eBadgeEventType_int_eastl__less_enum_SP__cSPBadgeManager__eB_5d69979f.h
+#include "eastl/map_enum_SP__cSPBadgeManager__eBadgeEventType_int_eastl__less_enum_SP__cSPBadgeManager__eB_5d69979f.h"

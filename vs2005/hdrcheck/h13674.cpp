@@ -1,0 +1,2 @@
+// eastl/vector_EA__Text__GlyphLayoutInfo_EA__Allocator__EASTLCoreAllocator_.h
+#include "eastl/vector_EA__Text__GlyphLayoutInfo_EA__Allocator__EASTLCoreAllocator_.h"

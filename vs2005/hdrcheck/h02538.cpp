@@ -1,0 +1,2 @@
+// EA/UTFWin/SerGetterSetter/Marshaller_EA__Point2DT_int_____thiscall_EA__UTFWin__Image_____void_const__void____thiscal_6d090266.h
+#include "EA/UTFWin/SerGetterSetter/Marshaller_EA__Point2DT_int_____thiscall_EA__UTFWin__Image_____void_const__void____thiscal_6d090266.h"

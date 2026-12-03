@@ -1,0 +1,20 @@
+#pragma once
+namespace eastl { class pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse___; }
+#include "eastl/mem_fun_t_void_SP__Pollen__cServerResponse_.h"
+#include "eastl/pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse___.h"
+// Generated from App1.pdb TPI stream - type_index=0x3e50d, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______
+    {
+    public:
+        eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse___ * first;  // 0x0
+        eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse___ * second;  // 0x4
+        pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______(const eastl::pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______ *);
+        pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______(eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse___ * *, eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse___ * *);
+        pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______();
+    };
+
+    static_assert(sizeof(pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______) == 0x8, "eastl::pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Pollen__cServerResponse______ size mismatch vs pre-release PDB");
+}

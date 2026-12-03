@@ -1,0 +1,2 @@
+// eastl/pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__EA__AutoRefCount_nSPCreatureAn_a20db978.h
+#include "eastl/pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__EA__AutoRefCount_nSPCreatureAn_a20db978.h"

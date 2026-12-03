@@ -1,0 +1,2 @@
+// eastl/pair_EA__UTFWin__Renderable2DTextGlyphInfo___EA__UTFWin__Renderable2DTextGlyphInfo___.h
+#include "eastl/pair_EA__UTFWin__Renderable2DTextGlyphInfo___EA__UTFWin__Renderable2DTextGlyphInfo___.h"

@@ -1,0 +1,9 @@
+#include "compat.h"
+#include "rw/graphics/BuildState.h"
+
+// rw_graphics_BuildState_D3D9HasVertexDescriptor (SporeApp(V2).c:2241961, name via by_body, retail body typed by App1.pdb layout)
+unsigned int rw::graphics::BuildState::D3D9HasVertexDescriptor()
+{
+  return m_softStateDirty >> 0x14 & 1;
+}
+

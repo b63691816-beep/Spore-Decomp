@@ -1,0 +1,2 @@
+// eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cICameraController______cd_1520f390.h
+#include "eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cICameraController______cd_1520f390.h"

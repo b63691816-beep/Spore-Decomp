@@ -1,0 +1,2 @@
+// eastl/VectorBase_EA__Text__Typesetter__Item_EA__Allocator__EASTLCoreAllocator_.h
+#include "eastl/VectorBase_EA__Text__Typesetter__Item_EA__Allocator__EASTLCoreAllocator_.h"

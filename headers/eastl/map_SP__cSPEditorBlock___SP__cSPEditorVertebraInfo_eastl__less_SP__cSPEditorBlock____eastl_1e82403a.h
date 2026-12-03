@@ -1,0 +1,33 @@
+#pragma once
+namespace SP { class cSPEditorBlock; }
+namespace SP { class cSPEditorVertebraInfo; }
+namespace eastl { class allocator; }
+namespace eastl { class less_SP__cSPEditorBlock___; }
+#include "eastl/less_SP__cSPEditorBlock___.h"
+#include "eastl/pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo_.h"
+#include "eastl/rbtree_SP__cSPEditorBlock___eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraIn_70853a76.h"
+#include "eastl/rbtree_iterator_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo__eastl__p_09264421.h"
+#include "eastl/use_first_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo___.h"
+// Generated from App1.pdb TPI stream - type_index=0x37b94, size=0x1c
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class map_SP__cSPEditorBlock___SP__cSPEditorVertebraInfo_eastl__less_SP__cSPEditorBlock____eastl__allocator_ : public eastl::rbtree_SP__cSPEditorBlock___eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo__eastl__less_SP__cSPEditorBlock____eastl__allocator_eastl__use_first_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____1_1_
+    {
+    public:
+        map_SP__cSPEditorBlock___SP__cSPEditorVertebraInfo_eastl__less_SP__cSPEditorBlock____eastl__allocator_(const eastl::map_SP__cSPEditorBlock___SP__cSPEditorVertebraInfo_eastl__less_SP__cSPEditorBlock____eastl__allocator_ *);
+        map_SP__cSPEditorBlock___SP__cSPEditorVertebraInfo_eastl__less_SP__cSPEditorBlock____eastl__allocator_(const eastl::less_SP__cSPEditorBlock___ *, const eastl::allocator *);
+        map_SP__cSPEditorBlock___SP__cSPEditorVertebraInfo_eastl__less_SP__cSPEditorBlock____eastl__allocator_(const eastl::allocator *);
+        eastl::rbtree_iterator_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo__eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____ erase(eastl::rbtree_iterator_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo__eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____, eastl::rbtree_iterator_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo__eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____);
+        eastl::rbtree_iterator_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo__eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____ erase(eastl::rbtree_iterator_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo__eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____);
+        unsigned int erase(SP::cSPEditorBlock * *);
+        unsigned int count(SP::cSPEditorBlock * *);
+        eastl::pair<eastl::rbtree_iterator_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo__eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____,eastl::rbtree_iterator_eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo__eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____eastl__pair_SP__cSPEditorBlock___const_SP__cSPEditorVertebraInfo____ > equal_range(SP::cSPEditorBlock * *);
+        SP::cSPEditorVertebraInfo * operator[](SP::cSPEditorBlock * *);
+        ~map_SP__cSPEditorBlock___SP__cSPEditorVertebraInfo_eastl__less_SP__cSPEditorBlock____eastl__allocator_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(map_SP__cSPEditorBlock___SP__cSPEditorVertebraInfo_eastl__less_SP__cSPEditorBlock____eastl__allocator_) == 0x1c, "eastl::map_SP__cSPEditorBlock___SP__cSPEditorVertebraInfo_eastl__less_SP__cSPEditorBlock____eastl__allocator_ size mismatch vs pre-release PDB");
+}

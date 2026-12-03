@@ -1,0 +1,2 @@
+// eastl/pair_eastl__pair_unsigned_int_SP__cFishingHotSpot____eastl__pair_unsigned_int_SP__cFishing_c1146293.h
+#include "eastl/pair_eastl__pair_unsigned_int_SP__cFishingHotSpot____eastl__pair_unsigned_int_SP__cFishing_c1146293.h"

@@ -1,0 +1,2 @@
+// SP/STLMapsInsertResult_eastl__map_unsigned_int_enum_SP__cSPBadgeManager__eBadgeStatus_eastl___e0af2c87.h
+#include "SP/STLMapsInsertResult_eastl__map_unsigned_int_enum_SP__cSPBadgeManager__eBadgeStatus_eastl___e0af2c87.h"

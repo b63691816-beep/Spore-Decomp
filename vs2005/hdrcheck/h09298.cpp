@@ -1,0 +1,2 @@
+// eastl/hash_map_unsigned_int_eastl__vector_eastl__pair_EA__COM__AutoRefCount_EA__ResourceMan__Fac_25ab4750.h
+#include "eastl/hash_map_unsigned_int_eastl__vector_eastl__pair_EA__COM__AutoRefCount_EA__ResourceMan__Fac_25ab4750.h"

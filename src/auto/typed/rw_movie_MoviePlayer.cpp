@@ -1,0 +1,12 @@
+#include "compat.h"
+#include "rw/movie/MoviePlayer.h"
+
+// rw_movie_MoviePlayer_IsFinished (SporeApp(V2).c:1872544, name via by_body, retail body typed by App1.pdb layout)
+bool8 rw::movie::MoviePlayer::IsFinished()
+{
+  if ((mState != 5) && (mState != 6)) {
+    return 0;
+  }
+  return 1;
+}
+

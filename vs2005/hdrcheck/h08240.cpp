@@ -1,0 +1,2 @@
+// eastl/fixed_vector_EA__AutoRefCount_EA__ResourceMan__Resource__4_1_.h
+#include "eastl/fixed_vector_EA__AutoRefCount_EA__ResourceMan__Resource__4_1_.h"

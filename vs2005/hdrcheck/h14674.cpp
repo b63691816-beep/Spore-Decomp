@@ -1,0 +1,2 @@
+// rw/DeprecatedProxied_unsigned_int____cdecl___void___unsigned_int_unsigned_int__.h
+#include "rw/DeprecatedProxied_unsigned_int____cdecl___void___unsigned_int_unsigned_int__.h"

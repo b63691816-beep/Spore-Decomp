@@ -1,0 +1,41 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0x2107e
+
+namespace SP {
+    enum tCRGEvents {
+        kCRGEvent_Start = 1395996118,
+        kCRGEvent_EarnedDNA = 1395996120,
+        kCRGEvent_UnlockedPart = 1395996121,
+        kCRGEvent_NewPosseMember = 1395996122,
+        kCRGEvent_TargetedCreature = 1395996123,
+        kCRGEvent_LevelUp = 1395996125,
+        kCRGEvent_WantToLevelUp = 88015721,
+        kCRGEvent_AvatarDamaged = 1395996126,
+        kCRGEvent_AteFood = -748824381,
+        kCRGEvent_HealedSelf = 324917434,
+        kCRGEvent_Mated = 861788347,
+        kCRGEvent_UpgradingToTribe = -748806311,
+        kCRGEvent_EnteredEditor = 325001653,
+        kCRGEvent_SocialFailure = -740265510,
+        kCRGEvent_UpgradedNest = -202612433,
+        kCRGEvent_EatFruit = -751487445,
+        kCRGEvent_PokeCarcass = -751487443,
+        kCRGEvent_KillCreature = -751487444,
+        kCRGEvent_EatEgg = -751487442,
+        kCRGEvent_MateStart = -751487441,
+        kCRGEvent_Mate = -751487440,
+        kCRGEvent_SkipSequence = -751487438,
+        kCRGEvent_RestartGame = -751487437,
+        kCRGEvent_UnlockRandomItem = -751487436,
+        kCRGEvent_GiveUnlockPoints = -751487435,
+        kCRGEvent_PickUpObject = -751487434,
+        kCRGEvent_AvatarFightStatus = -751487433,
+        kCRGEvent_DigUpObject = -751487432,
+        kCRGEvent_AvatarDied = -751487431,
+        kCRGEvent_UnlockOneNextLevelPart = -751487430,
+        kCRGEvent_UnlockRowOfPartsToColumn = 87498513,
+        kCRGEvent_AddedDNAPoints = 73054574,
+        kCRGEvent_LevelUpUnlockParts = 77289175,
+        kCRGEvent_CinematicFinished = 89813288,
+    };
+}

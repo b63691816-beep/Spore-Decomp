@@ -1,0 +1,4 @@
+Chunked scan (scan_chunk.py, 3 chunks due to 1-core sandbox timeout limits)
+Всего заголовков: 15127
+OK (компилируются изолированно): 13149
+С ошибками: 1978

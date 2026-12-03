@@ -1,0 +1,20 @@
+#pragma once
+namespace eastl { class rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup____; }
+#include "eastl/pair_int_const__SP__cSPTextGroup_.h"
+#include "eastl/rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTex_c6e9c06e.h"
+// Generated from App1.pdb TPI stream - type_index=0x32f06, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class pair_eastl__rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup_____bool_
+    {
+    public:
+        eastl::rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup____ first;  // 0x0
+        bool8 second;  // 0x4
+        pair_eastl__rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup_____bool_(const eastl::pair_eastl__rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup_____bool_ *);
+        pair_eastl__rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup_____bool_(const eastl::rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup____ *, const bool8 *);
+        pair_eastl__rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup_____bool_();
+    };
+
+    static_assert(sizeof(pair_eastl__rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup_____bool_) == 0x8, "eastl::pair_eastl__rbtree_iterator_eastl__pair_int_const__SP__cSPTextGroup__eastl__pair_int_const__SP__cSPTextGroup____eastl__pair_int_const__SP__cSPTextGroup_____bool_ size mismatch vs pre-release PDB");
+}

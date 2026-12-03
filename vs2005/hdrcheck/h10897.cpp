@@ -1,0 +1,2 @@
+// eastl/pair_EA__ResourceMan__Key_const__SP__cSPArchetypesDebugWindow__cSpeciesQueryInfo_.h
+#include "eastl/pair_EA__ResourceMan__Key_const__SP__cSPArchetypesDebugWindow__cSpeciesQueryInfo_.h"

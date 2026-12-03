@@ -1,0 +1,2 @@
+// eastl/generic_iterator_void____cdecl____bool_SP__cResourceBase____void_.h
+#include "eastl/generic_iterator_void____cdecl____bool_SP__cResourceBase____void_.h"

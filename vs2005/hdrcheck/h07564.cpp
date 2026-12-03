@@ -1,0 +1,2 @@
+// eastl/VectorBase_rw__audio__core__PlugInConfig_eastl__fixed_vector_allocator_12_30_4_0_0___.h
+#include "eastl/VectorBase_rw__audio__core__PlugInConfig_eastl__fixed_vector_allocator_12_30_4_0_0___.h"

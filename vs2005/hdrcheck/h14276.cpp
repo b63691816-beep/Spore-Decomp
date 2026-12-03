@@ -1,0 +1,2 @@
+// eastl/vector_nSPCreatureAnim__latest_version__animation_static_data___eastl__sp_vector_allocator_.h
+#include "eastl/vector_nSPCreatureAnim__latest_version__animation_static_data___eastl__sp_vector_allocator_.h"

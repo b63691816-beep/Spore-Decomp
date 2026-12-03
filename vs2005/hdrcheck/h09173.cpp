@@ -1,0 +1,2 @@
+// eastl/hash_map_EA__ResourceMan__Key_cSPUIImageAtlasMap__AtlasMapInfo_EA__ResourceMan__KeyHash_ea_fdeb704d.h
+#include "eastl/hash_map_EA__ResourceMan__Key_cSPUIImageAtlasMap__AtlasMapInfo_EA__ResourceMan__KeyHash_ea_fdeb704d.h"

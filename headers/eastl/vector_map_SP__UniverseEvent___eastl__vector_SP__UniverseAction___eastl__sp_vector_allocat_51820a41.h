@@ -1,0 +1,48 @@
+#pragma once
+namespace SP { class UniverseEvent; }
+namespace eastl { class allocator; }
+namespace eastl { class less_SP__UniverseEvent___; }
+namespace eastl { class pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___; }
+namespace eastl { class vector_SP__UniverseAction___eastl__sp_vector_allocator_; }
+#include "eastl/less_SP__UniverseEvent___.h"
+#include "eastl/map_value_compare_SP__UniverseEvent___eastl__pair_SP__UniverseEvent___eastl__vector_SP__Un_085d287b.h"
+#include "eastl/pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___.h"
+#include "eastl/vector_SP__UniverseAction___eastl__sp_vector_allocator_.h"
+#include "eastl/vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_11b6c83e.h"
+// Generated from App1.pdb TPI stream - type_index=0x2337d, size=0x14
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___ : public eastl::vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator_
+    {
+    protected:
+        eastl::map_value_compare_SP__UniverseEvent___eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__less_SP__UniverseEvent_____ mCompare;  // 0x10
+    public:
+        vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___(const eastl::vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___ *);
+        vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___(const eastl::less_SP__UniverseEvent___ *, const eastl::allocator *);
+        vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___(const eastl::allocator *);
+        vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___();
+        void swap(eastl::vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___ *);
+        eastl::less_SP__UniverseEvent___ key_comp();
+        eastl::map_value_compare_SP__UniverseEvent___eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__less_SP__UniverseEvent_____ value_comp();
+        eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ * insert(eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ *, const eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ *);
+        eastl::pair<eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ *,bool> insert(const eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ *);
+        unsigned int erase(SP::UniverseEvent * *);
+        eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ * erase(eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ *, eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ *);
+        eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ * erase(eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ *);
+        const eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ * find(SP::UniverseEvent * *) const;
+        eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ * find(SP::UniverseEvent * *);
+        unsigned int count(SP::UniverseEvent * *);
+        const eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ * lower_bound(SP::UniverseEvent * *) const;
+        eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ * lower_bound(SP::UniverseEvent * *);
+        const eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ * upper_bound(SP::UniverseEvent * *) const;
+        eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ * upper_bound(SP::UniverseEvent * *);
+        eastl::pair<eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ const *,eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ const *> equal_range(SP::UniverseEvent * *) const;
+        eastl::pair<eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ *,eastl::pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator___ *> equal_range(SP::UniverseEvent * *);
+        eastl::vector_SP__UniverseAction___eastl__sp_vector_allocator_ * operator[](SP::UniverseEvent * *);
+        ~vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___) == 0x14, "eastl::vector_map_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator__eastl__less_SP__UniverseEvent____eastl__allocator_eastl__vector_eastl__pair_SP__UniverseEvent___eastl__vector_SP__UniverseAction___eastl__sp_vector_allocator____eastl__allocator___ size mismatch vs pre-release PDB");
+}

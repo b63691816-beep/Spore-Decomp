@@ -1,0 +1,2 @@
+// eastl/pair_unsigned_int_EA__AutoRefCount_EA__Audio__IPrimitive___.h
+#include "eastl/pair_unsigned_int_EA__AutoRefCount_EA__Audio__IPrimitive___.h"

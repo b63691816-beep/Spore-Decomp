@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__Text__Rectangle_EA__Text__Rectangle_bool_.h
+#include "eastl/binary_function_EA__Text__Rectangle_EA__Text__Rectangle_bool_.h"

@@ -1,0 +1,2 @@
+// eastl/pair_EA__ResourceMan__Key_eastl__basic_string_char_eastl__allocator___.h
+#include "eastl/pair_EA__ResourceMan__Key_eastl__basic_string_char_eastl__allocator___.h"

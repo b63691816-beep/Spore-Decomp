@@ -1,0 +1,2 @@
+// eastl/generic_iterator_SP__cHappinessManager__DEPRECATED__cHappinessEvent_____void_.h
+#include "eastl/generic_iterator_SP__cHappinessManager__DEPRECATED__cHappinessEvent_____void_.h"

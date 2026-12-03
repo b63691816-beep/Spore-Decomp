@@ -1,0 +1,2 @@
+// eastl/binary_function_SP__cCivilization___SP__cCivilization___bool_.h
+#include "eastl/binary_function_SP__cCivilization___SP__cCivilization___bool_.h"

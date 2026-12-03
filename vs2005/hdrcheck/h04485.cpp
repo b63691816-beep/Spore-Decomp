@@ -1,0 +1,2 @@
+// SP/cGamePersistenceManager/InitGonzagoSubsystem/__l8/cCOMFactory_SP_SimulatorcGameBundleSimulator__DEPRECATED0.h
+#include "SP/cGamePersistenceManager/InitGonzagoSubsystem/__l8/cCOMFactory_SP_SimulatorcGameBundleSimulator__DEPRECATED0.h"

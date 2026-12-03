@@ -1,0 +1,48 @@
+#pragma once
+#include "SP/Feed/AtomParser_char16less.h"
+namespace eastl { class allocator; }
+namespace eastl { class mem_fun_t_void_SP__Feed__AtomParser_; }
+namespace eastl { class pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___; }
+#include "eastl/map_value_compare_wchar_t_const___eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Fe_30665de3.h"
+#include "eastl/mem_fun_t_void_SP__Feed__AtomParser_.h"
+#include "eastl/pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser______bool_.h"
+#include "eastl/pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser______eastl__pa_cc9138b5.h"
+#include "eastl/pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___.h"
+#include "eastl/vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator_.h"
+// Generated from App1.pdb TPI stream - type_index=0x1013e, size=0x14
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___ : public eastl::vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator_
+    {
+    protected:
+        eastl::map_value_compare_wchar_t_const___eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____SP__Feed__AtomParser__char16less_ mCompare;  // 0x10
+    public:
+        vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___(const eastl::vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___ *);
+        vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___(const SP::Feed::AtomParser_char16less *, const eastl::allocator *);
+        vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___(const eastl::allocator *);
+        vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___();
+        void swap(eastl::vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___ *);
+        SP::Feed::AtomParser_char16less key_comp();
+        eastl::map_value_compare_wchar_t_const___eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____SP__Feed__AtomParser__char16less_ value_comp();
+        eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ * insert(eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ *, const eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ *);
+        eastl::pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser______bool_ insert(const eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ *);
+        unsigned int erase(const wchar_t * *);
+        eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ * erase(eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ *, eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ *);
+        eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ * erase(eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ *);
+        const eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ * find(const wchar_t * *) const;
+        eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ * find(const wchar_t * *);
+        unsigned int count(const wchar_t * *);
+        const eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ * lower_bound(const wchar_t * *) const;
+        eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ * lower_bound(const wchar_t * *);
+        const eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ * upper_bound(const wchar_t * *) const;
+        eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ * upper_bound(const wchar_t * *);
+        eastl::pair<eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ const *,eastl::pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser___ const *> equal_range(const wchar_t * *) const;
+        eastl::pair_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser______eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser______ equal_range(const wchar_t * *);
+        eastl::mem_fun_t_void_SP__Feed__AtomParser_ * operator[](const wchar_t * *);
+        ~vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___) == 0x14, "eastl::vector_map_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser__SP__Feed__AtomParser__char16less_eastl__allocator_eastl__vector_eastl__pair_wchar_t_const___eastl__mem_fun_t_void_SP__Feed__AtomParser____eastl__allocator___ size mismatch vs pre-release PDB");
+}

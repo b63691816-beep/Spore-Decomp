@@ -1,0 +1,2 @@
+// eastl/binary_function_eastl__pair_int_float__eastl__pair_int_float__bool_.h
+#include "eastl/binary_function_eastl__pair_int_float__eastl__pair_int_float__bool_.h"

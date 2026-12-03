@@ -1,0 +1,38 @@
+#pragma once
+#include "eastl/rbtree_node_base.h"
+#include "EA/Sockets/NameLookup.h"
+#include "EA/COM/AutoRefCount_EA__Internet__HTTPRequest_.h"
+#include "EA/COM/AutoRefCount_EA__Internet__HTTPResponse_.h"
+#include "EA/COM/AutoRefCount_EA__Internet__HTTPClient_.h"
+#include "EA/COM/AutoRefCount_EA__Sockets__IStreamSocket_.h"
+#include "EA/Thread/Thread.h"
+#include "SP/cPollinator_cActiveTransaction.h"
+#include "EA/AutoRefCount_EA__Internet__HTTPRequest_.h"
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+#include "EA/Internet/HTTPClient.h"
+namespace eastl { class pair_unsigned_int_const__SP__cPollinator__cActiveTransaction_; }
+namespace eastl { class rbtree_node_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction___; }
+#include "eastl/pair_unsigned_int_const__SP__cPollinator__cActiveTransaction_.h"
+#include "eastl/rbtree_node_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction___.h"
+// Generated from App1.pdb TPI stream - type_index=0x3e45f, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____
+    {
+    public:
+        eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction___ * mpNode;  // 0x0
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____(const eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____ *);
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____(const eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction___ *);
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____();
+        eastl::pair_unsigned_int_const__SP__cPollinator__cActiveTransaction_ * operator*();
+        eastl::pair_unsigned_int_const__SP__cPollinator__cActiveTransaction_ * operator->();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____ operator++(int);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____ * operator++();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____ operator--(int);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____ * operator--();
+    };
+
+    static_assert(sizeof(rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____) == 0x4, "eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction__eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____eastl__pair_unsigned_int_const__SP__cPollinator__cActiveTransaction____ size mismatch vs pre-release PDB");
+}

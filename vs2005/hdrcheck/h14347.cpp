@@ -1,0 +1,2 @@
+// eastl/vector_spstl__sp_fixed_vector_SP__tVignetteEntry_8__eastl__sp_vector_allocator_.h
+#include "eastl/vector_spstl__sp_fixed_vector_SP__tVignetteEntry_8__eastl__sp_vector_allocator_.h"

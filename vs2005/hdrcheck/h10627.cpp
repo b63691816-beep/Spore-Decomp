@@ -1,0 +1,2 @@
+// eastl/map_EA__ResourceMan__Key_unsigned_int_eastl__less_EA__ResourceMan__Key__eastl__allocator_.h
+#include "eastl/map_EA__ResourceMan__Key_unsigned_int_eastl__less_EA__ResourceMan__Key__eastl__allocator_.h"

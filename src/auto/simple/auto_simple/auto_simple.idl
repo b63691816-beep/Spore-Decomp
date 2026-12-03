@@ -1,0 +1,18 @@
+// auto_simple.idl : IDL source for auto_simple
+//
+
+// This file will be processed by the MIDL tool to
+// produce the type library (auto_simple.tlb) and marshalling code.
+
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	uuid(9008719B-DB8A-4B26-BFE1-02EC6553ABE2),
+	version(1.0),
+	helpstring("auto_simple 1.0 Type Library")
+]
+library auto_simpleLib
+{
+	importlib("stdole2.tlb");
+};

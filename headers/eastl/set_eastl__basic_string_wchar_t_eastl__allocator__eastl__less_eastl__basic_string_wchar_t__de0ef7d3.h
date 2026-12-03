@@ -1,0 +1,31 @@
+#pragma once
+namespace eastl { class allocator; }
+namespace eastl { class basic_string_wchar_t_eastl__allocator_; }
+namespace eastl { class less_eastl__basic_string_wchar_t_eastl__allocator___; }
+#include "eastl/basic_string_wchar_t_eastl__allocator_.h"
+#include "eastl/less_eastl__basic_string_wchar_t_eastl__allocator___.h"
+#include "eastl/rbtree_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__al_2961d1ae.h"
+#include "eastl/rbtree_iterator_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t__5ffd5aad.h"
+#include "eastl/use_self_eastl__basic_string_wchar_t_eastl__allocator___.h"
+// Generated from App1.pdb TPI stream - type_index=0x1f15c, size=0x1c
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class set_eastl__basic_string_wchar_t_eastl__allocator__eastl__less_eastl__basic_string_wchar_t_eastl__allocator____eastl__allocator_ : public eastl::rbtree_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__allocator__eastl__less_eastl__basic_string_wchar_t_eastl__allocator____eastl__allocator_eastl__use_self_eastl__basic_string_wchar_t_eastl__allocator____0_1_
+    {
+    public:
+        set_eastl__basic_string_wchar_t_eastl__allocator__eastl__less_eastl__basic_string_wchar_t_eastl__allocator____eastl__allocator_(const eastl::set_eastl__basic_string_wchar_t_eastl__allocator__eastl__less_eastl__basic_string_wchar_t_eastl__allocator____eastl__allocator_ *);
+        set_eastl__basic_string_wchar_t_eastl__allocator__eastl__less_eastl__basic_string_wchar_t_eastl__allocator____eastl__allocator_(const eastl::less_eastl__basic_string_wchar_t_eastl__allocator___ *, const eastl::allocator *);
+        set_eastl__basic_string_wchar_t_eastl__allocator__eastl__less_eastl__basic_string_wchar_t_eastl__allocator____eastl__allocator_(const eastl::allocator *);
+        eastl::rbtree_iterator_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__allocator__const___eastl__basic_string_wchar_t_eastl__allocator__const___ erase(eastl::rbtree_iterator_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__allocator__const___eastl__basic_string_wchar_t_eastl__allocator__const___, eastl::rbtree_iterator_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__allocator__const___eastl__basic_string_wchar_t_eastl__allocator__const___);
+        eastl::rbtree_iterator_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__allocator__const___eastl__basic_string_wchar_t_eastl__allocator__const___ erase(eastl::rbtree_iterator_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__allocator__const___eastl__basic_string_wchar_t_eastl__allocator__const___);
+        unsigned int erase(const eastl::basic_string_wchar_t_eastl__allocator_ *);
+        unsigned int count(const eastl::basic_string_wchar_t_eastl__allocator_ *);
+        eastl::pair<eastl::rbtree_iterator_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__allocator__const___eastl__basic_string_wchar_t_eastl__allocator__const___,eastl::rbtree_iterator_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__allocator__const___eastl__basic_string_wchar_t_eastl__allocator__const___ > equal_range(const eastl::basic_string_wchar_t_eastl__allocator_ *);
+        ~set_eastl__basic_string_wchar_t_eastl__allocator__eastl__less_eastl__basic_string_wchar_t_eastl__allocator____eastl__allocator_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(set_eastl__basic_string_wchar_t_eastl__allocator__eastl__less_eastl__basic_string_wchar_t_eastl__allocator____eastl__allocator_) == 0x1c, "eastl::set_eastl__basic_string_wchar_t_eastl__allocator__eastl__less_eastl__basic_string_wchar_t_eastl__allocator____eastl__allocator_ size mismatch vs pre-release PDB");
+}

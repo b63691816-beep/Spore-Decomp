@@ -1,0 +1,50 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0x2fa0e
+
+namespace EA {
+    namespace Internet {
+        enum HTTPStatusCode {
+            kHTTPStatusCodeUnknown = 0,
+            kHTTPStatusCodeContinue = 100,
+            kHTTPStatusCodeSwitchingProtocols = 101,
+            kHTTPStatusCodeOK = 200,
+            kHTTPStatusCodeCreated = 201,
+            kHTTPStatusCodeAccepted = 202,
+            kHTTPStatusCodeNonAuthoritativeInformation = 203,
+            kHTTPStatusCodeNoContent = 204,
+            kHTTPStatusCodeResetContent = 205,
+            kHTTPStatusCodePartialContent = 206,
+            kHTTPStatusCodeMultipleChoices = 300,
+            kHTTPStatusCodeMovedPermanently = 301,
+            kHTTPStatusCodeMovedTemporarily = 302,
+            kHTTPStatusCodeSeeOther = 303,
+            kHTTPStatusCodeNotModified = 304,
+            kHTTPStatusCodeUseProxy = 305,
+            kHTTPStatusCodeTemporaryRedirect = 307,
+            kHTTPStatusCodeBadRequest = 400,
+            kHTTPStatusCodeUnauthorized = 401,
+            kHTTPStatusCodePaymentRequired = 402,
+            kHTTPStatusCodeForbidden = 403,
+            kHTTPStatusCodeNotFound = 404,
+            kHTTPStatusCodeMethodNotAllowed = 405,
+            kHTTPStatusCodeNotAcceptable = 406,
+            kHTTPStatusCodeProxyAuthenticationRequired = 407,
+            kHTTPStatusCodeRequestTimeOut = 408,
+            kHTTPStatusCodeConflict = 409,
+            kHTTPStatusCodeGone = 410,
+            kHTTPStatusCodeLengthRequired = 411,
+            kHTTPStatusCodePreconditionFailed = 412,
+            kHTTPStatusCodeRequestEntityTooLarge = 413,
+            kHTTPStatusCodeRequestURITooLarge = 414,
+            kHTTPStatusCodeUnsupportedMediaType = 415,
+            kHTTPStatusCodeRequestRangeNotSatisfiable = 416,
+            kHTTPStatusCodeExpectationFailed = 417,
+            kHTTPStatusCodeInternalServerError = 500,
+            kHTTPStatusCodeNotImplemented = 501,
+            kHTTPStatusCodeBadGateway = 502,
+            kHTTPStatusCodeServiceUnavailable = 503,
+            kHTTPStatusCodeGatewayTimeOut = 504,
+            kHTTPStatusCodeHTTPVersionNotSupported = 505,
+        };
+    }
+}

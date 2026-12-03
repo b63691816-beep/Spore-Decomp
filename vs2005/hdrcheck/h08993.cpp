@@ -1,0 +1,2 @@
+// eastl/hash_code_base_EA__Text__GlyphCache__GlyphInfo_eastl__pair_EA__Text__GlyphCache__GlyphInfo_80cbd4ff.h
+#include "eastl/hash_code_base_EA__Text__GlyphCache__GlyphInfo_eastl__pair_EA__Text__GlyphCache__GlyphInfo_80cbd4ff.h"

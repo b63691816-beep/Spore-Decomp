@@ -1,0 +1,2 @@
+// eastl/map_value_compare_unsigned_int_eastl__pair_unsigned_int_SP__cFishingHotSpot__eastl__less_u_c838f811.h
+#include "eastl/map_value_compare_unsigned_int_eastl__pair_unsigned_int_SP__cFishingHotSpot__eastl__less_u_c838f811.h"

@@ -1,0 +1,2 @@
+// eastl/rbtree_node_eastl__pair_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_4e609b8c.h
+#include "eastl/rbtree_node_eastl__pair_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_4e609b8c.h"

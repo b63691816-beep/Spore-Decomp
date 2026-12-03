@@ -1,0 +1,2 @@
+// eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__EA__Text__StyleManager__TextSt_6b2b2ad5.h
+#include "eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__EA__Text__StyleManager__TextSt_6b2b2ad5.h"

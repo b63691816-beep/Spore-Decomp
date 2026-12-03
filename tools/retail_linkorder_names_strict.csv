@@ -1,0 +1,6 @@
+retail_func,name,source
+FUN_00854ea0,jpeg_destroy,link-order
+FUN_00a10e60,EA::Audio::ConfigurationAggregate::`scalar deleting destructor',link-order
+FUN_00fcbec0,rw::movie::MovieRenderer::Pause,link-order
+FUN_011e6c50,rw::core::filesys::Stream::IsEndOfStream,link-order
+FUN_01204380,rw::collision::KDTree::LineQuery::GetNext,link-order

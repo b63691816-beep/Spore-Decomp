@@ -1,0 +1,20 @@
+#pragma once
+namespace eastl { class rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString____; }
+#include "eastl/pair_unsigned_int_const__SP__cString_.h"
+#include "eastl/rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_cons_d312cebc.h"
+// Generated from App1.pdb TPI stream - type_index=0x1b5f4, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString_____bool_
+    {
+    public:
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString____ first;  // 0x0
+        bool8 second;  // 0x4
+        pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString_____bool_(const eastl::pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString_____bool_ *);
+        pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString_____bool_(const eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString____ *, const bool8 *);
+        pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString_____bool_();
+    };
+
+    static_assert(sizeof(pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString_____bool_) == 0x8, "eastl::pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__SP__cString__eastl__pair_unsigned_int_const__SP__cString____eastl__pair_unsigned_int_const__SP__cString_____bool_ size mismatch vs pre-release PDB");
+}

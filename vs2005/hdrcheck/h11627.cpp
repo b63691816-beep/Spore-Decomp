@@ -1,0 +1,2 @@
+// eastl/pair_unsigned_int_SP__cEffectsRenderer__cTextureParticleSet___.h
+#include "eastl/pair_unsigned_int_SP__cEffectsRenderer__cTextureParticleSet___.h"

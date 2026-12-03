@@ -1,0 +1,2 @@
+// eastl/hash_map_unsigned_int_EA__Audio__IEmitter______cdecl___void__eastl__hash_unsigned_int__eas_c9fdab6c.h
+#include "eastl/hash_map_unsigned_int_EA__Audio__IEmitter______cdecl___void__eastl__hash_unsigned_int__eas_c9fdab6c.h"

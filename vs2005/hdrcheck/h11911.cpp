@@ -1,0 +1,2 @@
+// eastl/rb_base_enum_EA__COM__ClassId_eastl__pair_enum_EA__COM__ClassId_const__eastl__basic_string_a30e3285.h
+#include "eastl/rb_base_enum_EA__COM__ClassId_eastl__pair_enum_EA__COM__ClassId_const__eastl__basic_string_a30e3285.h"

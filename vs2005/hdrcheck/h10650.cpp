@@ -1,0 +1,2 @@
+// eastl/map_SP__cSpatialObject___cSPVector3_eastl__less_SP__cSpatialObject____eastl__allocator_.h
+#include "eastl/map_SP__cSpatialObject___cSPVector3_eastl__less_SP__cSpatialObject____eastl__allocator_.h"

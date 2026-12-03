@@ -1,0 +1,2 @@
+// EA/UTFWin/SerBaseAdapter_cSPUIBehaviorTimeFunctionRamp_cSPUIBehaviorTimeFunction_.h
+#include "EA/UTFWin/SerBaseAdapter_cSPUIBehaviorTimeFunctionRamp_cSPUIBehaviorTimeFunction_.h"

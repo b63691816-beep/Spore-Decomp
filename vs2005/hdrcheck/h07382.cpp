@@ -1,0 +1,2 @@
+// eastl/VectorBase_eastl__pair_EA__COM__AutoRefCount_EA__ResourceMan__Factory__int__EA__Allocator__f58abc46.h
+#include "eastl/VectorBase_eastl__pair_EA__COM__AutoRefCount_EA__ResourceMan__Factory__int__EA__Allocator__f58abc46.h"

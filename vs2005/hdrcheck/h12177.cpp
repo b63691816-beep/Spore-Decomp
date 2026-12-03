@@ -1,0 +1,2 @@
+// eastl/rbtree_iterator_EA__AutoRefCount_SP__cSPCreatureCitizen__EA__AutoRefCount_SP__cSPCreatureC_19300b7b.h
+#include "eastl/rbtree_iterator_EA__AutoRefCount_SP__cSPCreatureCitizen__EA__AutoRefCount_SP__cSPCreatureC_19300b7b.h"

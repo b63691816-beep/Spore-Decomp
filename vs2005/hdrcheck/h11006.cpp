@@ -1,0 +1,2 @@
+// eastl/pair_bool____cdecl___char_const___void___void___void___void___void____void___.h
+#include "eastl/pair_bool____cdecl___char_const___void___void___void___void___void____void___.h"

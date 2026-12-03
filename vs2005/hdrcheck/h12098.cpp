@@ -1,0 +1,2 @@
+// eastl/rbtree_SP__cResourceHandle___eastl__pair_SP__cResourceHandle___const_EA__ResourceMan__Key__0aac1a2b.h
+#include "eastl/rbtree_SP__cResourceHandle___eastl__pair_SP__cResourceHandle___const_EA__ResourceMan__Key__0aac1a2b.h"

@@ -1,0 +1,2 @@
+// rw/FixedVector_rw__graphics__RenderObject___rw__graphics__RenderObjectPtrMemoryDumpTraits_.h
+#include "rw/FixedVector_rw__graphics__RenderObject___rw__graphics__RenderObjectPtrMemoryDumpTraits_.h"

@@ -1,0 +1,2 @@
+// eastl/rb_base_EA__AutoRefCount_SP__cSPCreatureCitizen__EA__AutoRefCount_SP__cSPCreatureCitizen___daed448e.h
+#include "eastl/rb_base_EA__AutoRefCount_SP__cSPCreatureCitizen__EA__AutoRefCount_SP__cSPCreatureCitizen___daed448e.h"

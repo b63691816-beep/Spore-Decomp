@@ -1,0 +1,56 @@
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual C++ Express 2008
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "auto_stubbed", "auto_stubbed.vcproj", "{684702E1-37D2-421B-A387-F180116372B2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "headers_check", "headers_check.vcproj", "{00B84462-455A-4AB7-80A0-B9D00F79CF60}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "headers_layout", "headers_layout.vcproj", "{23920075-5C72-444F-A8BB-D529AE64F3AC}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "auto_simple", "src\auto\simple\auto_simple\auto_simple.vcproj", "{9254D7A4-6910-4750-B5A4-5899208321E2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "auto_simplePS", "src\auto\simple\auto_simple\auto_simplePS.vcproj", "{6721F56B-7079-4549-B6F7-66E1DD38B270}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9254D7A4-6910-4750-B5A4-5899208321E2} = {9254D7A4-6910-4750-B5A4-5899208321E2}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "OpenSporeExe", "OpenSporeExe.vcproj", "{FEA9400E-5A9C-4912-AD52-FE87A08306CD}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "OpenSporeCTier", "OpenSporeCTier.vcproj", "{E679BA87-D118-427A-9494-CA581DBF8024}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{684702E1-37D2-421B-A387-F180116372B2}.Debug|Win32.ActiveCfg = Debug|Win32
+		{684702E1-37D2-421B-A387-F180116372B2}.Debug|Win32.Build.0 = Debug|Win32
+		{684702E1-37D2-421B-A387-F180116372B2}.Release|Win32.ActiveCfg = Release|Win32
+		{684702E1-37D2-421B-A387-F180116372B2}.Release|Win32.Build.0 = Release|Win32
+		{00B84462-455A-4AB7-80A0-B9D00F79CF60}.Debug|Win32.ActiveCfg = Debug|Win32
+		{00B84462-455A-4AB7-80A0-B9D00F79CF60}.Debug|Win32.Build.0 = Debug|Win32
+		{00B84462-455A-4AB7-80A0-B9D00F79CF60}.Release|Win32.ActiveCfg = Release|Win32
+		{00B84462-455A-4AB7-80A0-B9D00F79CF60}.Release|Win32.Build.0 = Release|Win32
+		{23920075-5C72-444F-A8BB-D529AE64F3AC}.Debug|Win32.ActiveCfg = Debug|Win32
+		{23920075-5C72-444F-A8BB-D529AE64F3AC}.Debug|Win32.Build.0 = Debug|Win32
+		{23920075-5C72-444F-A8BB-D529AE64F3AC}.Release|Win32.ActiveCfg = Release|Win32
+		{23920075-5C72-444F-A8BB-D529AE64F3AC}.Release|Win32.Build.0 = Release|Win32
+		{9254D7A4-6910-4750-B5A4-5899208321E2}.Debug|Win32.ActiveCfg = Debug|Win32
+		{9254D7A4-6910-4750-B5A4-5899208321E2}.Debug|Win32.Build.0 = Debug|Win32
+		{9254D7A4-6910-4750-B5A4-5899208321E2}.Release|Win32.ActiveCfg = Release|Win32
+		{9254D7A4-6910-4750-B5A4-5899208321E2}.Release|Win32.Build.0 = Release|Win32
+		{6721F56B-7079-4549-B6F7-66E1DD38B270}.Debug|Win32.ActiveCfg = Debug|Win32
+		{6721F56B-7079-4549-B6F7-66E1DD38B270}.Release|Win32.ActiveCfg = Release|Win32
+		{FEA9400E-5A9C-4912-AD52-FE87A08306CD}.Debug|Win32.ActiveCfg = Debug|Win32
+		{FEA9400E-5A9C-4912-AD52-FE87A08306CD}.Debug|Win32.Build.0 = Debug|Win32
+		{FEA9400E-5A9C-4912-AD52-FE87A08306CD}.Release|Win32.ActiveCfg = Release|Win32
+		{FEA9400E-5A9C-4912-AD52-FE87A08306CD}.Release|Win32.Build.0 = Release|Win32
+		{E679BA87-D118-427A-9494-CA581DBF8024}.Debug|Win32.ActiveCfg = Debug|Win32
+		{E679BA87-D118-427A-9494-CA581DBF8024}.Debug|Win32.Build.0 = Debug|Win32
+		{E679BA87-D118-427A-9494-CA581DBF8024}.Release|Win32.ActiveCfg = Release|Win32
+		{E679BA87-D118-427A-9494-CA581DBF8024}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

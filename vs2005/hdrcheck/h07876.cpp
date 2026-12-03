@@ -1,0 +1,2 @@
+// eastl/binary_function_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t__6b2d83b6.h
+#include "eastl/binary_function_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t__6b2d83b6.h"

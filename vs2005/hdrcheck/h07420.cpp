@@ -1,0 +1,2 @@
+// eastl/VectorBase_eastl__pair_unsigned_int_EA__AutoRefCount_EA__Audio__IPrimitive____eastl__fixed_8f08ca5a.h
+#include "eastl/VectorBase_eastl__pair_unsigned_int_EA__AutoRefCount_EA__Audio__IPrimitive____eastl__fixed_8f08ca5a.h"

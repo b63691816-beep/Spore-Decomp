@@ -1,0 +1,2 @@
+// eastl/rb_base_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_EA___6cdf42ed.h
+#include "eastl/rb_base_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_EA___6cdf42ed.h"

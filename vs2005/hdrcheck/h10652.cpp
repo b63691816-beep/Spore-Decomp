@@ -1,0 +1,2 @@
+// eastl/map_cSPColorRGB_float_eastl__less_cSPColorRGB__eastl__allocator_.h
+#include "eastl/map_cSPColorRGB_float_eastl__less_cSPColorRGB__eastl__allocator_.h"

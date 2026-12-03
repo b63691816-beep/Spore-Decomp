@@ -1,0 +1,2 @@
+// eastl/binary_function_SP__cResourceHandle___SP__cResourceHandle___bool_.h
+#include "eastl/binary_function_SP__cResourceHandle___SP__cResourceHandle___bool_.h"

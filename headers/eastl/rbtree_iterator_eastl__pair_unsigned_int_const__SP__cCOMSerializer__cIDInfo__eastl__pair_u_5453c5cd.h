@@ -1,0 +1,28 @@
+#pragma once
+#include "SP/cCOMSerializer_cIDInfo.h"
+#include "EA/AutoRefCount_SP__cISerializableObject_.h"
+namespace eastl { class pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo_; }
+namespace eastl { class rbtree_node_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo___; }
+#include "eastl/pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo_.h"
+#include "eastl/rbtree_node_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo___.h"
+// Generated from App1.pdb TPI stream - type_index=0x42b8c, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____
+    {
+    public:
+        eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo___ * mpNode;  // 0x0
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____(const eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____ *);
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____(const eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo___ *);
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____();
+        eastl::pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo_ * operator*();
+        eastl::pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo_ * operator->();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____ operator++(int);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____ * operator++();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____ operator--(int);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____ * operator--();
+    };
+
+    static_assert(sizeof(rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____) == 0x4, "eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo__eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____eastl__pair_unsigned_int_const__SP__cCOMSerializer__cIDInfo____ size mismatch vs pre-release PDB");
+}

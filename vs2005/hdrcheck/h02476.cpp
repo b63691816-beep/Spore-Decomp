@@ -1,0 +1,2 @@
+// EA/UTFWin/SerAliasTypeMarshaller_enum_EA__UTFWinControls__FrameDrawable__BorderStyle_int_.h
+#include "EA/UTFWin/SerAliasTypeMarshaller_enum_EA__UTFWinControls__FrameDrawable__BorderStyle_int_.h"

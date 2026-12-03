@@ -1,0 +1,2 @@
+// eastl/pair_unsigned_int_const__EA__AutoRefCount_nSPCreatureAnim__latest_version__animation_static_data___.h
+#include "eastl/pair_unsigned_int_const__EA__AutoRefCount_nSPCreatureAnim__latest_version__animation_static_data___.h"

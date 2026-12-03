@@ -1,0 +1,2 @@
+// eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cCinematicManager__tSoundD_e0c6c7f4.h
+#include "eastl/hash_code_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cCinematicManager__tSoundD_e0c6c7f4.h"

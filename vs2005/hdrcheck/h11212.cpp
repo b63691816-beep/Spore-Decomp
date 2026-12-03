@@ -1,0 +1,2 @@
+// eastl/pair_eastl__hashtable_iterator_eastl__pair_unsigned_int_const__eastl__pair_EA__ResourceMan_3296ffd3.h
+#include "eastl/pair_eastl__hashtable_iterator_eastl__pair_unsigned_int_const__eastl__pair_EA__ResourceMan_3296ffd3.h"

@@ -1,0 +1,11 @@
+#include "compat.h"
+#include "cSPColorRGB.h"
+#include "cSPVector3.h"
+#include "SP/cEmpire.h"
+#include "eastl/VectorBase_int_eastl__fixed_vector_allocator_4_9_4_0_0___.h"
+#include "eastl/copy_backward_generic_iterator_0_0_.h"
+#include "eastl/rbtree_enum_SP__eModelType_eastl__pair_enum_SP__eModelType_const__EA__ResourceMan__Key__ea_d4fbede4.h"
+#include "eastl/vector_EA__AutoRefCount_SP__cEmpire__eastl__sp_vector_allocator_.h"
+#include "eastl/vector_int_eastl__fixed_vector_allocator_4_4_4_0_0___.h"
+#include "eastl/vector_int_eastl__fixed_vector_allocator_4_9_4_0_0___.h"
+// NOTE: 2 decompiler-noise eastl:: function(s) dropped from this file (spliced namespace names with no matching header; see openspore-reconstruction.md "decompiler noise").

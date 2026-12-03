@@ -1,0 +1,2 @@
+// eastl/hash_node_eastl__pair_unsigned_int_const__EA__Audio__IEmitter______cdecl___void___0_.h
+#include "eastl/hash_node_eastl__pair_unsigned_int_const__EA__Audio__IEmitter______cdecl___void___0_.h"

@@ -1,0 +1,2 @@
+// eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__eastl__basic_string_char_eastl__alloc_c04585f2.h
+#include "eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__eastl__basic_string_char_eastl__alloc_c04585f2.h"

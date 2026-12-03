@@ -1,0 +1,2 @@
+// eastl/rb_base_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int__ea_3c8a5536.h
+#include "eastl/rb_base_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int__ea_3c8a5536.h"

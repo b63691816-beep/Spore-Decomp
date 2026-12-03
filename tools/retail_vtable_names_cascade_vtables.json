@@ -1,0 +1,10351 @@
+[
+{
+"vtable": "0x13eb394",
+"cls": "EA::XHTML::Resource::HTTPHandler",
+"offset": 12,
+"classes": [
+"EA::XHTML::Resource::HTTPHandler"
+],
+"score": 2,
+"ctor": true,
+"nslots": 2,
+"pdb_nslots": 2,
+"iter": 0
+},
+{
+"vtable": "0x13eb80c",
+"cls": "`anonymous-namespace'::cBakerCheat",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cBakerCheat"
+],
+"score": 2,
+"ctor": true,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x13f32a0",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 3,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x13f332c",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x13f33b8",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x13f33d0",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x13f340c",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x13fb698",
+"cls": "EA::Internet::HTTPMultipartRelatedPostBodyStream",
+"offset": 0,
+"classes": [
+"EA::Internet::HTTPMultipartRelatedPostBodyStream"
+],
+"score": 2,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 27,
+"iter": 0
+},
+{
+"vtable": "0x13fca98",
+"cls": "EA::Internet::HTTPMultipartRelatedPostBodyStream",
+"offset": 0,
+"classes": [
+"EA::Internet::HTTPMultipartRelatedPostBodyStream"
+],
+"score": 2,
+"ctor": false,
+"nslots": 3,
+"pdb_nslots": 27,
+"iter": 0
+},
+{
+"vtable": "0x1401748",
+"cls": "EA::Internet::HTTPMultipartRelatedPostBodyStream",
+"offset": 0,
+"classes": [
+"EA::Internet::HTTPMultipartRelatedPostBodyStream"
+],
+"score": 2,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 27,
+"iter": 0
+},
+{
+"vtable": "0x1401798",
+"cls": "EA::Internet::HTTPMultipartRelatedPostBodyStream",
+"offset": 0,
+"classes": [
+"EA::Internet::HTTPMultipartRelatedPostBodyStream"
+],
+"score": 6,
+"ctor": false,
+"nslots": 19,
+"pdb_nslots": 27,
+"iter": 0
+},
+{
+"vtable": "0x1403d6c",
+"cls": "EA::Internet::HTTPMultipartRelatedPostBodyStream",
+"offset": 0,
+"classes": [
+"EA::Internet::HTTPMultipartRelatedPostBodyStream"
+],
+"score": 2,
+"ctor": false,
+"nslots": 31,
+"pdb_nslots": 27,
+"iter": 0
+},
+{
+"vtable": "0x141374c",
+"cls": "SP::cAppStateCheat",
+"offset": 0,
+"classes": [
+"SP::cAppStateCheat"
+],
+"score": 5,
+"ctor": true,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1415d60",
+"cls": "cSPUIBehaviorTimeFunctionDampedPeriodic",
+"offset": 0,
+"classes": [
+"cSPUIBehaviorTimeFunctionDampedPeriodic"
+],
+"score": 3,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 26,
+"iter": 0
+},
+{
+"vtable": "0x14181b0",
+"cls": "cSPUILayout",
+"offset": 0,
+"classes": [
+"cSPUILayout"
+],
+"score": 2,
+"ctor": true,
+"nslots": 4,
+"pdb_nslots": 4,
+"iter": 0
+},
+{
+"vtable": "0x14181c0",
+"cls": "cSPUILayoutObjectCollection",
+"offset": 0,
+"classes": [
+"cSPUILayoutObjectCollection"
+],
+"score": 2,
+"ctor": true,
+"nslots": 6,
+"pdb_nslots": 4,
+"iter": 0
+},
+{
+"vtable": "0x14181d8",
+"cls": "cSPUILayoutObjectCollection",
+"offset": 0,
+"classes": [
+"cSPUILayoutObjectCollection"
+],
+"score": 5,
+"ctor": true,
+"nslots": 4,
+"pdb_nslots": 4,
+"iter": 0
+},
+{
+"vtable": "0x1419d68",
+"cls": "SP::cPropertyUI",
+"offset": 4,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": true,
+"nslots": 4,
+"pdb_nslots": 4,
+"iter": 0
+},
+{
+"vtable": "0x1419d78",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": true,
+"nslots": 14,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x142ea10",
+"cls": "EA::Text::FontServer",
+"offset": 0,
+"classes": [
+"EA::Text::FontServer"
+],
+"score": 2,
+"ctor": true,
+"nslots": 17,
+"pdb_nslots": 17,
+"iter": 0
+},
+{
+"vtable": "0x1439e78",
+"cls": "EA::XHTML::Resource::HTTPHandler",
+"offset": 12,
+"classes": [
+"EA::XHTML::Resource::HTTPHandler"
+],
+"score": 2,
+"ctor": true,
+"nslots": 2,
+"pdb_nslots": 2,
+"iter": 0
+},
+{
+"vtable": "0x1439e80",
+"cls": "EA::XHTML::Resource::HTTPHandler",
+"offset": 0,
+"classes": [
+"EA::XHTML::Resource::HTTPHandler"
+],
+"score": 5,
+"ctor": true,
+"nslots": 10,
+"pdb_nslots": 9,
+"iter": 0
+},
+{
+"vtable": "0x143a1c0",
+"cls": "EA::XML::XmlTextWriter",
+"offset": 0,
+"classes": [
+"EA::XML::XmlTextWriter"
+],
+"score": 2,
+"ctor": false,
+"nslots": 13,
+"pdb_nslots": 13,
+"iter": 0
+},
+{
+"vtable": "0x143ce14",
+"cls": "EA::Dasm::DisassemblerX86",
+"offset": 0,
+"classes": [
+"EA::Dasm::DisassemblerX86"
+],
+"score": 2,
+"ctor": true,
+"nslots": 2,
+"pdb_nslots": 2,
+"iter": 0
+},
+{
+"vtable": "0x143e670",
+"cls": "EA::IO::FileStream",
+"offset": 0,
+"classes": [
+"EA::IO::FileStream"
+],
+"score": 5,
+"ctor": true,
+"nslots": 20,
+"pdb_nslots": 20,
+"iter": 0
+},
+{
+"vtable": "0x143f338",
+"cls": "EA::Internet::HTTPMultipartRelatedPostBodyStream",
+"offset": 0,
+"classes": [
+"EA::Internet::HTTPMultipartRelatedPostBodyStream"
+],
+"score": 2,
+"ctor": false,
+"nslots": 19,
+"pdb_nslots": 27,
+"iter": 0
+},
+{
+"vtable": "0x1443390",
+"cls": "EA::UTFWinControls::ImageCursorProvider",
+"offset": 4,
+"classes": [
+"EA::UTFWinControls::ImageCursorProvider"
+],
+"score": 2,
+"ctor": true,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1445c48",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 14,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14467ac",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1448f58",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 23,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14522ec",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 13,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14531bc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 13,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1455fa8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 22,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1456bc0",
+"cls": "EA::Swarm::cEffectsManagerCheat",
+"offset": 0,
+"classes": [
+"EA::Swarm::cEffectsManagerCheat"
+],
+"score": 5,
+"ctor": true,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x14572f8",
+"cls": "EA::Swarm::cEffectCheat",
+"offset": 0,
+"classes": [
+"EA::Swarm::cEffectCheat"
+],
+"score": 5,
+"ctor": true,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x14588d8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458e10",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458e28",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458e40",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458e58",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458e70",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458e88",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458ea0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458ec8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458ee0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458ef8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458f10",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458f28",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458f40",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458f58",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458f70",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458f88",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458fa0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458fb8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458fd0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1458fe8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1459008",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1459020",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1459038",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1459050",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1459068",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1459080",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1459098",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x14590b0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x14590c8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x14590e0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x14590f8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1459f40",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1459fb8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 33,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145a1b8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 31,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145a698",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145a6b0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145ab7c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145ad28",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145ae18",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145aec0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145af6c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145afe4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145b2fc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145b340",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b358",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b380",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b398",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b3b0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b3c8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b3e0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b3f8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b410",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b428",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b440",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b458",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b470",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b488",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b4a0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b4b8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b4d0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b4e8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b500",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b518",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b530",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b548",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b560",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b578",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b590",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b5a8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b5c0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b5d8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b5f0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b608",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b620",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b638",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b650",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x145b870",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145bdd0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 30,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145beb4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145bf10",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145c5b8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145c818",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145d050",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 25,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145d2b0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145d7e0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145dac8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 115,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145e7c0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 116,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145ec60",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 34,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145ee48",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145eeb0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145ef68",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145efd8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145f9b8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145fda0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x145ffe8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 67,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1460988",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14611d8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1461848",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1462740",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1462918",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 30,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1465030",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14650e0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14651b4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14652c8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1465488",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1465d70",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1466050",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1466b38",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1466e88",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14670b0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 40,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14672e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 44,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1467520",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 45,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1467760",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 44,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1467998",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 48,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1467c28",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 46,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1467e78",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14680b0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1468378",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1468610",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14687d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 38,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1468e18",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14690a8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 34,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14693b0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1469b00",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1469ce0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 40,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146a0d8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 67,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146a5e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 64,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146ad58",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 69,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146afe8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 57,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146b0f0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 61,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146b208",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 59,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146b330",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 49,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146b418",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 60,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146b990",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146ba60",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146bd20",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146c300",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146c458",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146c6f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146c8e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 23,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146ca88",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 33,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146cc98",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 36,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146ce60",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146d180",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 30,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146d1f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 109,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146d630",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 113,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146d838",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 112,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146da70",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 113,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146dd50",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 116,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146dfc0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 114,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146e240",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 119,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146e4d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 112,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146e798",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 112,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146ea50",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 114,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146eca0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 115,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146ef40",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 113,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146f190",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 115,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146f3f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 116,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146f6a8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 113,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146f890",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 110,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146fbf8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 111,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x146fe58",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 111,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1470120",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 113,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1470328",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 114,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1470538",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 111,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1470750",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 114,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1470968",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 112,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1470b80",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 110,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1470eb0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 25,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1470ff0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 27,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1471138",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 25,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1471280",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 25,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14713c0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 25,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1471538",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1471720",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1471a28",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1471b98",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 23,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1471c08",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1472178",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 23,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14722d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14729a8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1472be8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1472d40",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14732a0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14733a0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 29,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14735f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 46,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1473988",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 23,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1473b18",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1473e50",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 52,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14742f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14744f0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 29,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1474750",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1474c00",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14752b0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1475468",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1475648",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 29,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14758d8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 32,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1475aa8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 33,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1475b70",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1475e30",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 30,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1475ff0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 23,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1476180",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 34,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1476348",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 23,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14789d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1478fa8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 32,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14795f4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1479dd8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147a0a0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 32,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147a1f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 36,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147b8f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147be28",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 25,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147bf58",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 25,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147c9e0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147cb98",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147cc80",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147ce2c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 3,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147ce58",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 25,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147d358",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 17,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147dbfc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147f0d4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147f174",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147f1c0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147fe0c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147fe58",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x147fea4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1480158",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 17,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14818d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1481a64",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1481a80",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1481ab0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 32,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1481c54",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1481e40",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1481e90",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487148",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 12,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14871bc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14871f0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148721c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487238",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487258",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487344",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 3,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148767c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487948",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14879e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487a44",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487dd0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487e20",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487e70",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487ec0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487f10",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487f5c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1487ff8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1488398",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 28,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1488720",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 22,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1488820",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1489074",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14891c8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148932c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1489394",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1489590",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 32,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14897d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14899e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1489a98",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 32,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1489e68",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148a438",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148a7e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148a814",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148a830",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148a928",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148aa5c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148abf4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148acb0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148acf8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148b050",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 23,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148b1a8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 22,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148b2b8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148b3f0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148b594",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148b85c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148bb18",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148bc48",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 29,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148bd3c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148be2c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148c094",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148c0b0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148c10c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148d000",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148d0b4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148d208",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148d2e4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148d5d4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148d6a4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x148dee8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148df34",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148df4c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148df64",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148df7c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148df94",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148dfac",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148dfd0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148dfe8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e000",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e018",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e030",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e048",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e930",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e948",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e960",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e978",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e990",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e9a8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e9cc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148e9e4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ea14",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ea2c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ea44",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ea5c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ea74",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ea8c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eaa4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eabc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ead4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eaec",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eb04",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eb1c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eb34",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eb4c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eb64",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eb7c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148eb94",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ebac",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ebc4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ebdc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ebf4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148ec0c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148f310",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x148f338",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x14906fc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1493f50",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14947a0",
+"cls": "SP::BehaviorRule",
+"offset": 0,
+"classes": [
+"SP::BehaviorRule"
+],
+"score": 5,
+"ctor": true,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 0
+},
+{
+"vtable": "0x1494d58",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 47,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1494ed4",
+"cls": "SP::cColonySimulator",
+"offset": 0,
+"classes": [
+"SP::cColonySimulator"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 5,
+"iter": 0
+},
+{
+"vtable": "0x14953f0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1499580",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1499704",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1499728",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1499800",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x14998f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 24,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x1499b20",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149add0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b2d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b4f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b540",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b588",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b5d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b618",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b660",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b6a8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b6f0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b738",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b780",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b7c8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b818",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b868",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b8b8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b908",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b958",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b9a0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149b9e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149ba38",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149ba80",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149bad8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149bf10",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 18,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149bfb8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149bfc8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c044",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c0bc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c2d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c32c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c380",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c3dc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c580",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 12,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c650",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c6f0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 0
+},
+{
+"vtable": "0x149c924",
+"cls": "hkStackTracer",
+"offset": 0,
+"classes": [
+"hkStackTracer"
+],
+"score": 2,
+"ctor": true,
+"nslots": 2,
+"pdb_nslots": 2,
+"iter": 0
+},
+{
+"vtable": "0x14a3bec",
+"cls": "hkTriangleShape",
+"offset": 0,
+"classes": [
+"hkTriangleShape"
+],
+"score": 4,
+"ctor": false,
+"nslots": 13,
+"pdb_nslots": 13,
+"iter": 0
+},
+{
+"vtable": "0x14a3ea4",
+"cls": "hkTriangleShape",
+"offset": 0,
+"classes": [
+"hkTriangleShape"
+],
+"score": 5,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 13,
+"iter": 0
+},
+{
+"vtable": "0x14a52c8",
+"cls": "hkCollisionAgent",
+"offset": 0,
+"classes": [
+"hkCollisionAgent"
+],
+"score": 2,
+"ctor": false,
+"nslots": 13,
+"pdb_nslots": 13,
+"iter": 0
+},
+{
+"vtable": "0x13eb384",
+"cls": "EA::XHTML::Resource::HTTPHandler",
+"offset": 12,
+"classes": [
+"EA::XHTML::Resource::HTTPHandler"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 2,
+"iter": 1
+},
+{
+"vtable": "0x13f1fe4",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f22e0",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 6,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2320",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2360",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f240c",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2544",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2a7c",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2aa4",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2acc",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2b1c",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2b8c",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2bb4",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2c74",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2f68",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2fa8",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f2fe8",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f302c",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f3070",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f30b4",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f30f0",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f312c",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f316c",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f31ac",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f31ec",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f3228",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f3264",
+"cls": "`anonymous-namespace'::cSPSkinPaintParticlebrushCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cSPSkinPaintParticlebrushCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x13f4f48",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 4,
+"ctor": false,
+"nslots": 12,
+"pdb_nslots": 9,
+"iter": 1
+},
+{
+"vtable": "0x13f585c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f65d4",
+"cls": "EA::Internet::HTTPMultipartRelatedPostBodyStream",
+"offset": 0,
+"classes": [
+"EA::Internet::HTTPMultipartRelatedPostBodyStream"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 27,
+"iter": 1
+},
+{
+"vtable": "0x13f6634",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f68e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 10,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f6b40",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f6cfc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 10,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f6df4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 10,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f6f24",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 10,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f7b54",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f7b90",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f7c14",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f7dc0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f7eb4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f7f40",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f7fc4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f808c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f821c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f828c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f83dc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f8458",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f89c4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f9268",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f9284",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 6,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f92c0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f93f4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 12,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f94a8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f9564",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f96dc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f9a10",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f9c20",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f9e20",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 32,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13f9eb8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 7,
+"ctor": false,
+"nslots": 32,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fa234",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fa2b8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fa46c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fa60c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13faf38",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fb0f0",
+"cls": "EA::Internet::HTTPMultipartRelatedPostBodyStream",
+"offset": 0,
+"classes": [
+"EA::Internet::HTTPMultipartRelatedPostBodyStream"
+],
+"score": 2,
+"ctor": false,
+"nslots": 16,
+"pdb_nslots": 27,
+"iter": 1
+},
+{
+"vtable": "0x13fb35c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fb4ac",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fb4c8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fdcd8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fe728",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13ff768",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13ff81c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13ff9fc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13ffad0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13ffcd8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 22,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13ffea8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x13fff58",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1400030",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14000e0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140016c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1400218",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14002dc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14007a4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1400888",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1400ea4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 14,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14013d4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14032e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1403310",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 16,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1408688",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1408728",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 10,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1408d64",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1408d7c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x140b778",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140b7b8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140c71c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 12,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140c760",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 17,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140cca4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140d5f0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140d608",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140d620",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140d780",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140d790",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 97,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140da78",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 3,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140dce8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 37,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140ddf4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140dea8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 3,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140e254",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140e278",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140e360",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140e398",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 19,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140e940",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140e954",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140f7c0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 68,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140fad0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 31,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140fc2c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140fdd4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140fdf8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140fe1c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140fe40",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140fe64",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140fe88",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140feac",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140ff20",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 26,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140ff9c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x140ffe0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1410000",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1410024",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14115f0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411608",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411620",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411638",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411650",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411668",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14116a4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14116bc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14116d4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14116ec",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411704",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411720",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411738",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411750",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411768",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411a60",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 21,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1411f6c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411f84",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411fa4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411fbc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411fd4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1411fec",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1412004",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141201c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1412034",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141204c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1412064",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141207c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1412404",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1412d88",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1412da0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1412db8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1412dd0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1412de8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1412e00",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14131d8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1413214",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141322c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1413244",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141325c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1413274",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141328c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14132a4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14132bc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14132d4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14132ec",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1413304",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141331c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1413334",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141334c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1413364",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14134e0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14134f8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1413628",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 17,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14143ec",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1414404",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141441c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1414434",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141444c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1414464",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1414768",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1414780",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1414798",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14147b0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14147c8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14175e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1417d6c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1417de4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14188c4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14189e4",
+"cls": "SP::BehaviorRule",
+"offset": 0,
+"classes": [
+"SP::BehaviorRule"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1418dd4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 8,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1418fa4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 10,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x141ad7c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x141bcb8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 3,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141bce8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141bd44",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141bd68",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141be88",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141bec8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141bf5c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141bf9c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141bfdc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c020",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c068",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c098",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c0c8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c13c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c190",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c1cc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c208",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c220",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c274",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c2c8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x141c304",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 4,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x143ca40",
+"cls": "EA::IO::FileStream",
+"offset": 0,
+"classes": [
+"EA::Callstack::DWARF2File",
+"EA::IO::FileStream"
+],
+"score": 17,
+"ctor": false,
+"nslots": 20,
+"pdb_nslots": 20,
+"iter": 1
+},
+{
+"vtable": "0x144744c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447464",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x144747c",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14474b8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14474d0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14474e8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447500",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447518",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447530",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447548",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447560",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447578",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447590",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14475a8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14475c0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14475d8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14475f0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447608",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447620",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447638",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447650",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447668",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447680",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447698",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447ce4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447cfc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447d38",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447d50",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447d68",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447d80",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447d98",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447db0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447dc8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447de0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447df8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447e10",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447e28",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447e40",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447e58",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447e70",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447e88",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447ea0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447eb8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447ed0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447ee8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447f00",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447f18",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447f30",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447f48",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447f60",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447f78",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447f90",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447fa8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447fc0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447fd8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1447ff0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448008",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448020",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448038",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448050",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448068",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448080",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448098",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14480b0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14480c8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14480e0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14480f8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448110",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448760",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448778",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448790",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14487a8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14487e4",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448bbc",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448bf8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448c10",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448c28",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448c40",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448c58",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448c70",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448c88",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448ca0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448cb8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448cd0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448ce8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448d48",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448d60",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1448fd8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 25,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x145216c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1452cb8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 3,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1452cc4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1453114",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14533a0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 19,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1453908",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1457928",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1457940",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1457958",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1457970",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1457988",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14579a0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1458860",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1458878",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1458890",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14588a8",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x14588c0",
+"cls": "`anonymous-namespace'::cLightSpotWidthCommand",
+"offset": 0,
+"classes": [
+"`anonymous-namespace'::cLightSpotWidthCommand"
+],
+"score": 5,
+"ctor": false,
+"nslots": 6,
+"pdb_nslots": 6,
+"iter": 1
+},
+{
+"vtable": "0x1459e60",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 23,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x145a6d0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x145b80c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x145b908",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 5,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14609e8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 39,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1461388",
+"cls": "hkConvexShape",
+"offset": 0,
+"classes": [
+"hkConvexShape"
+],
+"score": 2,
+"ctor": false,
+"nslots": 10,
+"pdb_nslots": 13,
+"iter": 1
+},
+{
+"vtable": "0x1466c48",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1469e30",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x146a344",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1474a2c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1474a80",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147511c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147515c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147516c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147517c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147519c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14754f8",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1477640",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14789ac",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147a3a0",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 22,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147a4e4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147a878",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147b9b4",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147ce3c",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x147f360",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 3,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1480224",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 4,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1480388",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 5,
+"ctor": false,
+"nslots": 7,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1488588",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x1489614",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14896bc",
+"cls": "SP::cPropertyUI",
+"offset": 0,
+"classes": [
+"SP::cPropertyUI"
+],
+"score": 2,
+"ctor": false,
+"nslots": 4,
+"pdb_nslots": 7,
+"iter": 1
+},
+{
+"vtable": "0x14a4b60",
+"cls": "hkCollisionAgent",
+"offset": 0,
+"classes": [
+"hkCollisionAgent"
+],
+"score": 3,
+"ctor": false,
+"nslots": 13,
+"pdb_nslots": 13,
+"iter": 1
+},
+{
+"vtable": "0x13f4250",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 4,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4604",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 4,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4628",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 4,
+"ctor": false,
+"nslots": 9,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4cc8",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 5,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4d08",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 4,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4d40",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 5,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4d84",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 5,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4dc0",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 4,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4df8",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 4,
+"ctor": false,
+"nslots": 12,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4e34",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 5,
+"ctor": false,
+"nslots": 12,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4e68",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 5,
+"ctor": false,
+"nslots": 10,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4e9c",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 4,
+"ctor": false,
+"nslots": 11,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4ecc",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 5,
+"ctor": false,
+"nslots": 15,
+"pdb_nslots": 9,
+"iter": 2
+},
+{
+"vtable": "0x13f4f0c",
+"cls": "SP::Traits::cTextureClassifier",
+"offset": 0,
+"classes": [
+"SP::Traits::cTextureClassifier"
+],
+"score": 5,
+"ctor": false,
+"nslots": 14,
+"pdb_nslots": 9,
+"iter": 2
+}
+]

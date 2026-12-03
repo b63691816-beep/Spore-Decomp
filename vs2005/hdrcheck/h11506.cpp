@@ -1,0 +1,2 @@
+// eastl/pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__enum_SP__cSPBadgeManager__eBad_26ad637b.h
+#include "eastl/pair_eastl__rbtree_iterator_eastl__pair_unsigned_int_const__enum_SP__cSPBadgeManager__eBad_26ad637b.h"

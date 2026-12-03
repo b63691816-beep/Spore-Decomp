@@ -1,0 +1,2 @@
+// eastl/map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eap_9b2722cd.h
+#include "eastl/map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eap_9b2722cd.h"

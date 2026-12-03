@@ -1,0 +1,2 @@
+// eastl/pair_EA__Text__Lexer__StaticDefinition_wchar_t_wchar_t__const___EA__Text__Lexer__StaticDef_cc23c7e4.h
+#include "eastl/pair_EA__Text__Lexer__StaticDefinition_wchar_t_wchar_t__const___EA__Text__Lexer__StaticDef_cc23c7e4.h"

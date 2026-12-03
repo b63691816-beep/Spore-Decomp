@@ -1,0 +1,2 @@
+// eastl/rb_base_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__a_8af76496.h
+#include "eastl/rb_base_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_eastl__a_8af76496.h"

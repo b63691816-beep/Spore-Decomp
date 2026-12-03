@@ -1,0 +1,2 @@
+// eastl/hashtable_unsigned_int_eastl__pair_unsigned_int_const__SP__cCinematicManager__cEffectData__db720ef8.h
+#include "eastl/hashtable_unsigned_int_eastl__pair_unsigned_int_const__SP__cCinematicManager__cEffectData__db720ef8.h"

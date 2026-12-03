@@ -1,0 +1,17 @@
+--- a/_tools/compat.h
++++ b/_tools/compat.h
+@@ -16,6 +16,14 @@
+ #define __stdcall
+ #define __pascal
+ #define __w64
++// В сгенерированных заголовках встречается __declspec(align(N)).
++// Переносим только эту форму на GCC, не определяя макрос align (он
++// используется стандартной библиотекой в std::align).
++#define COMPAT_GCC_DECLSPEC_CAT2(a, b) a##b
++#define COMPAT_GCC_DECLSPEC_CAT(a, b) COMPAT_GCC_DECLSPEC_CAT2(a, b)
++#define COMPAT_GCC_DECLSPEC_align(n) __attribute__((aligned(n)))
++#define COMPAT_GCC_DECLSPEC(x) COMPAT_GCC_DECLSPEC_CAT(COMPAT_GCC_DECLSPEC_, x)
++#define __declspec(x) COMPAT_GCC_DECLSPEC(x)
+ #endif
+ #define __near_c
+ #define __near_std

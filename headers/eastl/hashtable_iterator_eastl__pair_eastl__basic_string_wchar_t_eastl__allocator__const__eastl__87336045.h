@@ -1,0 +1,29 @@
+#pragma once
+namespace eastl { class hash_node_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____0_; }
+namespace eastl { class hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____0_0_; }
+namespace eastl { class pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator___; }
+#include "eastl/basic_string_wchar_t_eastl__allocator_.h"
+#include "eastl/hash_node_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_st_eec63e0c.h"
+#include "eastl/hashtable_iterator_base_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__e_9d1b8abb.h"
+#include "eastl/hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__ebc06e07.h"
+#include "eastl/pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_east_c1313b6e.h"
+// Generated from App1.pdb TPI stream - type_index=0x5105f, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____1_0_ : public eastl::hashtable_iterator_base_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____0_
+    {
+    public:
+        hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____1_0_(const eastl::hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____0_0_ *);
+        hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____1_0_(eastl::hash_node_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____0_ * *);
+        hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____1_0_(eastl::hash_node_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____0_ *, eastl::hash_node_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____0_ * *);
+        const eastl::pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator___ * operator*();
+        const eastl::pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator___ * operator->();
+        eastl::hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____1_0_ operator++(int);
+        eastl::hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____1_0_ * operator++();
+        const eastl::hash_node_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____0_ * get_node();
+        void __dflt_ctor_closure();
+    };
+
+    static_assert(sizeof(hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____1_0_) == 0x8, "eastl::hashtable_iterator_eastl__pair_eastl__basic_string_wchar_t_eastl__allocator__const__eastl__basic_string_wchar_t_eastl__allocator____1_0_ size mismatch vs pre-release PDB");
+}

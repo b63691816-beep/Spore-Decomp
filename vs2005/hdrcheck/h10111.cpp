@@ -1,0 +1,2 @@
+// eastl/hashtable_unsigned_int_eastl__pair_unsigned_int_const__EA__Audio__PrimitiveRegister____eas_2c403ae7.h
+#include "eastl/hashtable_unsigned_int_eastl__pair_unsigned_int_const__EA__Audio__PrimitiveRegister____eas_2c403ae7.h"

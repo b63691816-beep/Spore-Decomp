@@ -1,0 +1,2 @@
+// eastl/binary_function_eastl__pair_EA__ResourceMan__Key_eastl__basic_string_char_eastl__allocator_912ba6c5.h
+#include "eastl/binary_function_eastl__pair_EA__ResourceMan__Key_eastl__basic_string_char_eastl__allocator_912ba6c5.h"

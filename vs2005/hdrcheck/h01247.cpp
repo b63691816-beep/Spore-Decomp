@@ -1,0 +1,2 @@
+// EA/AutoRefCount_nSPCreatureAnim__latest_version__animation_static_data_.h
+#include "EA/AutoRefCount_nSPCreatureAnim__latest_version__animation_static_data_.h"

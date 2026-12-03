@@ -1,0 +1,37 @@
+#pragma once
+#include "eastl/prime_rehash_policy.h"
+#include "eastl/mod_range_hashing.h"
+#include "EA/Audio/Eapd/Allocator.h"
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+#include "EA/Audio/Eapd/Callback.h"
+namespace EA { namespace Audio { namespace Eapd { class FixedHashtableAllocator_20_; }}}
+namespace EA { namespace Audio { namespace Eapd { class Symbol; }}}
+namespace EA { namespace Audio { namespace Eapd { class intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode_; }}}
+namespace eastl { class equal_to_EA__Audio__Eapd__Symbol_; }
+namespace eastl { class hash_EA__Audio__Eapd__Symbol_; }
+#include "EA/Audio/Eapd/FixedHashtableAllocator_20_.h"
+#include "EA/Audio/Eapd/intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode_.h"
+#include "eastl/equal_to_EA__Audio__Eapd__Symbol_.h"
+#include "eastl/hash_EA__Audio__Eapd__Symbol_.h"
+#include "eastl/hashtable_EA__Audio__Eapd__Symbol_eastl__pair_EA__Audio__Eapd__Symbol_const__EA__Audio__Ea_d178c3c3.h"
+#include "eastl/pair_EA__Audio__Eapd__Symbol_const__EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__Insta_149233a3.h"
+#include "eastl/use_first_eastl__pair_EA__Audio__Eapd__Symbol_const__EA__Audio__Eapd__intrusive_list_EA__A_9ccbd4ec.h"
+// Generated from App1.pdb TPI stream - type_index=0x5d113, size=0x54
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_EA__Audio__Eapd__Symbol_EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode__eastl__hash_EA__Audio__Eapd__Symbol__eastl__equal_to_EA__Audio__Eapd__Symbol__EA__Audio__Eapd__FixedHashtableAllocator_20__0_ : public eastl::hashtable_EA__Audio__Eapd__Symbol_eastl__pair_EA__Audio__Eapd__Symbol_const__EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode____EA__Audio__Eapd__FixedHashtableAllocator_20__eastl__use_first_eastl__pair_EA__Audio__Eapd__Symbol_const__EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode______eastl__equal_to_EA__Audio__Eapd__Symbol__eastl__hash_EA__Audio__Eapd__Symbol__eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_EA__Audio__Eapd__Symbol_EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode__eastl__hash_EA__Audio__Eapd__Symbol__eastl__equal_to_EA__Audio__Eapd__Symbol__EA__Audio__Eapd__FixedHashtableAllocator_20__0_(const eastl::hash_map_EA__Audio__Eapd__Symbol_EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode__eastl__hash_EA__Audio__Eapd__Symbol__eastl__equal_to_EA__Audio__Eapd__Symbol__EA__Audio__Eapd__FixedHashtableAllocator_20__0_ *);
+        hash_map_EA__Audio__Eapd__Symbol_EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode__eastl__hash_EA__Audio__Eapd__Symbol__eastl__equal_to_EA__Audio__Eapd__Symbol__EA__Audio__Eapd__FixedHashtableAllocator_20__0_(unsigned int, const eastl::hash_EA__Audio__Eapd__Symbol_ *, const eastl::equal_to_EA__Audio__Eapd__Symbol_ *, const EA::Audio::Eapd::FixedHashtableAllocator_20_ *);
+        hash_map_EA__Audio__Eapd__Symbol_EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode__eastl__hash_EA__Audio__Eapd__Symbol__eastl__equal_to_EA__Audio__Eapd__Symbol__EA__Audio__Eapd__FixedHashtableAllocator_20__0_(const EA::Audio::Eapd::FixedHashtableAllocator_20_ *);
+        EA::Audio::Eapd::intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode_ * operator[](const EA::Audio::Eapd::Symbol *);
+        ~hash_map_EA__Audio__Eapd__Symbol_EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode__eastl__hash_EA__Audio__Eapd__Symbol__eastl__equal_to_EA__Audio__Eapd__Symbol__EA__Audio__Eapd__FixedHashtableAllocator_20__0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_EA__Audio__Eapd__Symbol_EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode__eastl__hash_EA__Audio__Eapd__Symbol__eastl__equal_to_EA__Audio__Eapd__Symbol__EA__Audio__Eapd__FixedHashtableAllocator_20__0_) == 0x54, "eastl::hash_map_EA__Audio__Eapd__Symbol_EA__Audio__Eapd__intrusive_list_EA__Audio__Eapd__InstanceManager__InstanceNode__eastl__hash_EA__Audio__Eapd__Symbol__eastl__equal_to_EA__Audio__Eapd__Symbol__EA__Audio__Eapd__FixedHashtableAllocator_20__0_ size mismatch vs pre-release PDB");
+}

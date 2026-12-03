@@ -1,0 +1,2 @@
+// EA/AutoOSGlobalPtr_EA__AutoRefCount_EA__XHTML__Resource__IResourceProvider__48360360_.h
+#include "EA/AutoOSGlobalPtr_EA__AutoRefCount_EA__XHTML__Resource__IResourceProvider__48360360_.h"

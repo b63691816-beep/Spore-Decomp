@@ -1,0 +1,2 @@
+// eastl/hash_map_EA__ResourceMan__Key_EA__AutoRefCount_EA__ResourceMan__Database__EA__ResourceMan__46396536.h
+#include "eastl/hash_map_EA__ResourceMan__Key_EA__AutoRefCount_EA__ResourceMan__Database__EA__ResourceMan__46396536.h"

@@ -1,0 +1,2 @@
+// eastl/rb_base_int_eastl__pair_int_const__SP__cCreatureDefinition__eastl__less_int__eastl__use_fi_4a0b2610.h
+#include "eastl/rb_base_int_eastl__pair_int_const__SP__cCreatureDefinition__eastl__less_int__eastl__use_fi_4a0b2610.h"

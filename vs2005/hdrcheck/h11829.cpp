@@ -1,0 +1,2 @@
+// eastl/rb_base_EA__AutoRefCount_SP__cSpatialObject__EA__AutoRefCount_SP__cSpatialObject__eastl__l_5a0f0d74.h
+#include "eastl/rb_base_EA__AutoRefCount_SP__cSpatialObject__EA__AutoRefCount_SP__cSpatialObject__eastl__l_5a0f0d74.h"

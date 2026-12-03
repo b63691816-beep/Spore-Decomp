@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_c_df906699.h
+#include "eastl/use_first_eastl__pair_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_c_df906699.h"

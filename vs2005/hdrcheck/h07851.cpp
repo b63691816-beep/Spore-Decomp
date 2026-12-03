@@ -1,0 +1,2 @@
+// eastl/binary_function_SP__cSPCreatureCitizen___SP__cSPCreatureCitizen___bool_.h
+#include "eastl/binary_function_SP__cSPCreatureCitizen___SP__cSPCreatureCitizen___bool_.h"

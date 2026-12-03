@@ -1,0 +1,4 @@
+#include "compat.h"
+#include "eastl/map_EA__ResourceMan__Key_EA__AutoRefCount_SP__cSPPlantCargoInfo__eastl__less_EA__ResourceM_6e912512.h"
+#include "eastl/rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_SP__c_cf2fc485.h"
+#include "eastl/rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_SP__cSPPlantCargo_7a9720b9.h"

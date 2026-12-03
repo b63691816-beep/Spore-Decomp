@@ -1,0 +1,2 @@
+// eastl/DequeIterator_EA__Messaging__MessageQueue__Message_EA__Messaging__MessageQueue__Message____1dbca3ad.h
+#include "eastl/DequeIterator_EA__Messaging__MessageQueue__Message_EA__Messaging__MessageQueue__Message____1dbca3ad.h"

@@ -1,0 +1,2 @@
+// eastl/binary_function_eastl__pair_wchar_t_const___unsigned_int__eastl__pair_wchar_t_const___unsi_7b04de0c.h
+#include "eastl/binary_function_eastl__pair_wchar_t_const___unsigned_int__eastl__pair_wchar_t_const___unsi_7b04de0c.h"

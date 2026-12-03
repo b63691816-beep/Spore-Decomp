@@ -1,0 +1,2 @@
+// EA/AutoOSGlobalPtr_EA__AutoRefCount_EA__XHTML__Resource__IResourceProvider__4836036/NodeAlignment.h
+#include "EA/AutoOSGlobalPtr_EA__AutoRefCount_EA__XHTML__Resource__IResourceProvider__4836036/NodeAlignment.h"

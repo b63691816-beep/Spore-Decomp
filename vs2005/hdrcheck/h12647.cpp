@@ -1,0 +1,2 @@
+// eastl/rbtree_node_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary_____.h
+#include "eastl/rbtree_node_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary_____.h"

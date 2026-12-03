@@ -1,0 +1,2 @@
+// eastl/hash_code_base_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_e_19a1c993.h
+#include "eastl/hash_code_base_eastl__basic_string_wchar_t_eastl__allocator__eastl__basic_string_wchar_t_e_19a1c993.h"

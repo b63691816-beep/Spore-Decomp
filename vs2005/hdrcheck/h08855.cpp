@@ -1,0 +1,2 @@
+// eastl/generic_iterator_eastl__vector_EA__AutoRefCount_SP__cSpatialObject__eastl__sp_vector_alloc_2c63d093.h
+#include "eastl/generic_iterator_eastl__vector_EA__AutoRefCount_SP__cSpatialObject__eastl__sp_vector_alloc_2c63d093.h"

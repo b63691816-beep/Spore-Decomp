@@ -1,0 +1,2 @@
+// eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cClassInfo__eastl_fe94ab06.h
+#include "eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__SP__cCOMSerializer__cClassInfo__eastl_fe94ab06.h"

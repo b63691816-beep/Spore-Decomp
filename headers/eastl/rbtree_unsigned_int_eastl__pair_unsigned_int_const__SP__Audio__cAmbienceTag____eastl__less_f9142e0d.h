@@ -1,0 +1,79 @@
+#pragma once
+#include "SP/SP_STL_Sound.h"
+#include "eastl/rbtree_node_base.h"
+namespace eastl { class less_unsigned_int_; }
+namespace eastl { class pair_unsigned_int_const__SP__Audio__cAmbienceTag___; }
+namespace eastl { class rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____; }
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+#include "eastl/less_unsigned_int_.h"
+#include "eastl/pair_unsigned_int_const__SP__Audio__cAmbienceTag___.h"
+#include "eastl/rb_base_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__les_519cce6b.h"
+#include "eastl/rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_uns_d9da7201.h"
+#include "eastl/rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____.h"
+#include "eastl/use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____.h"
+// Generated from App1.pdb TPI stream - type_index=0xee7a, size=0x1c
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace SP {
+    class SP_STL_Sound;
+}
+namespace eastl {
+    class rbtree_node_base;
+}
+
+namespace eastl {
+    class rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1_ : public eastl::rb_base_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_eastl__rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1___
+    {
+    public:
+        static const unsigned int kKeyAlignment;  // static const/member (value not captured)
+        static const unsigned int kKeyAlignmentOffset;  // static const/member (value not captured)
+        static const unsigned int kValueAlignment;  // static const/member (value not captured)
+        static const unsigned int kValueAlignmentOffset;  // static const/member (value not captured)
+        eastl::rbtree_node_base mAnchor;  // 0x4
+        unsigned int mnSize;  // 0x14
+        SP::SP_STL_Sound mAllocator;  // 0x18
+        rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1_(const eastl::rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1_ *);
+        rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1_(const eastl::less_unsigned_int_ *, const SP::SP_STL_Sound *);
+        rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1_(const SP::SP_STL_Sound *);
+        ~rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1_();
+        SP::SP_STL_Sound * get_allocator();
+        void set_allocator(const SP::SP_STL_Sound *);
+        unsigned int size();
+        bool8 empty();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ begin();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ end();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ > rbegin();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ > rend();
+        void swap(eastl::rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1_ *);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ insert(eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______, const eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ *);
+        eastl::pair<eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______,bool> insert(const eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ *);
+        void clear();
+        void reset();
+        void erase(const unsigned int *, const unsigned int *);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ erase(eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______, eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ erase(eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ find(const unsigned int *);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ lower_bound(const unsigned int *);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ upper_bound(const unsigned int *);
+        bool8 validate();
+        int validate_iterator(eastl::rbtree_iterator<eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___,eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ const *,eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ const &>);
+    protected:
+        eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ * DoAllocateNode();
+        void DoFreeNode(eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ *);
+        eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ * DoCreateNode(const eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ *, eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ *);
+        eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ * DoCreateNode(const eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ *);
+        eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ * DoCopySubtree(const eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ *, eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ *);
+        void DoNukeSubtree(eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ *);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ DoInsertValue(eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______, const eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ *, eastl::integral_constant_bool_0_);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ DoInsertValue(eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______, const eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ DoInsertValue(const eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ *, eastl::integral_constant_bool_0_);
+        eastl::pair<eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______,bool> DoInsertValue(const eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______ DoInsertValueImpl(eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag_____ *, const eastl::pair_unsigned_int_const__SP__Audio__cAmbienceTag___ *, bool8);
+    public:
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1_) == 0x1c, "eastl::rbtree_unsigned_int_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag____eastl__less_unsigned_int__SP__SP_STL_Sound_eastl__use_first_eastl__pair_unsigned_int_const__SP__Audio__cAmbienceTag______1_1_ size mismatch vs pre-release PDB");
+}

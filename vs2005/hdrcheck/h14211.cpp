@@ -1,0 +1,2 @@
+// eastl/vector_map_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar__d8ec855c.h
+#include "eastl/vector_map_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar__d8ec855c.h"

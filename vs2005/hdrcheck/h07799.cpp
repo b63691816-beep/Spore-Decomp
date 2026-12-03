@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__AutoRefCount_SP__cSPEditorBlock__EA__AutoRefCount_SP__cSPEditorBlock__bool_.h
+#include "eastl/binary_function_EA__AutoRefCount_SP__cSPEditorBlock__EA__AutoRefCount_SP__cSPEditorBlock__bool_.h"

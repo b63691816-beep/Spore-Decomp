@@ -1,0 +1,2 @@
+// eastl/vector_EA__AutoRefCount_SP__Audio__cWindowPulse__SP__SP_STL_Sound_.h
+#include "eastl/vector_EA__AutoRefCount_SP__Audio__cWindowPulse__SP__SP_STL_Sound_.h"

@@ -1,0 +1,2 @@
+// eastl/VectorBase_unsigned_short_EA__Allocator__EASTLCoreAllocator_.h
+#include "eastl/VectorBase_unsigned_short_EA__Allocator__EASTLCoreAllocator_.h"

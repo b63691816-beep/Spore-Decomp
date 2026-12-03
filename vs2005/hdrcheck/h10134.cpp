@@ -1,0 +1,2 @@
+// eastl/hashtable_unsigned_int_eastl__pair_unsigned_int_const__EA__Text__StyleManager__TextStyleEx_abb8f2cc.h
+#include "eastl/hashtable_unsigned_int_eastl__pair_unsigned_int_const__EA__Text__StyleManager__TextStyleEx_abb8f2cc.h"

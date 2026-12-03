@@ -1,0 +1,2 @@
+// eastl/binary_function_SP__cSPCreatureAnimal___SP__cSPCreatureAnimal___bool_.h
+#include "eastl/binary_function_SP__cSPCreatureAnimal___SP__cSPCreatureAnimal___bool_.h"

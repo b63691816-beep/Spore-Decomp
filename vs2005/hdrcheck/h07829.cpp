@@ -1,0 +1,2 @@
+// eastl/binary_function_SP__cCachedSpatialObject___SP__cCachedSpatialObject___bool_.h
+#include "eastl/binary_function_SP__cCachedSpatialObject___SP__cCachedSpatialObject___bool_.h"

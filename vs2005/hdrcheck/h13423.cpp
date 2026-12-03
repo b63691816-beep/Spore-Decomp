@@ -1,0 +1,2 @@
+// eastl/use_intrusive_key_EA__XHTML__Resource__ResourceCache__ResourceCacheEntry_wchar_t_const___.h
+#include "eastl/use_intrusive_key_EA__XHTML__Resource__ResourceCache__ResourceCacheEntry_wchar_t_const___.h"

@@ -1,0 +1,2 @@
+// EA/COM/RefCountImpl_EA__COM__IRefCount_EA__COM__RefCountTemplate_EA__Thread__AtomicInt_int____0_.h
+#include "EA/COM/RefCountImpl_EA__COM__IRefCount_EA__COM__RefCountTemplate_EA__Thread__AtomicInt_int____0_.h"

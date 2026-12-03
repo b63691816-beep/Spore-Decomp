@@ -1,0 +1,8 @@
+#include "compat.h"
+#include "EA/XHTML/Style/CSSParser.h"
+// EA_XHTML_Style_CSSParser_SetErrorListener @0x48 (App1_named.c:2116954, offset+name verified vs header)
+void EA::XHTML::Style::CSSParser::SetErrorListener(EA::XHTML::ErrorListener * pListener)
+{
+    mpErrorListener = pListener;
+}
+

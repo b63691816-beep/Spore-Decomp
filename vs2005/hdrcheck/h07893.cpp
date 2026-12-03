@@ -1,0 +1,2 @@
+// eastl/binary_function_eastl__pair_int_EA__AutoRefCount_SP__cMaterialInfo____eastl__pair_int_EA___b18af968.h
+#include "eastl/binary_function_eastl__pair_int_EA__AutoRefCount_SP__cMaterialInfo____eastl__pair_int_EA___b18af968.h"

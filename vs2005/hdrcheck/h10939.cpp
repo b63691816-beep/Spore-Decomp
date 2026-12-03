@@ -1,0 +1,2 @@
+// eastl/pair_EA__Text__Lexer__IStaticDefinition_wchar_t_const__enum_EA__XHTML__DOM__ElementType__c_d3700f84.h
+#include "eastl/pair_EA__Text__Lexer__IStaticDefinition_wchar_t_const__enum_EA__XHTML__DOM__ElementType__c_d3700f84.h"

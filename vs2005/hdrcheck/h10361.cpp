@@ -1,0 +1,2 @@
+// eastl/is_unsigned_wchar_t_const__.h
+#include "eastl/is_unsigned_wchar_t_const__.h"

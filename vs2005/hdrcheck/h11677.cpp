@@ -1,0 +1,2 @@
+// eastl/pair_unsigned_int_const__EA__AutoRefCount_SP__cStarRecord___.h
+#include "eastl/pair_unsigned_int_const__EA__AutoRefCount_SP__cStarRecord___.h"

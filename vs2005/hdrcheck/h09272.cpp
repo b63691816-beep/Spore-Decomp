@@ -1,0 +1,2 @@
+// eastl/hash_map_unsigned_int_SP__cCinematicManager__cEffectData_eastl__hash_unsigned_int__eastl___7abd15b2.h
+#include "eastl/hash_map_unsigned_int_SP__cCinematicManager__cEffectData_eastl__hash_unsigned_int__eastl___7abd15b2.h"

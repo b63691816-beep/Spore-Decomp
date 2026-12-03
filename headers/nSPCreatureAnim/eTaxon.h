@@ -1,0 +1,19 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0x14b61
+
+namespace nSPCreatureAnim {
+    enum eTaxon {
+        NONE = -1,
+        APOD = 0,
+        MONOPOD = 1,
+        DIPOD = 2,
+        TRIPOD = 3,
+        TETRAPOD = 4,
+        PENTAPOD = 5,
+        HEXAPOD = 6,
+        HEPTAPOD = 7,
+        OCTOPOD = 8,
+        ENNEAPOD = 9,
+        DEKAPOD = 10,
+    };
+}

@@ -1,0 +1,2 @@
+// eastl/generic_iterator_EA__Swarm__cVisualEffectDescription__cLODScales___void_.h
+#include "eastl/generic_iterator_EA__Swarm__cVisualEffectDescription__cLODScales___void_.h"

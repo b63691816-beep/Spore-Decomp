@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__AutoRefCount_EA__Text__Font__EA__AutoRefCount_EA__Text__Font__bool_.h
+#include "eastl/binary_function_EA__AutoRefCount_EA__Text__Font__EA__AutoRefCount_EA__Text__Font__bool_.h"

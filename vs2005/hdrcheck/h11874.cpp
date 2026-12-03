@@ -1,0 +1,2 @@
+// eastl/rb_base_SP__cResourceHandle___eastl__pair_SP__cResourceHandle___const_EA__ResourceMan__Key_9e895355.h
+#include "eastl/rb_base_SP__cResourceHandle___eastl__pair_SP__cResourceHandle___const_EA__ResourceMan__Key_9e895355.h"

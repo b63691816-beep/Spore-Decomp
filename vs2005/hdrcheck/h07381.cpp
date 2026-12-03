@@ -1,0 +1,2 @@
+// eastl/VectorBase_eastl__pair_EA__COM__AutoRefCount_EA__ResourceMan__Cache__int__EA__Allocator__E_ef2b83f9.h
+#include "eastl/VectorBase_eastl__pair_EA__COM__AutoRefCount_EA__ResourceMan__Cache__int__EA__Allocator__E_ef2b83f9.h"

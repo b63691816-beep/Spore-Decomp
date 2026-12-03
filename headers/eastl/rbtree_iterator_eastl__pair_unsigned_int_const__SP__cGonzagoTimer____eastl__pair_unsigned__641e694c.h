@@ -1,0 +1,26 @@
+#pragma once
+namespace eastl { class pair_unsigned_int_const__SP__cGonzagoTimer___; }
+namespace eastl { class rbtree_node_eastl__pair_unsigned_int_const__SP__cGonzagoTimer_____; }
+#include "eastl/pair_unsigned_int_const__SP__cGonzagoTimer___.h"
+#include "eastl/rbtree_node_eastl__pair_unsigned_int_const__SP__cGonzagoTimer_____.h"
+// Generated from App1.pdb TPI stream - type_index=0x2722b, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______
+    {
+    public:
+        eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__cGonzagoTimer_____ * mpNode;  // 0x0
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______(const eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______ *);
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______(const eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__cGonzagoTimer_____ *);
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______();
+        eastl::pair_unsigned_int_const__SP__cGonzagoTimer___ * operator*();
+        eastl::pair_unsigned_int_const__SP__cGonzagoTimer___ * operator->();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______ operator++(int);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______ * operator++();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______ operator--(int);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______ * operator--();
+    };
+
+    static_assert(sizeof(rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______) == 0x4, "eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__cGonzagoTimer____eastl__pair_unsigned_int_const__SP__cGonzagoTimer______eastl__pair_unsigned_int_const__SP__cGonzagoTimer______ size mismatch vs pre-release PDB");
+}

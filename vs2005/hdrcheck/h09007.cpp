@@ -1,0 +1,2 @@
+// eastl/hash_code_base_SP__cSpatialObject___eastl__pair_SP__cSpatialObject___const_SP__SPCreatureP_49e5a972.h
+#include "eastl/hash_code_base_SP__cSpatialObject___eastl__pair_SP__cSpatialObject___const_SP__SPCreatureP_49e5a972.h"

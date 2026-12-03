@@ -1,0 +1,2 @@
+// eastl/hash_map_EA__ResourceMan__Key_EA__AutoRefCount_EA__Audio__ResourceBinaryCacheable__EA__Res_de76c5df.h
+#include "eastl/hash_map_EA__ResourceMan__Key_EA__AutoRefCount_EA__Audio__ResourceBinaryCacheable__EA__Res_de76c5df.h"

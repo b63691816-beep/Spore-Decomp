@@ -1,0 +1,83 @@
+#pragma once
+#include "SP/cActionCircle.h"
+#include "SP/eTribeToolType.h"
+#include "eastl/allocator.h"
+#include "eastl/rbtree_node_base.h"
+namespace SP { enum eTribeToolType; }
+namespace eastl { class less_enum_SP__eTribeToolType_; }
+namespace eastl { class pair_enum_SP__eTribeToolType_const__SP__cActionCircle_; }
+namespace eastl { class rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___; }
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+#include "eastl/less_enum_SP__eTribeToolType_.h"
+#include "eastl/pair_eastl__rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___752d5b0c.h"
+#include "eastl/pair_enum_SP__eTribeToolType_const__SP__cActionCircle_.h"
+#include "eastl/rb_base_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCirc_2eceff21.h"
+#include "eastl/rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair__79dded80.h"
+#include "eastl/rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___.h"
+#include "eastl/use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___.h"
+// Generated from App1.pdb TPI stream - type_index=0xf072, size=0x1c
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class allocator;
+}
+namespace eastl {
+    class rbtree_node_base;
+}
+
+namespace eastl {
+    class rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1_ : public eastl::rb_base_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_eastl__rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1___
+    {
+    public:
+        static const unsigned int kKeyAlignment;  // static const/member (value not captured)
+        static const unsigned int kKeyAlignmentOffset;  // static const/member (value not captured)
+        static const unsigned int kValueAlignment;  // static const/member (value not captured)
+        static const unsigned int kValueAlignmentOffset;  // static const/member (value not captured)
+        eastl::rbtree_node_base mAnchor;  // 0x4
+        unsigned int mnSize;  // 0x14
+        eastl::allocator mAllocator;  // 0x18
+        rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1_(const eastl::rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1_ *);
+        rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1_(const eastl::less_enum_SP__eTribeToolType_ *, const eastl::allocator *);
+        rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1_(const eastl::allocator *);
+        ~rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1_();
+        eastl::allocator * get_allocator();
+        void set_allocator(const eastl::allocator *);
+        unsigned int size();
+        bool8 empty();
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ begin();
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ end();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ > rbegin();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ > rend();
+        void swap(eastl::rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1_ *);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ insert(eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____, const eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ *);
+        eastl::pair_eastl__rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle_____bool_ insert(const eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ *);
+        void clear();
+        void reset();
+        void erase(const SP::eTribeToolType *, const SP::eTribeToolType *);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ erase(eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____, eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ erase(eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ find(const SP::eTribeToolType *);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ lower_bound(const SP::eTribeToolType *);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ upper_bound(const SP::eTribeToolType *);
+        bool8 validate();
+        int validate_iterator(eastl::rbtree_iterator<eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_,eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ const *,eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ const &>);
+    protected:
+        eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ * DoAllocateNode();
+        void DoFreeNode(eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ *);
+        eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ * DoCreateNode(const eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ *, eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ *);
+        eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ * DoCreateNode(const eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ *);
+        eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ * DoCopySubtree(const eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ *, eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ *);
+        void DoNukeSubtree(eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ *);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ DoInsertValue(eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____, const eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ *, eastl::integral_constant_bool_0_);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ DoInsertValue(eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____, const eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ DoInsertValue(const eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ *, eastl::integral_constant_bool_0_);
+        eastl::pair_eastl__rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle_____bool_ DoInsertValue(const eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____ DoInsertValueImpl(eastl::rbtree_node_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle___ *, const eastl::pair_enum_SP__eTribeToolType_const__SP__cActionCircle_ *, bool8);
+    public:
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1_) == 0x1c, "eastl::rbtree_enum_SP__eTribeToolType_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle__eastl__less_enum_SP__eTribeToolType__eastl__allocator_eastl__use_first_eastl__pair_enum_SP__eTribeToolType_const__SP__cActionCircle____1_1_ size mismatch vs pre-release PDB");
+}

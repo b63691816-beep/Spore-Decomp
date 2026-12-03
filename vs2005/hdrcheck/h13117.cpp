@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_SP__cSPCreatureSpeciesM_9169726d.h
+#include "eastl/use_first_eastl__pair_EA__ResourceMan__Key_const__EA__AutoRefCount_SP__cSPCreatureSpeciesM_9169726d.h"

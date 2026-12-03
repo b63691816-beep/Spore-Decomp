@@ -1,0 +1,2 @@
+// EA/UTFWin/SerGetterSetter/GSCustomPropInfo_EA__RectT_float_____thiscall_EA__UTFWin__Image_____void_const__void____th_3078e54b.h
+#include "EA/UTFWin/SerGetterSetter/GSCustomPropInfo_EA__RectT_float_____thiscall_EA__UTFWin__Image_____void_const__void____th_3078e54b.h"

@@ -1,0 +1,2 @@
+// SP/cSPToolStrategy/RegisterToolClasses/__l23/cCOMFactory_SP_SimulatorcSPPlaceColonyToolStrategy0.h
+#include "SP/cSPToolStrategy/RegisterToolClasses/__l23/cCOMFactory_SP_SimulatorcSPPlaceColonyToolStrategy0.h"

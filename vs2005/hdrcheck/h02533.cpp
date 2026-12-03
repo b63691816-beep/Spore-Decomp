@@ -1,0 +1,2 @@
+// EA/UTFWin/SerGetterSetter/GSAdaptor_EA__RectT_float_____thiscall_EA__UTFWin__Image_____void_const__void____thiscall__f486ba1e.h
+#include "EA/UTFWin/SerGetterSetter/GSAdaptor_EA__RectT_float_____thiscall_EA__UTFWin__Image_____void_const__void____thiscall__f486ba1e.h"

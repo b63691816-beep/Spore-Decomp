@@ -1,0 +1,67 @@
+#pragma once
+namespace SP { class cProfZoneStack; }
+namespace eastl { class fixed_vector_allocator_4_64_4_0_1_; }
+#include "eastl/VectorBase_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___.h"
+#include "eastl/fixed_vector_allocator_4_64_4_0_1_.h"
+// Generated from App1.pdb TPI stream - type_index=0x42cdd, size=0x14
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___ : public eastl::VectorBase_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___
+    {
+    public:
+        vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___(const eastl::vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___ *);
+        vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___(unsigned int, SP::cProfZoneStack * *, const eastl::fixed_vector_allocator_4_64_4_0_1_ *);
+        vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___(unsigned int, const eastl::fixed_vector_allocator_4_64_4_0_1_ *);
+        vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___(const eastl::fixed_vector_allocator_4_64_4_0_1_ *);
+        ~vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___();
+        void swap(eastl::vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___ *);
+        void assign(unsigned int, SP::cProfZoneStack * *);
+        SP::cProfZoneStack * * begin();
+        SP::cProfZoneStack * * begin() const;
+        SP::cProfZoneStack * * end();
+        SP::cProfZoneStack * * end() const;
+        eastl::reverse_iterator<SP::cProfZoneStack * const *> rbegin() const;
+        eastl::reverse_iterator<SP::cProfZoneStack * *> rbegin();
+        eastl::reverse_iterator<SP::cProfZoneStack * const *> rend() const;
+        eastl::reverse_iterator<SP::cProfZoneStack * *> rend();
+        bool8 empty();
+        unsigned int size();
+        unsigned int capacity();
+        void resize(unsigned int);
+        void resize(unsigned int, SP::cProfZoneStack * *);
+        void reserve(unsigned int);
+        void set_capacity(unsigned int);
+        SP::cProfZoneStack * * data();
+        SP::cProfZoneStack * * data() const;
+        SP::cProfZoneStack * * operator[](unsigned int);
+        SP::cProfZoneStack * * operator[](unsigned int) const;
+        SP::cProfZoneStack * * at(unsigned int);
+        SP::cProfZoneStack * * at(unsigned int) const;
+        SP::cProfZoneStack * * front();
+        SP::cProfZoneStack * * front() const;
+        SP::cProfZoneStack * * back();
+        SP::cProfZoneStack * * back() const;
+        void push_back();
+        void push_back(SP::cProfZoneStack * *);
+        void pop_back();
+        void insert(SP::cProfZoneStack * *, unsigned int, SP::cProfZoneStack * *);
+        SP::cProfZoneStack * * insert(SP::cProfZoneStack * *, SP::cProfZoneStack * *);
+        SP::cProfZoneStack * * erase(SP::cProfZoneStack * *, SP::cProfZoneStack * *);
+        SP::cProfZoneStack * * erase(SP::cProfZoneStack * *);
+        void clear();
+        void reset();
+        bool8 validate();
+        int validate_iterator(SP::cProfZoneStack * *);
+    protected:
+        void DoDestroyValues(SP::cProfZoneStack * *, SP::cProfZoneStack * *);
+        void DoAssignValues(unsigned int, SP::cProfZoneStack * *);
+        void DoInsertValues(SP::cProfZoneStack * *, unsigned int, SP::cProfZoneStack * *);
+        void DoInsertValue(SP::cProfZoneStack * *, SP::cProfZoneStack * *);
+    public:
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___) == 0x14, "eastl::vector_SP__cProfZoneStack___eastl__fixed_vector_allocator_4_64_4_0_1___ size mismatch vs pre-release PDB");
+}

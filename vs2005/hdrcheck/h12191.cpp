@@ -1,0 +1,2 @@
+// eastl/rbtree_iterator_EA__ResourceMan__Manager__ChangeNotificationInfo_EA__ResourceMan__Manager__018340f7.h
+#include "eastl/rbtree_iterator_EA__ResourceMan__Manager__ChangeNotificationInfo_EA__ResourceMan__Manager__018340f7.h"

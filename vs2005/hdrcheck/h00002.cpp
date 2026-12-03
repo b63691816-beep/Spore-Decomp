@@ -1,0 +1,2 @@
+// ATL/_ATL_INTMAP_ENTRY.h
+#include "ATL/_ATL_INTMAP_ENTRY.h"

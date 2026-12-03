@@ -1,0 +1,2 @@
+// eastl/rbtree_node_eastl__pair_SP__cSPCreatureAnimManager__AnimLogMapKey_const__unsigned_int___.h
+#include "eastl/rbtree_node_eastl__pair_SP__cSPCreatureAnimManager__AnimLogMapKey_const__unsigned_int___.h"

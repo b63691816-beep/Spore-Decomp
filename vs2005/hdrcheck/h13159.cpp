@@ -1,0 +1,2 @@
+// eastl/use_first_eastl__pair_SP__cResourceHandle___const_EA__ResourceMan__Key___.h
+#include "eastl/use_first_eastl__pair_SP__cResourceHandle___const_EA__ResourceMan__Key___.h"

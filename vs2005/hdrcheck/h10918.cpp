@@ -1,0 +1,2 @@
+// eastl/pair_EA__Text__Lexer__IStaticDefinition_char_const__enum_EA__Text__EmphasisPosition__const_068d16f8.h
+#include "eastl/pair_EA__Text__Lexer__IStaticDefinition_char_const__enum_EA__Text__EmphasisPosition__const_068d16f8.h"

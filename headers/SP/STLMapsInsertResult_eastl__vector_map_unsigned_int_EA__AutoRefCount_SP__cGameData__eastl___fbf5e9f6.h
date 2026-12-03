@@ -1,0 +1,23 @@
+#pragma once
+#include "SP/STLMapsInsertResult_eastl__vector_map_unsigned_int_EA__AutoRefCount_SP__cGameData__eastl___fbf5e9f6.h"
+namespace eastl { class pair_eastl__pair_unsigned_int_EA__AutoRefCount_SP__cGameData______bool_; }
+namespace eastl { class pair_unsigned_int_EA__AutoRefCount_SP__cGameData___; }
+#include "EA/AutoRefCount_SP__cGameData_.h"
+#include "eastl/pair_eastl__pair_unsigned_int_EA__AutoRefCount_SP__cGameData______bool_.h"
+#include "eastl/pair_unsigned_int_EA__AutoRefCount_SP__cGameData___.h"
+// Generated from App1.pdb TPI stream - type_index=0x268d7, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace SP {
+    class STLMapsInsertResult_eastl__vector_map_unsigned_int_EA__AutoRefCount_SP__cGameData__eastl__less_unsigned_int__eastl__allocator_eastl__vector_eastl__pair_unsigned_int_EA__AutoRefCount_SP__cGameData____eastl__allocator_____
+    {
+    public:
+        eastl::pair_unsigned_int_EA__AutoRefCount_SP__cGameData___ * first;  // 0x0
+        bool8 second;  // 0x4
+        STLMapsInsertResult_eastl__vector_map_unsigned_int_EA__AutoRefCount_SP__cGameData__eastl__less_unsigned_int__eastl__allocator_eastl__vector_eastl__pair_unsigned_int_EA__AutoRefCount_SP__cGameData____eastl__allocator_____();
+        STLMapsInsertResult_eastl__vector_map_unsigned_int_EA__AutoRefCount_SP__cGameData__eastl__less_unsigned_int__eastl__allocator_eastl__vector_eastl__pair_unsigned_int_EA__AutoRefCount_SP__cGameData____eastl__allocator_____(eastl::pair_unsigned_int_EA__AutoRefCount_SP__cGameData___ * *);
+        STLMapsInsertResult_eastl__vector_map_unsigned_int_EA__AutoRefCount_SP__cGameData__eastl__less_unsigned_int__eastl__allocator_eastl__vector_eastl__pair_unsigned_int_EA__AutoRefCount_SP__cGameData____eastl__allocator_____(eastl::pair_eastl__pair_unsigned_int_EA__AutoRefCount_SP__cGameData______bool_ *);
+    };
+
+    static_assert(sizeof(STLMapsInsertResult_eastl__vector_map_unsigned_int_EA__AutoRefCount_SP__cGameData__eastl__less_unsigned_int__eastl__allocator_eastl__vector_eastl__pair_unsigned_int_EA__AutoRefCount_SP__cGameData____eastl__allocator_____) == 0x8, "SP::STLMapsInsertResult_eastl__vector_map_unsigned_int_EA__AutoRefCount_SP__cGameData__eastl__less_unsigned_int__eastl__allocator_eastl__vector_eastl__pair_unsigned_int_EA__AutoRefCount_SP__cGameData____eastl__allocator_____ size mismatch vs pre-release PDB");
+}

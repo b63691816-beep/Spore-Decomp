@@ -1,0 +1,2 @@
+// eastl/binary_function_EA__AutoRefCount_EA__UTFWin__IWindow__EA__AutoRefCount_EA__UTFWin__IWindow__bool_.h
+#include "eastl/binary_function_EA__AutoRefCount_EA__UTFWin__IWindow__EA__AutoRefCount_EA__UTFWin__IWindow__bool_.h"

@@ -1,0 +1,9 @@
+; auto_simple.def : Declares the module parameters.
+
+LIBRARY      "auto_simple.DLL"
+
+EXPORTS
+	DllCanUnloadNow		PRIVATE
+	DllGetClassObject	PRIVATE
+	DllRegisterServer	PRIVATE
+	DllUnregisterServer	PRIVATE

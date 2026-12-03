@@ -1,0 +1,2 @@
+// eastl/binary_function_enum_SP__eModelType_enum_SP__eModelType_bool_.h
+#include "eastl/binary_function_enum_SP__eModelType_enum_SP__eModelType_bool_.h"

@@ -1,0 +1,2 @@
+// eastl/hashtable_unsigned_int_eastl__pair_unsigned_int_const__nSPCreatureAnim__creature_effect____8559778a.h
+#include "eastl/hashtable_unsigned_int_eastl__pair_unsigned_int_const__nSPCreatureAnim__creature_effect____8559778a.h"

@@ -1,0 +1,2 @@
+// EA/VariantTypeTraits_eastl__basic_string_char_eastl__allocator____.h
+#include "EA/VariantTypeTraits_eastl__basic_string_char_eastl__allocator____.h"

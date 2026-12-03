@@ -1,0 +1,2 @@
+// eastl/use_self_EA__ResourceMan__Manager__ChangeNotificationInfo_.h
+#include "eastl/use_self_EA__ResourceMan__Manager__ChangeNotificationInfo_.h"

@@ -1,0 +1,2 @@
+// eastl/rb_base_SP__cInteractionAgent___eastl__pair_SP__cInteractionAgent___const_SP__cTribeGameBe_08c2b1b0.h
+#include "eastl/rb_base_SP__cInteractionAgent___eastl__pair_SP__cInteractionAgent___const_SP__cTribeGameBe_08c2b1b0.h"

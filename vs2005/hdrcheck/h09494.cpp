@@ -1,0 +1,2 @@
+// eastl/hash_node_eastl__pair_unsigned_int_const__eastl__pair_EA__ResourceMan__Record___int____0_.h
+#include "eastl/hash_node_eastl__pair_unsigned_int_const__eastl__pair_EA__ResourceMan__Record___int____0_.h"

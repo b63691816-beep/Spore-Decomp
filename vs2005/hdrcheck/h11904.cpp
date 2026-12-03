@@ -1,0 +1,2 @@
+// eastl/rb_base_eastl__pair_int_int__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffe_9c2f80e3.h
+#include "eastl/rb_base_eastl__pair_int_int__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffe_9c2f80e3.h"

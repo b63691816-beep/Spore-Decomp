@@ -1,0 +1,2 @@
+// eastl/scoped_ptr_SP__cPerfWarnings_eastl__smart_ptr_deleter_SP__cPerfWarnings___.h
+#include "eastl/scoped_ptr_SP__cPerfWarnings_eastl__smart_ptr_deleter_SP__cPerfWarnings___.h"

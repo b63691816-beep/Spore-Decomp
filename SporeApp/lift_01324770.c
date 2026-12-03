@@ -1,0 +1,6101 @@
+/* auto_c: x86 code of SporeApp.exe lifted to C by gen_lift.py (absent in the Ghidra export). Machine-generated, NOT verified. */
+#include "ghidra_types.h"
+#include "ghidra_macros.h"
+#include "ghidra_protos.h"
+#include "ghidra_lift.h"
+
+
+/* lifted from 0x01324770 (6 insns) */
+uint FUN_01324770(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].u[0] = *(uint *)((uint)GIMG(0x1485718u)); xm[0].u[1] = xm[0].u[2] = xm[0].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x16888d8u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x16888dcu)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x16888e0u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x16888e4u)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013247a0 (12 insns) */
+uint FUN_013247a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  xm[1].u[0] = *(uint *)((uint)GIMG(0x1485718u)); xm[1].u[1] = xm[1].u[2] = xm[1].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x1688958u)) = xm[1].u[0];
+  *(uint *)((uint)GIMG(0x168895cu)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1688960u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1688964u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1688968u)) = xm[1].u[0];
+  *(uint *)((uint)GIMG(0x168896cu)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1688970u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1688974u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1688978u)) = xm[1].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324800 (4 insns) */
+uint FUN_01324800(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(0xffffffffu); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x16888e8u)));
+  FUN_00936090(ecx, *(uint *)esp);
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324810 (4 insns) */
+uint FUN_01324810(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c2e60)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324820 (4 insns) */
+uint FUN_01324820(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c2e40)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324830 (4 insns) */
+uint FUN_01324830(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c2e90)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324840 (4 insns) */
+uint FUN_01324840(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c2e00)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324930 (4 insns) */
+uint FUN_01324930(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156c0b8u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x16895a8u)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324940 (21 insns) */
+uint FUN_01324940(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[76];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[75]; stk[75] = 0u;
+  esp -= 0x24u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  tmp = (uint)(esi); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(edi); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(0x9u);
+  esi = (uint)((esp + 0x8u));
+  edi = (uint)(((uint)GIMG(0x16895c0u)));
+  *(uint *)(esp + 0x8u) = xm[0].u[0];
+  *(uint *)(esp + 0xcu) = xm[0].u[0];
+  *(uint *)(esp + 0x10u) = xm[0].u[0];
+  *(uint *)(esp + 0x14u) = xm[0].u[0];
+  *(uint *)(esp + 0x18u) = xm[0].u[0];
+  *(uint *)(esp + 0x1cu) = xm[0].u[0];
+  *(uint *)(esp + 0x20u) = xm[0].u[0];
+  *(uint *)(esp + 0x24u) = xm[0].u[0];
+  *(uint *)(esp + 0x28u) = xm[0].u[0];
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  tmp = *(uint *)esp; esp += 4u; edi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; esi = (uint)(tmp);
+  esp += 0x24u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324b90 (4 insns) */
+uint FUN_01324b90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156c208u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x16895f0u)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324ba0 (24 insns) */
+uint FUN_01324ba0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[82];
+  esp = (uint)&stk[81]; stk[81] = 0u;
+  esp -= 0x3cu;
+  tmp = (uint)(esi); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(edi); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(0u);
+  fr = 0u;
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x8u));
+  edi = (uint)(((uint)GIMG(0x156c370u)));
+  *(uint *)(esp + 0x8u) = (uint)(((uint)GIMG(0x1465e28u)));
+  *(uint *)(esp + 0xcu) = (uint)(0x931d0fa7u);
+  *(uint *)(esp + 0x20u) = (uint)(eax);
+  *(uint *)(esp + 0x24u) = (uint)(eax);
+  *(uint *)(esp + 0x28u) = (uint)(((uint)FUN_00692ca0));
+  *(uint *)(esp + 0x2cu) = (uint)(((uint)FUN_00ba33e0));
+  *(uint *)(esp + 0x30u) = (uint)(((uint)FUN_00ba2ca0));
+  *(uint *)(esp + 0x34u) = (uint)(((uint)sys_gui));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00692fb0));
+  *(uint *)(esp + 0x3cu) = (uint)(((uint)FUN_00ba2d80));
+  *(uint *)(esp + 0x40u) = (uint)(((uint)FUN_00ba3b10));
+  *(uint *)(esp + 0x10u) = (uint)(0x20u);
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  tmp = *(uint *)esp; esp += 4u; edi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; esi = (uint)(tmp);
+  esp += 0x3cu;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324c20 (4 insns) */
+uint FUN_01324c20(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156c370u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x16895f1u)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324c30 (21 insns) */
+uint FUN_01324c30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[76];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[75]; stk[75] = 0u;
+  esp -= 0x24u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  tmp = (uint)(esi); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(edi); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(0x9u);
+  esi = (uint)((esp + 0x8u));
+  edi = (uint)(((uint)GIMG(0x168960cu)));
+  *(uint *)(esp + 0x8u) = xm[0].u[0];
+  *(uint *)(esp + 0xcu) = xm[0].u[0];
+  *(uint *)(esp + 0x10u) = xm[0].u[0];
+  *(uint *)(esp + 0x14u) = xm[0].u[0];
+  *(uint *)(esp + 0x18u) = xm[0].u[0];
+  *(uint *)(esp + 0x1cu) = xm[0].u[0];
+  *(uint *)(esp + 0x20u) = xm[0].u[0];
+  *(uint *)(esp + 0x24u) = xm[0].u[0];
+  *(uint *)(esp + 0x28u) = xm[0].u[0];
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  tmp = *(uint *)esp; esp += 4u; edi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; esi = (uint)(tmp);
+  esp += 0x24u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324c90 (6 insns) */
+uint FUN_01324c90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].u[0] = *(uint *)((uint)GIMG(0x1485718u)); xm[0].u[1] = xm[0].u[2] = xm[0].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x1689630u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689634u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689638u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168963cu)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324cc0 (4 insns) */
+uint FUN_01324cc0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c2f00)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324cd0 (4 insns) */
+uint FUN_01324cd0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c2ea0)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324ce0 (4 insns) */
+uint FUN_01324ce0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c2ed0)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324cf0 (3 insns) */
+uint FUN_01324cf0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].u[0] = *(uint *)((uint)GIMG(0x156c528u)); xm[0].u[1] = xm[0].u[2] = xm[0].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x1689c4cu)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324d70 (5 insns) */
+uint FUN_01324d70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  *(uint *)((uint)GIMG(0x1689c40u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c44u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c48u)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324d90 (6 insns) */
+uint FUN_01324d90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].u[0] = *(uint *)((uint)GIMG(0x1485718u)); xm[0].u[1] = xm[0].u[2] = xm[0].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x1689c0cu)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c10u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c14u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c18u)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324dc0 (12 insns) */
+uint FUN_01324dc0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  xm[1].u[0] = *(uint *)((uint)GIMG(0x1485718u)); xm[1].u[1] = xm[1].u[2] = xm[1].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x1689c1cu)) = xm[1].u[0];
+  *(uint *)((uint)GIMG(0x1689c20u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c24u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c28u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c2cu)) = xm[1].u[0];
+  *(uint *)((uint)GIMG(0x1689c30u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c34u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c38u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x1689c3cu)) = xm[1].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324e20 (4 insns) */
+uint FUN_01324e20(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c3070)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324e30 (4 insns) */
+uint FUN_01324e30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c2ff0)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324e40 (4 insns) */
+uint FUN_01324e40(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c3020)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324e50 (5 insns) */
+uint FUN_01324e50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168969cu)) = (uint)(0x4133fe05u);
+  *(uint *)((uint)GIMG(0x16896a0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16896a4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324e70 (5 insns) */
+uint FUN_01324e70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16896a8u)) = (uint)(0x2569fae8u);
+  *(uint *)((uint)GIMG(0x16896acu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16896b0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324e90 (5 insns) */
+uint FUN_01324e90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16896b4u)) = (uint)(0x4f320866u);
+  *(uint *)((uint)GIMG(0x16896b8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16896bcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324eb0 (5 insns) */
+uint FUN_01324eb0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16896c0u)) = (uint)(0x4f320865u);
+  *(uint *)((uint)GIMG(0x16896c4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16896c8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324ed0 (5 insns) */
+uint FUN_01324ed0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16896ccu)) = (uint)(0x4f320864u);
+  *(uint *)((uint)GIMG(0x16896d0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16896d4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324ef0 (5 insns) */
+uint FUN_01324ef0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16896d8u)) = (uint)(0x4f320863u);
+  *(uint *)((uint)GIMG(0x16896dcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16896e0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324f10 (5 insns) */
+uint FUN_01324f10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16896e4u)) = (uint)(0x4f320862u);
+  *(uint *)((uint)GIMG(0x16896e8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16896ecu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324f30 (5 insns) */
+uint FUN_01324f30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16896f0u)) = (uint)(0x4f320861u);
+  *(uint *)((uint)GIMG(0x16896f4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16896f8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324f50 (5 insns) */
+uint FUN_01324f50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16896fcu)) = (uint)(0x4f320860u);
+  *(uint *)((uint)GIMG(0x1689700u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689704u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324f70 (5 insns) */
+uint FUN_01324f70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689708u)) = (uint)(0x4f32086fu);
+  *(uint *)((uint)GIMG(0x168970cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689710u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324f90 (5 insns) */
+uint FUN_01324f90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689714u)) = (uint)(0x4f32086eu);
+  *(uint *)((uint)GIMG(0x1689718u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168971cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324fb0 (5 insns) */
+uint FUN_01324fb0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689720u)) = (uint)(0x11c338a2u);
+  *(uint *)((uint)GIMG(0x1689724u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689728u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01324fd0 (5 insns) */
+uint FUN_01324fd0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168972cu)) = (uint)(0x6eb55816u);
+  *(uint *)((uint)GIMG(0x1689730u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689734u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325000 (5 insns) */
+uint FUN_01325000(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689738u)) = (uint)(0x1822d6d1u);
+  *(uint *)((uint)GIMG(0x168973cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689740u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325020 (5 insns) */
+uint FUN_01325020(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689744u)) = (uint)(0x733b280cu);
+  *(uint *)((uint)GIMG(0x1689748u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168974cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325040 (5 insns) */
+uint FUN_01325040(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689750u)) = (uint)(0x4e5dd7cau);
+  *(uint *)((uint)GIMG(0x1689754u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689758u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325060 (5 insns) */
+uint FUN_01325060(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168975cu)) = (uint)(0x931426a0u);
+  *(uint *)((uint)GIMG(0x1689760u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689764u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325080 (5 insns) */
+uint FUN_01325080(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689768u)) = (uint)(0x4fc5ab9du);
+  *(uint *)((uint)GIMG(0x168976cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689770u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013250a0 (5 insns) */
+uint FUN_013250a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689774u)) = (uint)(0x19e07a2cu);
+  *(uint *)((uint)GIMG(0x1689778u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168977cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013250c0 (5 insns) */
+uint FUN_013250c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689780u)) = (uint)(0xd001f5e2u);
+  *(uint *)((uint)GIMG(0x1689784u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689788u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013250e0 (5 insns) */
+uint FUN_013250e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168978cu)) = (uint)(0xf58c1654u);
+  *(uint *)((uint)GIMG(0x1689790u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689794u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325100 (5 insns) */
+uint FUN_01325100(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689798u)) = (uint)(0xf4ed3f95u);
+  *(uint *)((uint)GIMG(0x168979cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16897a0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325120 (5 insns) */
+uint FUN_01325120(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16897a4u)) = (uint)(0xc710b6e9u);
+  *(uint *)((uint)GIMG(0x16897a8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16897acu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325140 (5 insns) */
+uint FUN_01325140(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16897b0u)) = (uint)(0x9f6db313u);
+  *(uint *)((uint)GIMG(0x16897b4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16897b8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325160 (5 insns) */
+uint FUN_01325160(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16897bcu)) = (uint)(0x8a8b6f35u);
+  *(uint *)((uint)GIMG(0x16897c0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16897c4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325180 (5 insns) */
+uint FUN_01325180(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16897c8u)) = (uint)(0x4e74bb98u);
+  *(uint *)((uint)GIMG(0x16897ccu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16897d0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013251a0 (5 insns) */
+uint FUN_013251a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16897d4u)) = (uint)(0x56f8bfc7u);
+  *(uint *)((uint)GIMG(0x16897d8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16897dcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013251c0 (5 insns) */
+uint FUN_013251c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16897e0u)) = (uint)(0x3a4ee716u);
+  *(uint *)((uint)GIMG(0x16897e4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16897e8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013251e0 (5 insns) */
+uint FUN_013251e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16897ecu)) = (uint)(0xed61bc6eu);
+  *(uint *)((uint)GIMG(0x16897f0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16897f4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325200 (5 insns) */
+uint FUN_01325200(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16897f8u)) = (uint)(0x5475298u);
+  *(uint *)((uint)GIMG(0x16897fcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689800u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325220 (5 insns) */
+uint FUN_01325220(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689804u)) = (uint)(0x8ef6a62u);
+  *(uint *)((uint)GIMG(0x1689808u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168980cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325240 (5 insns) */
+uint FUN_01325240(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689810u)) = (uint)(0xa1c9d86eu);
+  *(uint *)((uint)GIMG(0x1689814u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689818u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325260 (5 insns) */
+uint FUN_01325260(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168981cu)) = (uint)(0x152df91cu);
+  *(uint *)((uint)GIMG(0x1689820u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689824u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325280 (5 insns) */
+uint FUN_01325280(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689828u)) = (uint)(0x1d128dd5u);
+  *(uint *)((uint)GIMG(0x168982cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689830u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013252a0 (5 insns) */
+uint FUN_013252a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689834u)) = (uint)(0x4424ccfcu);
+  *(uint *)((uint)GIMG(0x1689838u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168983cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013252c0 (5 insns) */
+uint FUN_013252c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689840u)) = (uint)(0x53ad9877u);
+  *(uint *)((uint)GIMG(0x1689844u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689848u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013252e0 (5 insns) */
+uint FUN_013252e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168984cu)) = (uint)(0x14a7d231u);
+  *(uint *)((uint)GIMG(0x1689850u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689854u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325300 (5 insns) */
+uint FUN_01325300(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689858u)) = (uint)(0x39d77a0cu);
+  *(uint *)((uint)GIMG(0x168985cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689860u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325320 (5 insns) */
+uint FUN_01325320(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689864u)) = (uint)(0x144df50au);
+  *(uint *)((uint)GIMG(0x1689868u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168986cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325340 (5 insns) */
+uint FUN_01325340(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689870u)) = (uint)(0x3e5e4a39u);
+  *(uint *)((uint)GIMG(0x1689874u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689878u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325360 (5 insns) */
+uint FUN_01325360(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168987cu)) = (uint)(0xcaca744au);
+  *(uint *)((uint)GIMG(0x1689880u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689884u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325380 (5 insns) */
+uint FUN_01325380(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689888u)) = (uint)(0x4542380au);
+  *(uint *)((uint)GIMG(0x168988cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689890u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013253a0 (5 insns) */
+uint FUN_013253a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689894u)) = (uint)(0xbbe8451au);
+  *(uint *)((uint)GIMG(0x1689898u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168989cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013253c0 (5 insns) */
+uint FUN_013253c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16898a0u)) = (uint)(0xcfd6d55u);
+  *(uint *)((uint)GIMG(0x16898a4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16898a8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013253e0 (5 insns) */
+uint FUN_013253e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16898acu)) = (uint)(0x23d81279u);
+  *(uint *)((uint)GIMG(0x16898b0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16898b4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325400 (5 insns) */
+uint FUN_01325400(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16898b8u)) = (uint)(0x3b84e108u);
+  *(uint *)((uint)GIMG(0x16898bcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16898c0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325420 (5 insns) */
+uint FUN_01325420(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16898c4u)) = (uint)(0x3c571b05u);
+  *(uint *)((uint)GIMG(0x16898c8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16898ccu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325440 (5 insns) */
+uint FUN_01325440(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16898d0u)) = (uint)(0xabaa91c8u);
+  *(uint *)((uint)GIMG(0x16898d4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16898d8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325460 (5 insns) */
+uint FUN_01325460(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16898dcu)) = (uint)(0xedf593abu);
+  *(uint *)((uint)GIMG(0x16898e0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16898e4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325480 (5 insns) */
+uint FUN_01325480(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16898e8u)) = (uint)(0xd6ebf401u);
+  *(uint *)((uint)GIMG(0x16898ecu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16898f0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013254a0 (10 insns) */
+uint FUN_013254a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[68];
+  esp = (uint)&stk[67]; stk[67] = 0u;
+  tmp = (uint)(0x1u); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(0x811c9dc5u); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(((uint)GIMG(0x145bd7cu))); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(EA_Hash_FNV1_String8(*(uint *)esp, *(uint *)(esp + 0x4u), *(uint *)(esp + 0x8u)));
+  *(uint *)((uint)GIMG(0x16898f4u)) = (uint)(eax);
+  eax = (uint)(0u);
+  fr = 0u;
+  esp += 0xcu;
+  *(uint *)((uint)GIMG(0x16898f8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16898fcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013254d0 (5 insns) */
+uint FUN_013254d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689900u)) = (uint)(0x957260ceu);
+  *(uint *)((uint)GIMG(0x1689904u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689908u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013254f0 (5 insns) */
+uint FUN_013254f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168990cu)) = (uint)(0x6a913b86u);
+  *(uint *)((uint)GIMG(0x1689910u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689914u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325510 (5 insns) */
+uint FUN_01325510(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689918u)) = (uint)(0xed7e0028u);
+  *(uint *)((uint)GIMG(0x168991cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689920u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325530 (5 insns) */
+uint FUN_01325530(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689924u)) = (uint)(0xe4ec3f34u);
+  *(uint *)((uint)GIMG(0x1689928u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168992cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325550 (5 insns) */
+uint FUN_01325550(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689930u)) = (uint)(0xb4150febu);
+  *(uint *)((uint)GIMG(0x1689934u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689938u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325570 (5 insns) */
+uint FUN_01325570(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168993cu)) = (uint)(0x4a1e2e7bu);
+  *(uint *)((uint)GIMG(0x1689940u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689944u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325590 (5 insns) */
+uint FUN_01325590(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689948u)) = (uint)(0x44b420e4u);
+  *(uint *)((uint)GIMG(0x168994cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689950u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013255b0 (5 insns) */
+uint FUN_013255b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689954u)) = (uint)(0xf55d419au);
+  *(uint *)((uint)GIMG(0x1689958u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168995cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013255d0 (5 insns) */
+uint FUN_013255d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689960u)) = (uint)(0xb7d22f27u);
+  *(uint *)((uint)GIMG(0x1689964u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689968u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013255f0 (5 insns) */
+uint FUN_013255f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168996cu)) = (uint)(0x3aab4c0eu);
+  *(uint *)((uint)GIMG(0x1689970u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689974u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325610 (5 insns) */
+uint FUN_01325610(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689978u)) = (uint)(0x405dc1dfu);
+  *(uint *)((uint)GIMG(0x168997cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689980u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325630 (5 insns) */
+uint FUN_01325630(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689984u)) = (uint)(0x45c3d5e9u);
+  *(uint *)((uint)GIMG(0x1689988u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168998cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325650 (5 insns) */
+uint FUN_01325650(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689990u)) = (uint)(0x1e180798u);
+  *(uint *)((uint)GIMG(0x1689994u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689998u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325670 (5 insns) */
+uint FUN_01325670(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168999cu)) = (uint)(0x44808de7u);
+  *(uint *)((uint)GIMG(0x16899a0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16899a4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325690 (5 insns) */
+uint FUN_01325690(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16899a8u)) = (uint)(0x2f1e8b47u);
+  *(uint *)((uint)GIMG(0x16899acu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16899b0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013256b0 (5 insns) */
+uint FUN_013256b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16899b4u)) = (uint)(0x33e11760u);
+  *(uint *)((uint)GIMG(0x16899b8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16899bcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013256d0 (5 insns) */
+uint FUN_013256d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16899c0u)) = (uint)(0x33e11763u);
+  *(uint *)((uint)GIMG(0x16899c4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16899c8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013256f0 (5 insns) */
+uint FUN_013256f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16899ccu)) = (uint)(0x33e11762u);
+  *(uint *)((uint)GIMG(0x16899d0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16899d4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325710 (5 insns) */
+uint FUN_01325710(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16899d8u)) = (uint)(0x33e11765u);
+  *(uint *)((uint)GIMG(0x16899dcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16899e0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325730 (5 insns) */
+uint FUN_01325730(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16899e4u)) = (uint)(0x33e11764u);
+  *(uint *)((uint)GIMG(0x16899e8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16899ecu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325750 (5 insns) */
+uint FUN_01325750(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16899f0u)) = (uint)(0x33e11767u);
+  *(uint *)((uint)GIMG(0x16899f4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x16899f8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325770 (5 insns) */
+uint FUN_01325770(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x16899fcu)) = (uint)(0x33e11766u);
+  *(uint *)((uint)GIMG(0x1689a00u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a04u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325790 (5 insns) */
+uint FUN_01325790(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a08u)) = (uint)(0x33e11769u);
+  *(uint *)((uint)GIMG(0x1689a0cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a10u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013257b0 (5 insns) */
+uint FUN_013257b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a14u)) = (uint)(0x33e11768u);
+  *(uint *)((uint)GIMG(0x1689a18u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a1cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013257d0 (5 insns) */
+uint FUN_013257d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a20u)) = (uint)(0xb57cc10u);
+  *(uint *)((uint)GIMG(0x1689a24u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a28u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013257f0 (5 insns) */
+uint FUN_013257f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a2cu)) = (uint)(0xe463f2fcu);
+  *(uint *)((uint)GIMG(0x1689a30u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a34u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325810 (5 insns) */
+uint FUN_01325810(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a38u)) = (uint)(0xbde7ab7eu);
+  *(uint *)((uint)GIMG(0x1689a3cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a40u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325830 (5 insns) */
+uint FUN_01325830(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a44u)) = (uint)(0xf5b4b113u);
+  *(uint *)((uint)GIMG(0x1689a48u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a4cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325850 (5 insns) */
+uint FUN_01325850(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a50u)) = (uint)(0xb1c81165u);
+  *(uint *)((uint)GIMG(0x1689a54u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a58u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325870 (5 insns) */
+uint FUN_01325870(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a5cu)) = (uint)(0x88914ef2u);
+  *(uint *)((uint)GIMG(0x1689a60u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a64u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325890 (5 insns) */
+uint FUN_01325890(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a68u)) = (uint)(0x88914ef1u);
+  *(uint *)((uint)GIMG(0x1689a6cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a70u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013258b0 (5 insns) */
+uint FUN_013258b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a74u)) = (uint)(0x88914ef0u);
+  *(uint *)((uint)GIMG(0x1689a78u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a7cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013258d0 (5 insns) */
+uint FUN_013258d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a80u)) = (uint)(0x88914ef7u);
+  *(uint *)((uint)GIMG(0x1689a84u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a88u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013258f0 (5 insns) */
+uint FUN_013258f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a8cu)) = (uint)(0x88914ef6u);
+  *(uint *)((uint)GIMG(0x1689a90u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689a94u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325910 (5 insns) */
+uint FUN_01325910(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689a98u)) = (uint)(0x88914ef5u);
+  *(uint *)((uint)GIMG(0x1689a9cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689aa0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325930 (5 insns) */
+uint FUN_01325930(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689aa4u)) = (uint)(0x88914ef4u);
+  *(uint *)((uint)GIMG(0x1689aa8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689aacu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325950 (5 insns) */
+uint FUN_01325950(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689ab0u)) = (uint)(0x88914efbu);
+  *(uint *)((uint)GIMG(0x1689ab4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689ab8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325970 (5 insns) */
+uint FUN_01325970(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689abcu)) = (uint)(0x88914efau);
+  *(uint *)((uint)GIMG(0x1689ac0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689ac4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325990 (5 insns) */
+uint FUN_01325990(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689ac8u)) = (uint)(0xeebf46c6u);
+  *(uint *)((uint)GIMG(0x1689accu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689ad0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013259b0 (5 insns) */
+uint FUN_013259b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689ad4u)) = (uint)(0xdcbe1bc9u);
+  *(uint *)((uint)GIMG(0x1689ad8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689adcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013259d0 (5 insns) */
+uint FUN_013259d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689ae0u)) = (uint)(0x805cefbcu);
+  *(uint *)((uint)GIMG(0x1689ae4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689ae8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013259f0 (5 insns) */
+uint FUN_013259f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689aecu)) = (uint)(0xb9d966e7u);
+  *(uint *)((uint)GIMG(0x1689af0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689af4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325a10 (5 insns) */
+uint FUN_01325a10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689af8u)) = (uint)(0x4a467c34u);
+  *(uint *)((uint)GIMG(0x1689afcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b00u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325a30 (5 insns) */
+uint FUN_01325a30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b04u)) = (uint)(0xfeb54171u);
+  *(uint *)((uint)GIMG(0x1689b08u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b0cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325a50 (5 insns) */
+uint FUN_01325a50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b10u)) = (uint)(0x96531004u);
+  *(uint *)((uint)GIMG(0x1689b14u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b18u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325a70 (5 insns) */
+uint FUN_01325a70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b1cu)) = (uint)(0x431f65e5u);
+  *(uint *)((uint)GIMG(0x1689b20u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b24u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325a90 (5 insns) */
+uint FUN_01325a90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b28u)) = (uint)(0xa43b6f38u);
+  *(uint *)((uint)GIMG(0x1689b2cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b30u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325ab0 (5 insns) */
+uint FUN_01325ab0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b34u)) = (uint)(0xd0e48980u);
+  *(uint *)((uint)GIMG(0x1689b38u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b3cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325ad0 (5 insns) */
+uint FUN_01325ad0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b40u)) = (uint)(0x1cc65fa3u);
+  *(uint *)((uint)GIMG(0x1689b44u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b48u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325af0 (5 insns) */
+uint FUN_01325af0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b4cu)) = (uint)(0x4e71bfa6u);
+  *(uint *)((uint)GIMG(0x1689b50u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b54u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325b10 (5 insns) */
+uint FUN_01325b10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b58u)) = (uint)(0x2c2b837u);
+  *(uint *)((uint)GIMG(0x1689b5cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b60u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325b30 (5 insns) */
+uint FUN_01325b30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b64u)) = (uint)(0x8fe2fbbbu);
+  *(uint *)((uint)GIMG(0x1689b68u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b6cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325b50 (5 insns) */
+uint FUN_01325b50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b70u)) = (uint)(0xbf08e63u);
+  *(uint *)((uint)GIMG(0x1689b74u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b78u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325b70 (5 insns) */
+uint FUN_01325b70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b7cu)) = (uint)(0xb700bf43u);
+  *(uint *)((uint)GIMG(0x1689b80u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b84u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325b90 (5 insns) */
+uint FUN_01325b90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689b88u)) = (uint)(0xb700bf42u);
+  *(uint *)((uint)GIMG(0x1689b8cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b90u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325bb0 (7 insns) */
+uint FUN_01325bb0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x1689b04u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x1689b08u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x1689b0cu))));
+  *(uint *)((uint)GIMG(0x1689b94u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689b98u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x1689b9cu)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325be0 (7 insns) */
+uint FUN_01325be0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x1689b1cu))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x1689b20u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x1689b24u))));
+  *(uint *)((uint)GIMG(0x1689ba0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689ba4u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x1689ba8u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325c10 (7 insns) */
+uint FUN_01325c10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x1689ae0u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x1689ae4u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x1689ae8u))));
+  *(uint *)((uint)GIMG(0x1689bacu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689bb0u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x1689bb4u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325c40 (7 insns) */
+uint FUN_01325c40(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x1689b10u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x1689b14u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x1689b18u))));
+  *(uint *)((uint)GIMG(0x1689bb8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689bbcu)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x1689bc0u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325c70 (7 insns) */
+uint FUN_01325c70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x1689b28u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x1689b2cu))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x1689b30u))));
+  *(uint *)((uint)GIMG(0x1689bc4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689bc8u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x1689bccu)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325ca0 (7 insns) */
+uint FUN_01325ca0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x1689aecu))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x1689af0u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x1689af4u))));
+  *(uint *)((uint)GIMG(0x1689bd0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689bd4u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x1689bd8u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325cd0 (7 insns) */
+uint FUN_01325cd0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x1689ad4u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x1689ad8u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x1689adcu))));
+  *(uint *)((uint)GIMG(0x1689bdcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689be0u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x1689be4u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325d00 (7 insns) */
+uint FUN_01325d00(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x1689b34u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x1689b38u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x1689b3cu))));
+  *(uint *)((uint)GIMG(0x1689be8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689becu)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x1689bf0u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325d30 (7 insns) */
+uint FUN_01325d30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x1689b40u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x1689b44u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x1689b48u))));
+  *(uint *)((uint)GIMG(0x1689bf4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689bf8u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x1689bfcu)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325d60 (5 insns) */
+uint FUN_01325d60(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689c00u)) = (uint)(0x2a50cda1u);
+  *(uint *)((uint)GIMG(0x1689c04u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689c08u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325d80 (4 insns) */
+uint FUN_01325d80(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c30a0)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325d90 (4 insns) */
+uint FUN_01325d90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c2fc0)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01325da0 (4 insns) */
+uint FUN_01325da0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)FUN_013c30c0)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326110 (4 insns) */
+uint FUN_01326110(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x1689c50u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x1689699u)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326120 (319 insns) */
+uint FUN_01326120(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[84];
+  esp = (uint)&stk[83]; stk[83] = 0u;
+  esp -= 0x3cu;
+  tmp = (uint)(ebx); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(0u);
+  fr = 0u;
+  tmp = (uint)(ebp); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(esi); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(edi); esp -= 4u; *(uint *)esp = tmp;
+  ebp = (uint)(((uint)FUN_00692ca0));
+  ebx = (uint)(((uint)sys_gui));
+  edx = (uint)(((uint)FUN_00692fb0));
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x1466468u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x3fabad0u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00bb67d0));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00ba73b0));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b1fbf0));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00c51440));
+  *(uint *)(esp + 0x18u) = (uint)(0xc8u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c668u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x1466454u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x3ea8676u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00badf20));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00aca730));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b6f860));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00c6c390));
+  *(uint *)(esp + 0x18u) = (uint)(0xdcu);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c6a4u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x146643cu)));
+  *(uint *)(esp + 0x14u) = (uint)(0x3ea8679u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00badf20));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00aca730));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b6f860));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00c6c390));
+  *(uint *)(esp + 0x18u) = (uint)(0xf0u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c6e0u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x1466430u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x55ceb62u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00badf20));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00aca730));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c71cu)));
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b6f860));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00c6c390));
+  *(uint *)(esp + 0x18u) = (uint)(0x104u);
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x1466418u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x4274872u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00bab080));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00ba94e0));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00ba7450));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00baa2b0));
+  *(uint *)(esp + 0x18u) = (uint)(0x12cu);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c758u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x1466400u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x563c450u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00badf20));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00aca730));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b6f860));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00c6c390));
+  *(uint *)(esp + 0x18u) = (uint)(0x118u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c794u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x14663f8u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x3f5bbc2u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00ba7420));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00bca960));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b6f550));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00ac8050));
+  *(uint *)(esp + 0x18u) = (uint)(0x148u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c7d0u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x14663e4u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x44ee63eu);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00ba8250));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00bca960));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b6f550));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00ac8050));
+  *(uint *)(esp + 0x18u) = (uint)(0x220u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c80cu)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x14663d0u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x44ee640u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00572810));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00572840));
+  *(uint *)(esp + 0x3cu) = (uint)(((uint)FUN_00693090));
+  *(uint *)(esp + 0x40u) = (uint)(((uint)FUN_00694f00));
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b1fbf0));
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c848u)));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00675ca0));
+  *(uint *)(esp + 0x18u) = (uint)(0x1d4u);
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x14663c8u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x44ee641u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00572810));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00572840));
+  *(uint *)(esp + 0x3cu) = (uint)(((uint)FUN_00693090));
+  *(uint *)(esp + 0x40u) = (uint)(((uint)FUN_00694f00));
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b1fbf0));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00675ca0));
+  *(uint *)(esp + 0x18u) = (uint)(0x1d8u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c884u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x14663bcu)));
+  *(uint *)(esp + 0x14u) = (uint)(0x52c47aau);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00bab200));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00ba94e0));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00ba7450));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00baa2b0));
+  *(uint *)(esp + 0x18u) = (uint)(0x150u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c8c0u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x14663a8u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x5528d40u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00ba66d0));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00ba66f0));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00ba6690));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00ac8050));
+  *(uint *)(esp + 0x18u) = (uint)(0x1e0u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c8fcu)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x146638cu)));
+  *(uint *)(esp + 0x14u) = (uint)(0x579f61cu);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(((uint)FUN_011874d0));
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00b5cb60));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00b5cb80));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b1fbf0));
+  *(uint *)(esp + 0x48u) = (uint)(eax);
+  *(uint *)(esp + 0x18u) = (uint)(((uint)GIMG(0x1689644u)));
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c938u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x146636cu)));
+  *(uint *)(esp + 0x14u) = (uint)(0x56e616cu);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(((uint)FUN_011874d0));
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00ba6710));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00ba6730));
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b1fbf0));
+  *(uint *)(esp + 0x48u) = (uint)(eax);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c974u)));
+  *(uint *)(esp + 0x18u) = (uint)(((uint)GIMG(0x1689640u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x146635cu)));
+  *(uint *)(esp + 0x14u) = (uint)(0x5d55277u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x30u) = (uint)(((uint)FUN_011874d0));
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00bb1660));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00ba8280));
+  *(uint *)(esp + 0x3cu) = (uint)(((uint)sys_gui));
+  *(uint *)(esp + 0x40u) = (uint)(((uint)FUN_00694bd0));
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b1fbf0));
+  *(uint *)(esp + 0x48u) = (uint)(eax);
+  *(uint *)(esp + 0x18u) = (uint)(((uint)GIMG(0x156c64cu)));
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c9b0u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x146634cu)));
+  *(uint *)(esp + 0x14u) = (uint)(0x5d55278u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00bb1830));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00ba7490));
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b1fbf0));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00bab380));
+  *(uint *)(esp + 0x18u) = (uint)(0x208u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156c9ecu)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x1466334u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x563c451u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00b04e00));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00c761c0));
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b1fbf0));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00eafe40));
+  *(uint *)(esp + 0x18u) = (uint)(0xa0u);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156ca28u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x1466320u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x6b94eb9u);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00bb19d0));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00ba7510));
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00b1fbf0));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00bab4d0));
+  *(uint *)(esp + 0x18u) = (uint)(0x16cu);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156ca64u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  *(uint *)(esp + 0x30u) = (uint)(ebp);
+  *(uint *)(esp + 0x3cu) = (uint)(ebx);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x10u));
+  edi = (uint)(((uint)GIMG(0x156caa0u)));
+  *(uint *)(esp + 0x10u) = (uint)(((uint)GIMG(0x1466310u)));
+  *(uint *)(esp + 0x14u) = (uint)(0x799479du);
+  *(uint *)(esp + 0x28u) = (uint)(eax);
+  *(uint *)(esp + 0x2cu) = (uint)(eax);
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00bab620));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00ba7590));
+  *(uint *)(esp + 0x40u) = (uint)(edx);
+  *(uint *)(esp + 0x44u) = (uint)(((uint)FUN_00d011e0));
+  *(uint *)(esp + 0x48u) = (uint)(((uint)FUN_00bab740));
+  *(uint *)(esp + 0x18u) = (uint)(0x184u);
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  tmp = *(uint *)esp; esp += 4u; edi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; esi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; ebp = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; ebx = (uint)(tmp);
+  esp += 0x3cu;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326830 (4 insns) */
+uint FUN_01326830(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156c668u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x168969au)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326840 (4 insns) */
+uint FUN_01326840(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156cb18u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x168969bu)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326850 (21 insns) */
+uint FUN_01326850(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[76];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[75]; stk[75] = 0u;
+  esp -= 0x24u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  tmp = (uint)(esi); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(edi); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(0x9u);
+  esi = (uint)((esp + 0x8u));
+  edi = (uint)(((uint)GIMG(0x1689ee0u)));
+  *(uint *)(esp + 0x8u) = xm[0].u[0];
+  *(uint *)(esp + 0xcu) = xm[0].u[0];
+  *(uint *)(esp + 0x10u) = xm[0].u[0];
+  *(uint *)(esp + 0x14u) = xm[0].u[0];
+  *(uint *)(esp + 0x18u) = xm[0].u[0];
+  *(uint *)(esp + 0x1cu) = xm[0].u[0];
+  *(uint *)(esp + 0x20u) = xm[0].u[0];
+  *(uint *)(esp + 0x24u) = xm[0].u[0];
+  *(uint *)(esp + 0x28u) = xm[0].u[0];
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  tmp = *(uint *)esp; esp += 4u; edi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; esi = (uint)(tmp);
+  esp += 0x24u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013268b0 (5 insns) */
+uint FUN_013268b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f08u)) = (uint)(0x4133fe05u);
+  *(uint *)((uint)GIMG(0x1689f0cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f10u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013268d0 (5 insns) */
+uint FUN_013268d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f14u)) = (uint)(0x2569fae8u);
+  *(uint *)((uint)GIMG(0x1689f18u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f1cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013268f0 (5 insns) */
+uint FUN_013268f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f20u)) = (uint)(0x4f320866u);
+  *(uint *)((uint)GIMG(0x1689f24u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f28u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326910 (5 insns) */
+uint FUN_01326910(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f2cu)) = (uint)(0x4f320865u);
+  *(uint *)((uint)GIMG(0x1689f30u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f34u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326930 (5 insns) */
+uint FUN_01326930(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f38u)) = (uint)(0x4f320864u);
+  *(uint *)((uint)GIMG(0x1689f3cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f40u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326950 (5 insns) */
+uint FUN_01326950(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f44u)) = (uint)(0x4f320863u);
+  *(uint *)((uint)GIMG(0x1689f48u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f4cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326970 (5 insns) */
+uint FUN_01326970(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f50u)) = (uint)(0x4f320862u);
+  *(uint *)((uint)GIMG(0x1689f54u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f58u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326990 (5 insns) */
+uint FUN_01326990(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f5cu)) = (uint)(0x4f320861u);
+  *(uint *)((uint)GIMG(0x1689f60u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f64u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013269b0 (5 insns) */
+uint FUN_013269b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f68u)) = (uint)(0x4f320860u);
+  *(uint *)((uint)GIMG(0x1689f6cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f70u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013269d0 (5 insns) */
+uint FUN_013269d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f74u)) = (uint)(0x4f32086fu);
+  *(uint *)((uint)GIMG(0x1689f78u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f7cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013269f0 (5 insns) */
+uint FUN_013269f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f80u)) = (uint)(0x4f32086eu);
+  *(uint *)((uint)GIMG(0x1689f84u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f88u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326a10 (5 insns) */
+uint FUN_01326a10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f8cu)) = (uint)(0x11c338a2u);
+  *(uint *)((uint)GIMG(0x1689f90u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689f94u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326a30 (5 insns) */
+uint FUN_01326a30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689f98u)) = (uint)(0x6eb55816u);
+  *(uint *)((uint)GIMG(0x1689f9cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689fa0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326a50 (5 insns) */
+uint FUN_01326a50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689fa4u)) = (uint)(0x1822d6d1u);
+  *(uint *)((uint)GIMG(0x1689fa8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689facu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326a70 (5 insns) */
+uint FUN_01326a70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689fb0u)) = (uint)(0x733b280cu);
+  *(uint *)((uint)GIMG(0x1689fb4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689fb8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326a90 (5 insns) */
+uint FUN_01326a90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689fbcu)) = (uint)(0x4e5dd7cau);
+  *(uint *)((uint)GIMG(0x1689fc0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689fc4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326ab0 (5 insns) */
+uint FUN_01326ab0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689fc8u)) = (uint)(0x931426a0u);
+  *(uint *)((uint)GIMG(0x1689fccu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689fd0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326ad0 (5 insns) */
+uint FUN_01326ad0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689fd4u)) = (uint)(0x4fc5ab9du);
+  *(uint *)((uint)GIMG(0x1689fd8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689fdcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326af0 (5 insns) */
+uint FUN_01326af0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689fe0u)) = (uint)(0x19e07a2cu);
+  *(uint *)((uint)GIMG(0x1689fe4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689fe8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326b10 (5 insns) */
+uint FUN_01326b10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689fecu)) = (uint)(0xd001f5e2u);
+  *(uint *)((uint)GIMG(0x1689ff0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x1689ff4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326b30 (5 insns) */
+uint FUN_01326b30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x1689ff8u)) = (uint)(0xf58c1654u);
+  *(uint *)((uint)GIMG(0x1689ffcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a000u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326b50 (5 insns) */
+uint FUN_01326b50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a004u)) = (uint)(0xf4ed3f95u);
+  *(uint *)((uint)GIMG(0x168a008u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a00cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326b70 (5 insns) */
+uint FUN_01326b70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a010u)) = (uint)(0xc710b6e9u);
+  *(uint *)((uint)GIMG(0x168a014u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a018u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326b90 (5 insns) */
+uint FUN_01326b90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a01cu)) = (uint)(0x9f6db313u);
+  *(uint *)((uint)GIMG(0x168a020u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a024u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326bb0 (5 insns) */
+uint FUN_01326bb0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a028u)) = (uint)(0x8a8b6f35u);
+  *(uint *)((uint)GIMG(0x168a02cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a030u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326bd0 (5 insns) */
+uint FUN_01326bd0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a034u)) = (uint)(0x4e74bb98u);
+  *(uint *)((uint)GIMG(0x168a038u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a03cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326bf0 (5 insns) */
+uint FUN_01326bf0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a040u)) = (uint)(0x56f8bfc7u);
+  *(uint *)((uint)GIMG(0x168a044u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a048u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326c10 (5 insns) */
+uint FUN_01326c10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a04cu)) = (uint)(0x3a4ee716u);
+  *(uint *)((uint)GIMG(0x168a050u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a054u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326c30 (5 insns) */
+uint FUN_01326c30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a058u)) = (uint)(0xed61bc6eu);
+  *(uint *)((uint)GIMG(0x168a05cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a060u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326c50 (5 insns) */
+uint FUN_01326c50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a064u)) = (uint)(0x5475298u);
+  *(uint *)((uint)GIMG(0x168a068u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a06cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326c70 (5 insns) */
+uint FUN_01326c70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a070u)) = (uint)(0x8ef6a62u);
+  *(uint *)((uint)GIMG(0x168a074u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a078u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326c90 (5 insns) */
+uint FUN_01326c90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a07cu)) = (uint)(0xa1c9d86eu);
+  *(uint *)((uint)GIMG(0x168a080u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a084u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326cb0 (5 insns) */
+uint FUN_01326cb0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a088u)) = (uint)(0x152df91cu);
+  *(uint *)((uint)GIMG(0x168a08cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a090u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326cd0 (5 insns) */
+uint FUN_01326cd0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a094u)) = (uint)(0x1d128dd5u);
+  *(uint *)((uint)GIMG(0x168a098u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a09cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326cf0 (5 insns) */
+uint FUN_01326cf0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a0a0u)) = (uint)(0x4424ccfcu);
+  *(uint *)((uint)GIMG(0x168a0a4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a0a8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326d10 (5 insns) */
+uint FUN_01326d10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a0acu)) = (uint)(0x53ad9877u);
+  *(uint *)((uint)GIMG(0x168a0b0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a0b4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326d30 (5 insns) */
+uint FUN_01326d30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a0b8u)) = (uint)(0x14a7d231u);
+  *(uint *)((uint)GIMG(0x168a0bcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a0c0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326d50 (5 insns) */
+uint FUN_01326d50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a0c4u)) = (uint)(0x39d77a0cu);
+  *(uint *)((uint)GIMG(0x168a0c8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a0ccu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326d70 (5 insns) */
+uint FUN_01326d70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a0d0u)) = (uint)(0x144df50au);
+  *(uint *)((uint)GIMG(0x168a0d4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a0d8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326d90 (5 insns) */
+uint FUN_01326d90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a0dcu)) = (uint)(0x3e5e4a39u);
+  *(uint *)((uint)GIMG(0x168a0e0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a0e4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326db0 (5 insns) */
+uint FUN_01326db0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a0e8u)) = (uint)(0xcaca744au);
+  *(uint *)((uint)GIMG(0x168a0ecu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a0f0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326dd0 (5 insns) */
+uint FUN_01326dd0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a0f4u)) = (uint)(0x4542380au);
+  *(uint *)((uint)GIMG(0x168a0f8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a0fcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326df0 (5 insns) */
+uint FUN_01326df0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a100u)) = (uint)(0xbbe8451au);
+  *(uint *)((uint)GIMG(0x168a104u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a108u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326e10 (5 insns) */
+uint FUN_01326e10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a10cu)) = (uint)(0xcfd6d55u);
+  *(uint *)((uint)GIMG(0x168a110u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a114u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326e30 (5 insns) */
+uint FUN_01326e30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a118u)) = (uint)(0x23d81279u);
+  *(uint *)((uint)GIMG(0x168a11cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a120u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326e50 (5 insns) */
+uint FUN_01326e50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a124u)) = (uint)(0x3b84e108u);
+  *(uint *)((uint)GIMG(0x168a128u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a12cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326e70 (5 insns) */
+uint FUN_01326e70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a130u)) = (uint)(0x3c571b05u);
+  *(uint *)((uint)GIMG(0x168a134u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a138u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326e90 (5 insns) */
+uint FUN_01326e90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a13cu)) = (uint)(0xabaa91c8u);
+  *(uint *)((uint)GIMG(0x168a140u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a144u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326eb0 (5 insns) */
+uint FUN_01326eb0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a148u)) = (uint)(0xedf593abu);
+  *(uint *)((uint)GIMG(0x168a14cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a150u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326ed0 (5 insns) */
+uint FUN_01326ed0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a154u)) = (uint)(0xd6ebf401u);
+  *(uint *)((uint)GIMG(0x168a158u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a15cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326ef0 (10 insns) */
+uint FUN_01326ef0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[68];
+  esp = (uint)&stk[67]; stk[67] = 0u;
+  tmp = (uint)(0x1u); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(0x811c9dc5u); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(((uint)GIMG(0x145bd7cu))); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(EA_Hash_FNV1_String8(*(uint *)esp, *(uint *)(esp + 0x4u), *(uint *)(esp + 0x8u)));
+  *(uint *)((uint)GIMG(0x168a160u)) = (uint)(eax);
+  eax = (uint)(0u);
+  fr = 0u;
+  esp += 0xcu;
+  *(uint *)((uint)GIMG(0x168a164u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a168u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326f20 (5 insns) */
+uint FUN_01326f20(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a16cu)) = (uint)(0x957260ceu);
+  *(uint *)((uint)GIMG(0x168a170u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a174u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326f40 (5 insns) */
+uint FUN_01326f40(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a178u)) = (uint)(0x6a913b86u);
+  *(uint *)((uint)GIMG(0x168a17cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a180u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326f60 (5 insns) */
+uint FUN_01326f60(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a184u)) = (uint)(0xed7e0028u);
+  *(uint *)((uint)GIMG(0x168a188u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a18cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326f80 (5 insns) */
+uint FUN_01326f80(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a190u)) = (uint)(0xe4ec3f34u);
+  *(uint *)((uint)GIMG(0x168a194u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a198u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326fa0 (5 insns) */
+uint FUN_01326fa0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a19cu)) = (uint)(0xb4150febu);
+  *(uint *)((uint)GIMG(0x168a1a0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a1a4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326fc0 (5 insns) */
+uint FUN_01326fc0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a1a8u)) = (uint)(0x4a1e2e7bu);
+  *(uint *)((uint)GIMG(0x168a1acu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a1b0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01326fe0 (5 insns) */
+uint FUN_01326fe0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a1b4u)) = (uint)(0x44b420e4u);
+  *(uint *)((uint)GIMG(0x168a1b8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a1bcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327000 (5 insns) */
+uint FUN_01327000(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a1c0u)) = (uint)(0xf55d419au);
+  *(uint *)((uint)GIMG(0x168a1c4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a1c8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327020 (5 insns) */
+uint FUN_01327020(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a1ccu)) = (uint)(0xb7d22f27u);
+  *(uint *)((uint)GIMG(0x168a1d0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a1d4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327040 (5 insns) */
+uint FUN_01327040(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a1d8u)) = (uint)(0x3aab4c0eu);
+  *(uint *)((uint)GIMG(0x168a1dcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a1e0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327060 (5 insns) */
+uint FUN_01327060(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a1e4u)) = (uint)(0x405dc1dfu);
+  *(uint *)((uint)GIMG(0x168a1e8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a1ecu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327080 (5 insns) */
+uint FUN_01327080(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a1f0u)) = (uint)(0x45c3d5e9u);
+  *(uint *)((uint)GIMG(0x168a1f4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a1f8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013270a0 (5 insns) */
+uint FUN_013270a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a1fcu)) = (uint)(0x1e180798u);
+  *(uint *)((uint)GIMG(0x168a200u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a204u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013270c0 (5 insns) */
+uint FUN_013270c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a208u)) = (uint)(0x44808de7u);
+  *(uint *)((uint)GIMG(0x168a20cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a210u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013270e0 (5 insns) */
+uint FUN_013270e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a214u)) = (uint)(0x2f1e8b47u);
+  *(uint *)((uint)GIMG(0x168a218u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a21cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327100 (5 insns) */
+uint FUN_01327100(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a220u)) = (uint)(0x33e11760u);
+  *(uint *)((uint)GIMG(0x168a224u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a228u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327120 (5 insns) */
+uint FUN_01327120(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a22cu)) = (uint)(0x33e11763u);
+  *(uint *)((uint)GIMG(0x168a230u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a234u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327140 (5 insns) */
+uint FUN_01327140(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a238u)) = (uint)(0x33e11762u);
+  *(uint *)((uint)GIMG(0x168a23cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a240u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327160 (5 insns) */
+uint FUN_01327160(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a244u)) = (uint)(0x33e11765u);
+  *(uint *)((uint)GIMG(0x168a248u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a24cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327180 (5 insns) */
+uint FUN_01327180(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a250u)) = (uint)(0x33e11764u);
+  *(uint *)((uint)GIMG(0x168a254u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a258u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013271a0 (5 insns) */
+uint FUN_013271a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a25cu)) = (uint)(0x33e11767u);
+  *(uint *)((uint)GIMG(0x168a260u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a264u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013271c0 (5 insns) */
+uint FUN_013271c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a268u)) = (uint)(0x33e11766u);
+  *(uint *)((uint)GIMG(0x168a26cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a270u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013271e0 (5 insns) */
+uint FUN_013271e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a274u)) = (uint)(0x33e11769u);
+  *(uint *)((uint)GIMG(0x168a278u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a27cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327200 (5 insns) */
+uint FUN_01327200(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a280u)) = (uint)(0x33e11768u);
+  *(uint *)((uint)GIMG(0x168a284u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a288u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327220 (5 insns) */
+uint FUN_01327220(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a28cu)) = (uint)(0xb57cc10u);
+  *(uint *)((uint)GIMG(0x168a290u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a294u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327240 (5 insns) */
+uint FUN_01327240(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a298u)) = (uint)(0xe463f2fcu);
+  *(uint *)((uint)GIMG(0x168a29cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a2a0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327260 (5 insns) */
+uint FUN_01327260(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a2a4u)) = (uint)(0xbde7ab7eu);
+  *(uint *)((uint)GIMG(0x168a2a8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a2acu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327280 (5 insns) */
+uint FUN_01327280(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a2b0u)) = (uint)(0xf5b4b113u);
+  *(uint *)((uint)GIMG(0x168a2b4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a2b8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013272a0 (5 insns) */
+uint FUN_013272a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a2bcu)) = (uint)(0xb1c81165u);
+  *(uint *)((uint)GIMG(0x168a2c0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a2c4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013272c0 (5 insns) */
+uint FUN_013272c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a2c8u)) = (uint)(0x88914ef2u);
+  *(uint *)((uint)GIMG(0x168a2ccu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a2d0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013272e0 (5 insns) */
+uint FUN_013272e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a2d4u)) = (uint)(0x88914ef1u);
+  *(uint *)((uint)GIMG(0x168a2d8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a2dcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327300 (5 insns) */
+uint FUN_01327300(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a2e0u)) = (uint)(0x88914ef0u);
+  *(uint *)((uint)GIMG(0x168a2e4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a2e8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327320 (5 insns) */
+uint FUN_01327320(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a2ecu)) = (uint)(0x88914ef7u);
+  *(uint *)((uint)GIMG(0x168a2f0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a2f4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327340 (5 insns) */
+uint FUN_01327340(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a2f8u)) = (uint)(0x88914ef6u);
+  *(uint *)((uint)GIMG(0x168a2fcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a300u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327360 (5 insns) */
+uint FUN_01327360(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a304u)) = (uint)(0x88914ef5u);
+  *(uint *)((uint)GIMG(0x168a308u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a30cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327380 (5 insns) */
+uint FUN_01327380(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a310u)) = (uint)(0x88914ef4u);
+  *(uint *)((uint)GIMG(0x168a314u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a318u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013273a0 (5 insns) */
+uint FUN_013273a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a31cu)) = (uint)(0x88914efbu);
+  *(uint *)((uint)GIMG(0x168a320u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a324u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013273c0 (5 insns) */
+uint FUN_013273c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a328u)) = (uint)(0x88914efau);
+  *(uint *)((uint)GIMG(0x168a32cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a330u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013273e0 (5 insns) */
+uint FUN_013273e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a334u)) = (uint)(0xeebf46c6u);
+  *(uint *)((uint)GIMG(0x168a338u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a33cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327400 (5 insns) */
+uint FUN_01327400(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a340u)) = (uint)(0xdcbe1bc9u);
+  *(uint *)((uint)GIMG(0x168a344u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a348u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327420 (5 insns) */
+uint FUN_01327420(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a34cu)) = (uint)(0x805cefbcu);
+  *(uint *)((uint)GIMG(0x168a350u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a354u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327440 (5 insns) */
+uint FUN_01327440(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a358u)) = (uint)(0xb9d966e7u);
+  *(uint *)((uint)GIMG(0x168a35cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a360u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327460 (5 insns) */
+uint FUN_01327460(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a364u)) = (uint)(0x4a467c34u);
+  *(uint *)((uint)GIMG(0x168a368u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a36cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327480 (5 insns) */
+uint FUN_01327480(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a370u)) = (uint)(0xfeb54171u);
+  *(uint *)((uint)GIMG(0x168a374u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a378u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013274a0 (5 insns) */
+uint FUN_013274a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a37cu)) = (uint)(0x96531004u);
+  *(uint *)((uint)GIMG(0x168a380u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a384u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013274c0 (5 insns) */
+uint FUN_013274c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a388u)) = (uint)(0x431f65e5u);
+  *(uint *)((uint)GIMG(0x168a38cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a390u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013274e0 (5 insns) */
+uint FUN_013274e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a394u)) = (uint)(0xa43b6f38u);
+  *(uint *)((uint)GIMG(0x168a398u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a39cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327500 (5 insns) */
+uint FUN_01327500(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a3a0u)) = (uint)(0xd0e48980u);
+  *(uint *)((uint)GIMG(0x168a3a4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a3a8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327520 (5 insns) */
+uint FUN_01327520(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a3acu)) = (uint)(0x1cc65fa3u);
+  *(uint *)((uint)GIMG(0x168a3b0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a3b4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327540 (5 insns) */
+uint FUN_01327540(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a3b8u)) = (uint)(0x4e71bfa6u);
+  *(uint *)((uint)GIMG(0x168a3bcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a3c0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327560 (5 insns) */
+uint FUN_01327560(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a3c4u)) = (uint)(0x2c2b837u);
+  *(uint *)((uint)GIMG(0x168a3c8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a3ccu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327580 (5 insns) */
+uint FUN_01327580(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a3d0u)) = (uint)(0x8fe2fbbbu);
+  *(uint *)((uint)GIMG(0x168a3d4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a3d8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013275a0 (5 insns) */
+uint FUN_013275a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a3dcu)) = (uint)(0xbf08e63u);
+  *(uint *)((uint)GIMG(0x168a3e0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a3e4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013275c0 (5 insns) */
+uint FUN_013275c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a3e8u)) = (uint)(0xb700bf43u);
+  *(uint *)((uint)GIMG(0x168a3ecu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a3f0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013275e0 (5 insns) */
+uint FUN_013275e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a3f4u)) = (uint)(0xb700bf42u);
+  *(uint *)((uint)GIMG(0x168a3f8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a3fcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327600 (7 insns) */
+uint FUN_01327600(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a370u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a374u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a378u))));
+  *(uint *)((uint)GIMG(0x168a400u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a404u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a408u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327630 (7 insns) */
+uint FUN_01327630(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a388u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a38cu))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a390u))));
+  *(uint *)((uint)GIMG(0x168a40cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a410u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a414u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327660 (7 insns) */
+uint FUN_01327660(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a34cu))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a350u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a354u))));
+  *(uint *)((uint)GIMG(0x168a418u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a41cu)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a420u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327690 (7 insns) */
+uint FUN_01327690(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a37cu))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a380u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a384u))));
+  *(uint *)((uint)GIMG(0x168a424u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a428u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a42cu)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013276c0 (7 insns) */
+uint FUN_013276c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a394u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a398u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a39cu))));
+  *(uint *)((uint)GIMG(0x168a430u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a434u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a438u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013276f0 (7 insns) */
+uint FUN_013276f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a358u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a35cu))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a360u))));
+  *(uint *)((uint)GIMG(0x168a43cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a440u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a444u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327720 (7 insns) */
+uint FUN_01327720(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a340u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a344u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a348u))));
+  *(uint *)((uint)GIMG(0x168a448u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a44cu)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a450u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327750 (7 insns) */
+uint FUN_01327750(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a3a0u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a3a4u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a3a8u))));
+  *(uint *)((uint)GIMG(0x168a454u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a458u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a45cu)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327780 (7 insns) */
+uint FUN_01327780(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a3acu))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a3b0u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a3b4u))));
+  *(uint *)((uint)GIMG(0x168a460u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a464u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a468u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013277b0 (5 insns) */
+uint FUN_013277b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a46cu)) = (uint)(0x2a50cda1u);
+  *(uint *)((uint)GIMG(0x168a470u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a474u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327d30 (4 insns) */
+uint FUN_01327d30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156cb70u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x1689f05u)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327d40 (21 insns) */
+uint FUN_01327d40(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[76];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[75]; stk[75] = 0u;
+  esp -= 0x24u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  tmp = (uint)(esi); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(edi); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(0x9u);
+  esi = (uint)((esp + 0x8u));
+  edi = (uint)(((uint)GIMG(0x168a494u)));
+  *(uint *)(esp + 0x8u) = xm[0].u[0];
+  *(uint *)(esp + 0xcu) = xm[0].u[0];
+  *(uint *)(esp + 0x10u) = xm[0].u[0];
+  *(uint *)(esp + 0x14u) = xm[0].u[0];
+  *(uint *)(esp + 0x18u) = xm[0].u[0];
+  *(uint *)(esp + 0x1cu) = xm[0].u[0];
+  *(uint *)(esp + 0x20u) = xm[0].u[0];
+  *(uint *)(esp + 0x24u) = xm[0].u[0];
+  *(uint *)(esp + 0x28u) = xm[0].u[0];
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  tmp = *(uint *)esp; esp += 4u; edi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; esi = (uint)(tmp);
+  esp += 0x24u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327da0 (5 insns) */
+uint FUN_01327da0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  *(uint *)((uint)GIMG(0x168aa38u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aa3cu)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aa40u)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327dc0 (6 insns) */
+uint FUN_01327dc0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].u[0] = *(uint *)((uint)GIMG(0x1485718u)); xm[0].u[1] = xm[0].u[2] = xm[0].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x168a4b8u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168a4bcu)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168a4c0u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168a4c4u)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327df0 (12 insns) */
+uint FUN_01327df0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  xm[1].u[0] = *(uint *)((uint)GIMG(0x1485718u)); xm[1].u[1] = xm[1].u[2] = xm[1].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x168aa44u)) = xm[1].u[0];
+  *(uint *)((uint)GIMG(0x168aa48u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aa4cu)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aa50u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aa54u)) = xm[1].u[0];
+  *(uint *)((uint)GIMG(0x168aa58u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aa5cu)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aa60u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aa64u)) = xm[1].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327e50 (5 insns) */
+uint FUN_01327e50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a4c8u)) = (uint)(0x4133fe05u);
+  *(uint *)((uint)GIMG(0x168a4ccu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a4d0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327e70 (5 insns) */
+uint FUN_01327e70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a4d4u)) = (uint)(0x2569fae8u);
+  *(uint *)((uint)GIMG(0x168a4d8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a4dcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327e90 (5 insns) */
+uint FUN_01327e90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a4e0u)) = (uint)(0x4f320866u);
+  *(uint *)((uint)GIMG(0x168a4e4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a4e8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327eb0 (5 insns) */
+uint FUN_01327eb0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a4ecu)) = (uint)(0x4f320865u);
+  *(uint *)((uint)GIMG(0x168a4f0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a4f4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327ed0 (5 insns) */
+uint FUN_01327ed0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a4f8u)) = (uint)(0x4f320864u);
+  *(uint *)((uint)GIMG(0x168a4fcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a500u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327ef0 (5 insns) */
+uint FUN_01327ef0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a504u)) = (uint)(0x4f320863u);
+  *(uint *)((uint)GIMG(0x168a508u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a50cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327f10 (5 insns) */
+uint FUN_01327f10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a510u)) = (uint)(0x4f320862u);
+  *(uint *)((uint)GIMG(0x168a514u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a518u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327f30 (5 insns) */
+uint FUN_01327f30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a51cu)) = (uint)(0x4f320861u);
+  *(uint *)((uint)GIMG(0x168a520u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a524u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327f50 (5 insns) */
+uint FUN_01327f50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a528u)) = (uint)(0x4f320860u);
+  *(uint *)((uint)GIMG(0x168a52cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a530u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327f70 (5 insns) */
+uint FUN_01327f70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a534u)) = (uint)(0x4f32086fu);
+  *(uint *)((uint)GIMG(0x168a538u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a53cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327f90 (5 insns) */
+uint FUN_01327f90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a540u)) = (uint)(0x4f32086eu);
+  *(uint *)((uint)GIMG(0x168a544u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a548u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327fb0 (5 insns) */
+uint FUN_01327fb0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a54cu)) = (uint)(0x11c338a2u);
+  *(uint *)((uint)GIMG(0x168a550u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a554u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01327fd0 (5 insns) */
+uint FUN_01327fd0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a558u)) = (uint)(0x6eb55816u);
+  *(uint *)((uint)GIMG(0x168a55cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a560u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328000 (5 insns) */
+uint FUN_01328000(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a564u)) = (uint)(0x1822d6d1u);
+  *(uint *)((uint)GIMG(0x168a568u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a56cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328020 (5 insns) */
+uint FUN_01328020(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a570u)) = (uint)(0x733b280cu);
+  *(uint *)((uint)GIMG(0x168a574u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a578u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328040 (5 insns) */
+uint FUN_01328040(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a57cu)) = (uint)(0x4e5dd7cau);
+  *(uint *)((uint)GIMG(0x168a580u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a584u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328060 (5 insns) */
+uint FUN_01328060(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a588u)) = (uint)(0x931426a0u);
+  *(uint *)((uint)GIMG(0x168a58cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a590u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328080 (5 insns) */
+uint FUN_01328080(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a594u)) = (uint)(0x4fc5ab9du);
+  *(uint *)((uint)GIMG(0x168a598u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a59cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013280a0 (5 insns) */
+uint FUN_013280a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a5a0u)) = (uint)(0x19e07a2cu);
+  *(uint *)((uint)GIMG(0x168a5a4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a5a8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013280c0 (5 insns) */
+uint FUN_013280c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a5acu)) = (uint)(0xd001f5e2u);
+  *(uint *)((uint)GIMG(0x168a5b0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a5b4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013280e0 (5 insns) */
+uint FUN_013280e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a5b8u)) = (uint)(0xf58c1654u);
+  *(uint *)((uint)GIMG(0x168a5bcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a5c0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328100 (5 insns) */
+uint FUN_01328100(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a5c4u)) = (uint)(0xf4ed3f95u);
+  *(uint *)((uint)GIMG(0x168a5c8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a5ccu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328120 (5 insns) */
+uint FUN_01328120(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a5d0u)) = (uint)(0xc710b6e9u);
+  *(uint *)((uint)GIMG(0x168a5d4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a5d8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328140 (5 insns) */
+uint FUN_01328140(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a5dcu)) = (uint)(0x9f6db313u);
+  *(uint *)((uint)GIMG(0x168a5e0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a5e4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328160 (5 insns) */
+uint FUN_01328160(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a5e8u)) = (uint)(0x8a8b6f35u);
+  *(uint *)((uint)GIMG(0x168a5ecu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a5f0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328180 (5 insns) */
+uint FUN_01328180(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a5f4u)) = (uint)(0x4e74bb98u);
+  *(uint *)((uint)GIMG(0x168a5f8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a5fcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013281a0 (5 insns) */
+uint FUN_013281a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a600u)) = (uint)(0x56f8bfc7u);
+  *(uint *)((uint)GIMG(0x168a604u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a608u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013281c0 (5 insns) */
+uint FUN_013281c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a60cu)) = (uint)(0x3a4ee716u);
+  *(uint *)((uint)GIMG(0x168a610u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a614u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013281e0 (5 insns) */
+uint FUN_013281e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a618u)) = (uint)(0xed61bc6eu);
+  *(uint *)((uint)GIMG(0x168a61cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a620u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328200 (5 insns) */
+uint FUN_01328200(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a624u)) = (uint)(0x5475298u);
+  *(uint *)((uint)GIMG(0x168a628u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a62cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328220 (5 insns) */
+uint FUN_01328220(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a630u)) = (uint)(0x8ef6a62u);
+  *(uint *)((uint)GIMG(0x168a634u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a638u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328240 (5 insns) */
+uint FUN_01328240(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a63cu)) = (uint)(0xa1c9d86eu);
+  *(uint *)((uint)GIMG(0x168a640u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a644u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328260 (5 insns) */
+uint FUN_01328260(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a648u)) = (uint)(0x152df91cu);
+  *(uint *)((uint)GIMG(0x168a64cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a650u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328280 (5 insns) */
+uint FUN_01328280(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a654u)) = (uint)(0x1d128dd5u);
+  *(uint *)((uint)GIMG(0x168a658u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a65cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013282a0 (5 insns) */
+uint FUN_013282a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a660u)) = (uint)(0x4424ccfcu);
+  *(uint *)((uint)GIMG(0x168a664u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a668u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013282c0 (5 insns) */
+uint FUN_013282c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a66cu)) = (uint)(0x53ad9877u);
+  *(uint *)((uint)GIMG(0x168a670u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a674u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013282e0 (5 insns) */
+uint FUN_013282e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a678u)) = (uint)(0x14a7d231u);
+  *(uint *)((uint)GIMG(0x168a67cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a680u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328300 (5 insns) */
+uint FUN_01328300(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a684u)) = (uint)(0x39d77a0cu);
+  *(uint *)((uint)GIMG(0x168a688u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a68cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328320 (5 insns) */
+uint FUN_01328320(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a690u)) = (uint)(0x144df50au);
+  *(uint *)((uint)GIMG(0x168a694u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a698u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328340 (5 insns) */
+uint FUN_01328340(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a69cu)) = (uint)(0x3e5e4a39u);
+  *(uint *)((uint)GIMG(0x168a6a0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a6a4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328360 (5 insns) */
+uint FUN_01328360(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a6a8u)) = (uint)(0xcaca744au);
+  *(uint *)((uint)GIMG(0x168a6acu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a6b0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328380 (5 insns) */
+uint FUN_01328380(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a6b4u)) = (uint)(0x4542380au);
+  *(uint *)((uint)GIMG(0x168a6b8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a6bcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013283a0 (5 insns) */
+uint FUN_013283a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a6c0u)) = (uint)(0xbbe8451au);
+  *(uint *)((uint)GIMG(0x168a6c4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a6c8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013283c0 (5 insns) */
+uint FUN_013283c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a6ccu)) = (uint)(0xcfd6d55u);
+  *(uint *)((uint)GIMG(0x168a6d0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a6d4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013283e0 (5 insns) */
+uint FUN_013283e0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a6d8u)) = (uint)(0x23d81279u);
+  *(uint *)((uint)GIMG(0x168a6dcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a6e0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328400 (5 insns) */
+uint FUN_01328400(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a6e4u)) = (uint)(0x3b84e108u);
+  *(uint *)((uint)GIMG(0x168a6e8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a6ecu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328420 (5 insns) */
+uint FUN_01328420(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a6f0u)) = (uint)(0x3c571b05u);
+  *(uint *)((uint)GIMG(0x168a6f4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a6f8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328440 (5 insns) */
+uint FUN_01328440(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a6fcu)) = (uint)(0xabaa91c8u);
+  *(uint *)((uint)GIMG(0x168a700u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a704u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328460 (5 insns) */
+uint FUN_01328460(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a708u)) = (uint)(0xedf593abu);
+  *(uint *)((uint)GIMG(0x168a70cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a710u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328480 (5 insns) */
+uint FUN_01328480(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a714u)) = (uint)(0xd6ebf401u);
+  *(uint *)((uint)GIMG(0x168a718u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a71cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013284a0 (10 insns) */
+uint FUN_013284a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[68];
+  esp = (uint)&stk[67]; stk[67] = 0u;
+  tmp = (uint)(0x1u); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(0x811c9dc5u); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(((uint)GIMG(0x145bd7cu))); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(EA_Hash_FNV1_String8(*(uint *)esp, *(uint *)(esp + 0x4u), *(uint *)(esp + 0x8u)));
+  *(uint *)((uint)GIMG(0x168a720u)) = (uint)(eax);
+  eax = (uint)(0u);
+  fr = 0u;
+  esp += 0xcu;
+  *(uint *)((uint)GIMG(0x168a724u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a728u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013284d0 (5 insns) */
+uint FUN_013284d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a72cu)) = (uint)(0x957260ceu);
+  *(uint *)((uint)GIMG(0x168a730u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a734u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013284f0 (5 insns) */
+uint FUN_013284f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a738u)) = (uint)(0x6a913b86u);
+  *(uint *)((uint)GIMG(0x168a73cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a740u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328510 (5 insns) */
+uint FUN_01328510(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a744u)) = (uint)(0xed7e0028u);
+  *(uint *)((uint)GIMG(0x168a748u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a74cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328530 (5 insns) */
+uint FUN_01328530(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a750u)) = (uint)(0xe4ec3f34u);
+  *(uint *)((uint)GIMG(0x168a754u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a758u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328550 (5 insns) */
+uint FUN_01328550(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a75cu)) = (uint)(0xb4150febu);
+  *(uint *)((uint)GIMG(0x168a760u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a764u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328570 (5 insns) */
+uint FUN_01328570(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a768u)) = (uint)(0x4a1e2e7bu);
+  *(uint *)((uint)GIMG(0x168a76cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a770u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328590 (5 insns) */
+uint FUN_01328590(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a774u)) = (uint)(0x44b420e4u);
+  *(uint *)((uint)GIMG(0x168a778u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a77cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013285b0 (5 insns) */
+uint FUN_013285b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a780u)) = (uint)(0xf55d419au);
+  *(uint *)((uint)GIMG(0x168a784u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a788u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013285d0 (5 insns) */
+uint FUN_013285d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a78cu)) = (uint)(0xb7d22f27u);
+  *(uint *)((uint)GIMG(0x168a790u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a794u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013285f0 (5 insns) */
+uint FUN_013285f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a798u)) = (uint)(0x3aab4c0eu);
+  *(uint *)((uint)GIMG(0x168a79cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a7a0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328610 (5 insns) */
+uint FUN_01328610(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a7a4u)) = (uint)(0x405dc1dfu);
+  *(uint *)((uint)GIMG(0x168a7a8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a7acu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328630 (5 insns) */
+uint FUN_01328630(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a7b0u)) = (uint)(0x45c3d5e9u);
+  *(uint *)((uint)GIMG(0x168a7b4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a7b8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328650 (5 insns) */
+uint FUN_01328650(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a7bcu)) = (uint)(0x1e180798u);
+  *(uint *)((uint)GIMG(0x168a7c0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a7c4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328670 (5 insns) */
+uint FUN_01328670(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a7c8u)) = (uint)(0x44808de7u);
+  *(uint *)((uint)GIMG(0x168a7ccu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a7d0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328690 (5 insns) */
+uint FUN_01328690(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a7d4u)) = (uint)(0x2f1e8b47u);
+  *(uint *)((uint)GIMG(0x168a7d8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a7dcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013286b0 (5 insns) */
+uint FUN_013286b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a7e0u)) = (uint)(0x33e11760u);
+  *(uint *)((uint)GIMG(0x168a7e4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a7e8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013286d0 (5 insns) */
+uint FUN_013286d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a7ecu)) = (uint)(0x33e11763u);
+  *(uint *)((uint)GIMG(0x168a7f0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a7f4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013286f0 (5 insns) */
+uint FUN_013286f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a7f8u)) = (uint)(0x33e11762u);
+  *(uint *)((uint)GIMG(0x168a7fcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a800u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328710 (5 insns) */
+uint FUN_01328710(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a804u)) = (uint)(0x33e11765u);
+  *(uint *)((uint)GIMG(0x168a808u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a80cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328730 (5 insns) */
+uint FUN_01328730(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a810u)) = (uint)(0x33e11764u);
+  *(uint *)((uint)GIMG(0x168a814u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a818u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328750 (5 insns) */
+uint FUN_01328750(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a81cu)) = (uint)(0x33e11767u);
+  *(uint *)((uint)GIMG(0x168a820u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a824u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328770 (5 insns) */
+uint FUN_01328770(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a828u)) = (uint)(0x33e11766u);
+  *(uint *)((uint)GIMG(0x168a82cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a830u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328790 (5 insns) */
+uint FUN_01328790(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a834u)) = (uint)(0x33e11769u);
+  *(uint *)((uint)GIMG(0x168a838u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a83cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013287b0 (5 insns) */
+uint FUN_013287b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a840u)) = (uint)(0x33e11768u);
+  *(uint *)((uint)GIMG(0x168a844u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a848u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013287d0 (5 insns) */
+uint FUN_013287d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a84cu)) = (uint)(0xb57cc10u);
+  *(uint *)((uint)GIMG(0x168a850u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a854u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013287f0 (5 insns) */
+uint FUN_013287f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a858u)) = (uint)(0xe463f2fcu);
+  *(uint *)((uint)GIMG(0x168a85cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a860u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328810 (5 insns) */
+uint FUN_01328810(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a864u)) = (uint)(0xbde7ab7eu);
+  *(uint *)((uint)GIMG(0x168a868u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a86cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328830 (5 insns) */
+uint FUN_01328830(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a870u)) = (uint)(0xf5b4b113u);
+  *(uint *)((uint)GIMG(0x168a874u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a878u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328850 (5 insns) */
+uint FUN_01328850(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a87cu)) = (uint)(0xb1c81165u);
+  *(uint *)((uint)GIMG(0x168a880u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a884u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328870 (5 insns) */
+uint FUN_01328870(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a888u)) = (uint)(0x88914ef2u);
+  *(uint *)((uint)GIMG(0x168a88cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a890u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328890 (5 insns) */
+uint FUN_01328890(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a894u)) = (uint)(0x88914ef1u);
+  *(uint *)((uint)GIMG(0x168a898u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a89cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013288b0 (5 insns) */
+uint FUN_013288b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a8a0u)) = (uint)(0x88914ef0u);
+  *(uint *)((uint)GIMG(0x168a8a4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a8a8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013288d0 (5 insns) */
+uint FUN_013288d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a8acu)) = (uint)(0x88914ef7u);
+  *(uint *)((uint)GIMG(0x168a8b0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a8b4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013288f0 (5 insns) */
+uint FUN_013288f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a8b8u)) = (uint)(0x88914ef6u);
+  *(uint *)((uint)GIMG(0x168a8bcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a8c0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328910 (5 insns) */
+uint FUN_01328910(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a8c4u)) = (uint)(0x88914ef5u);
+  *(uint *)((uint)GIMG(0x168a8c8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a8ccu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328930 (5 insns) */
+uint FUN_01328930(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a8d0u)) = (uint)(0x88914ef4u);
+  *(uint *)((uint)GIMG(0x168a8d4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a8d8u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328950 (5 insns) */
+uint FUN_01328950(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a8dcu)) = (uint)(0x88914efbu);
+  *(uint *)((uint)GIMG(0x168a8e0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a8e4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328970 (5 insns) */
+uint FUN_01328970(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a8e8u)) = (uint)(0x88914efau);
+  *(uint *)((uint)GIMG(0x168a8ecu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a8f0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328990 (5 insns) */
+uint FUN_01328990(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a8f4u)) = (uint)(0xeebf46c6u);
+  *(uint *)((uint)GIMG(0x168a8f8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a8fcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013289b0 (5 insns) */
+uint FUN_013289b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a900u)) = (uint)(0xdcbe1bc9u);
+  *(uint *)((uint)GIMG(0x168a904u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a908u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013289d0 (5 insns) */
+uint FUN_013289d0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a90cu)) = (uint)(0x805cefbcu);
+  *(uint *)((uint)GIMG(0x168a910u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a914u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013289f0 (5 insns) */
+uint FUN_013289f0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a918u)) = (uint)(0xb9d966e7u);
+  *(uint *)((uint)GIMG(0x168a91cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a920u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328a10 (5 insns) */
+uint FUN_01328a10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a924u)) = (uint)(0x4a467c34u);
+  *(uint *)((uint)GIMG(0x168a928u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a92cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328a30 (5 insns) */
+uint FUN_01328a30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a930u)) = (uint)(0xfeb54171u);
+  *(uint *)((uint)GIMG(0x168a934u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a938u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328a50 (5 insns) */
+uint FUN_01328a50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a93cu)) = (uint)(0x96531004u);
+  *(uint *)((uint)GIMG(0x168a940u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a944u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328a70 (5 insns) */
+uint FUN_01328a70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a948u)) = (uint)(0x431f65e5u);
+  *(uint *)((uint)GIMG(0x168a94cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a950u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328a90 (5 insns) */
+uint FUN_01328a90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a954u)) = (uint)(0xa43b6f38u);
+  *(uint *)((uint)GIMG(0x168a958u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a95cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328ab0 (5 insns) */
+uint FUN_01328ab0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a960u)) = (uint)(0xd0e48980u);
+  *(uint *)((uint)GIMG(0x168a964u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a968u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328ad0 (5 insns) */
+uint FUN_01328ad0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a96cu)) = (uint)(0x1cc65fa3u);
+  *(uint *)((uint)GIMG(0x168a970u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a974u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328af0 (5 insns) */
+uint FUN_01328af0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a978u)) = (uint)(0x4e71bfa6u);
+  *(uint *)((uint)GIMG(0x168a97cu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a980u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328b10 (5 insns) */
+uint FUN_01328b10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a984u)) = (uint)(0x2c2b837u);
+  *(uint *)((uint)GIMG(0x168a988u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a98cu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328b30 (5 insns) */
+uint FUN_01328b30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a990u)) = (uint)(0x8fe2fbbbu);
+  *(uint *)((uint)GIMG(0x168a994u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a998u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328b50 (5 insns) */
+uint FUN_01328b50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a99cu)) = (uint)(0xbf08e63u);
+  *(uint *)((uint)GIMG(0x168a9a0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a9a4u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328b70 (5 insns) */
+uint FUN_01328b70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a9a8u)) = (uint)(0xb700bf43u);
+  *(uint *)((uint)GIMG(0x168a9acu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a9b0u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328b90 (5 insns) */
+uint FUN_01328b90(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168a9b4u)) = (uint)(0xb700bf42u);
+  *(uint *)((uint)GIMG(0x168a9b8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a9bcu)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328bb0 (7 insns) */
+uint FUN_01328bb0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a930u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a934u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a938u))));
+  *(uint *)((uint)GIMG(0x168a9c0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a9c4u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a9c8u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328be0 (7 insns) */
+uint FUN_01328be0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a948u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a94cu))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a950u))));
+  *(uint *)((uint)GIMG(0x168a9ccu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a9d0u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a9d4u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328c10 (7 insns) */
+uint FUN_01328c10(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a90cu))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a910u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a914u))));
+  *(uint *)((uint)GIMG(0x168a9d8u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a9dcu)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a9e0u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328c40 (7 insns) */
+uint FUN_01328c40(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a93cu))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a940u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a944u))));
+  *(uint *)((uint)GIMG(0x168a9e4u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a9e8u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a9ecu)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328c70 (7 insns) */
+uint FUN_01328c70(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a954u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a958u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a95cu))));
+  *(uint *)((uint)GIMG(0x168a9f0u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168a9f4u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168a9f8u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328ca0 (7 insns) */
+uint FUN_01328ca0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a918u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a91cu))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a920u))));
+  *(uint *)((uint)GIMG(0x168a9fcu)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168aa00u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168aa04u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328cd0 (7 insns) */
+uint FUN_01328cd0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a900u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a904u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a908u))));
+  *(uint *)((uint)GIMG(0x168aa08u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168aa0cu)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168aa10u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328d00 (7 insns) */
+uint FUN_01328d00(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a960u))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a964u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a968u))));
+  *(uint *)((uint)GIMG(0x168aa14u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168aa18u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168aa1cu)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328d30 (7 insns) */
+uint FUN_01328d30(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)((*(uint *)((uint)GIMG(0x168a96cu))));
+  ecx = (uint)((*(uint *)((uint)GIMG(0x168a970u))));
+  edx = (uint)((*(uint *)((uint)GIMG(0x168a974u))));
+  *(uint *)((uint)GIMG(0x168aa20u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168aa24u)) = (uint)(ecx);
+  *(uint *)((uint)GIMG(0x168aa28u)) = (uint)(edx);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328d60 (5 insns) */
+uint FUN_01328d60(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  eax = (uint)(0u);
+  fr = 0u;
+  *(uint *)((uint)GIMG(0x168aa2cu)) = (uint)(0x2a50cda1u);
+  *(uint *)((uint)GIMG(0x168aa30u)) = (uint)(eax);
+  *(uint *)((uint)GIMG(0x168aa34u)) = (uint)(eax);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328d80 (6 insns) */
+uint FUN_01328d80(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  ecx = (uint)(((uint)GIMG(0x168aa68u)));
+  eax = (uint)(FUN_011e2000(ecx));
+  tmp = (uint)(((uint)FUN_013c30e0)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328da0 (6 insns) */
+uint FUN_01328da0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  ecx = (uint)(((uint)GIMG(0x168aa69u)));
+  eax = (uint)(FUN_011e2050(ecx));
+  tmp = (uint)(((uint)FUN_013c30f0)); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(_atexit(*(uint *)esp));
+  tmp = *(uint *)esp; esp += 4u; ecx = (uint)(tmp);
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328e40 (4 insns) */
+uint FUN_01328e40(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156cf40u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x168aa6au)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01328e50 (3 insns) */
+uint FUN_01328e50(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].u[0] = *(uint *)((uint)GIMG(0x156cfccu)); xm[0].u[1] = xm[0].u[2] = xm[0].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x168aa88u)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01329210 (4 insns) */
+uint FUN_01329210(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156cfe0u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x168aab0u)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01329220 (21 insns) */
+uint FUN_01329220(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[76];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[75]; stk[75] = 0u;
+  esp -= 0x24u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  tmp = (uint)(esi); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(edi); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(0x9u);
+  esi = (uint)((esp + 0x8u));
+  edi = (uint)(((uint)GIMG(0x168aac0u)));
+  *(uint *)(esp + 0x8u) = xm[0].u[0];
+  *(uint *)(esp + 0xcu) = xm[0].u[0];
+  *(uint *)(esp + 0x10u) = xm[0].u[0];
+  *(uint *)(esp + 0x14u) = xm[0].u[0];
+  *(uint *)(esp + 0x18u) = xm[0].u[0];
+  *(uint *)(esp + 0x1cu) = xm[0].u[0];
+  *(uint *)(esp + 0x20u) = xm[0].u[0];
+  *(uint *)(esp + 0x24u) = xm[0].u[0];
+  *(uint *)(esp + 0x28u) = xm[0].u[0];
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  tmp = *(uint *)esp; esp += 4u; edi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; esi = (uint)(tmp);
+  esp += 0x24u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01329280 (6 insns) */
+uint FUN_01329280(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].u[0] = *(uint *)((uint)GIMG(0x1485718u)); xm[0].u[1] = xm[0].u[2] = xm[0].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x168aaf0u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aaf4u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aaf8u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168aafcu)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013292b0 (3 insns) */
+uint FUN_013292b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].u[0] = *(uint *)((uint)GIMG(0x156d248u)); xm[0].u[1] = xm[0].u[2] = xm[0].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x168ab34u)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01329330 (5 insns) */
+uint FUN_01329330(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  *(uint *)((uint)GIMG(0x168ab60u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168ab64u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168ab68u)) = xm[0].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01329350 (12 insns) */
+uint FUN_01329350(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[65];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[64]; stk[64] = 0u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  xm[1].u[0] = *(uint *)((uint)GIMG(0x1485718u)); xm[1].u[1] = xm[1].u[2] = xm[1].u[3] = 0u;
+  *(uint *)((uint)GIMG(0x168ab3cu)) = xm[1].u[0];
+  *(uint *)((uint)GIMG(0x168ab40u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168ab44u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168ab48u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168ab4cu)) = xm[1].u[0];
+  *(uint *)((uint)GIMG(0x168ab50u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168ab54u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168ab58u)) = xm[0].u[0];
+  *(uint *)((uint)GIMG(0x168ab5cu)) = xm[1].u[0];
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013293b0 (4 insns) */
+uint FUN_013293b0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156d254u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x168ab38u)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013293c0 (21 insns) */
+uint FUN_013293c0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[76];
+  ghidra_xmm xm[8];
+  esp = (uint)&stk[75]; stk[75] = 0u;
+  esp -= 0x24u;
+  xm[0].q[0] = xm[0].q[1] = 0;
+  tmp = (uint)(esi); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(edi); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(0x9u);
+  esi = (uint)((esp + 0x8u));
+  edi = (uint)(((uint)GIMG(0x168b58cu)));
+  *(uint *)(esp + 0x8u) = xm[0].u[0];
+  *(uint *)(esp + 0xcu) = xm[0].u[0];
+  *(uint *)(esp + 0x10u) = xm[0].u[0];
+  *(uint *)(esp + 0x14u) = xm[0].u[0];
+  *(uint *)(esp + 0x18u) = xm[0].u[0];
+  *(uint *)(esp + 0x1cu) = xm[0].u[0];
+  *(uint *)(esp + 0x20u) = xm[0].u[0];
+  *(uint *)(esp + 0x24u) = xm[0].u[0];
+  *(uint *)(esp + 0x28u) = xm[0].u[0];
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  tmp = *(uint *)esp; esp += 4u; edi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; esi = (uint)(tmp);
+  esp += 0x24u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01329790 (4 insns) */
+uint FUN_01329790(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156d2a8u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x168b5b0u)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x013297a0 (41 insns) */
+uint FUN_013297a0(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[82];
+  esp = (uint)&stk[81]; stk[81] = 0u;
+  esp -= 0x3cu;
+  tmp = (uint)(esi); esp -= 4u; *(uint *)esp = tmp;
+  tmp = (uint)(edi); esp -= 4u; *(uint *)esp = tmp;
+  eax = (uint)(0u);
+  fr = 0u;
+  edx = (uint)(((uint)FUN_00692ca0));
+  *(uint *)(esp + 0x8u) = (uint)(((uint)GIMG(0x1466a04u)));
+  *(uint *)(esp + 0xcu) = (uint)(0x4bfed68u);
+  *(uint *)(esp + 0x20u) = (uint)(eax);
+  *(uint *)(esp + 0x24u) = (uint)(eax);
+  *(uint *)(esp + 0x28u) = (uint)(edx);
+  *(uint *)(esp + 0x2cu) = (uint)(((uint)FUN_00572810));
+  *(uint *)(esp + 0x30u) = (uint)(((uint)FUN_00572840));
+  *(uint *)(esp + 0x34u) = (uint)(((uint)FUN_00693090));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00694f00));
+  *(uint *)(esp + 0x3cu) = (uint)(((uint)FUN_00b1fbf0));
+  *(uint *)(esp + 0x40u) = (uint)(((uint)FUN_00675ca0));
+  *(uint *)(esp + 0x10u) = (uint)(0x5fcu);
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x8u));
+  edi = (uint)(((uint)GIMG(0x156d500u)));
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  ecx = (uint)(0xfu);
+  esi = (uint)((esp + 0x8u));
+  edi = (uint)(((uint)GIMG(0x156d53cu)));
+  *(uint *)(esp + 0x8u) = (uint)(((uint)GIMG(0x14669fcu)));
+  *(uint *)(esp + 0xcu) = (uint)(0x43c4ab2u);
+  *(uint *)(esp + 0x20u) = (uint)(eax);
+  *(uint *)(esp + 0x24u) = (uint)(eax);
+  *(uint *)(esp + 0x28u) = (uint)(edx);
+  *(uint *)(esp + 0x2cu) = (uint)(((uint)FUN_00bcb730));
+  *(uint *)(esp + 0x30u) = (uint)(((uint)FUN_00bca990));
+  *(uint *)(esp + 0x34u) = (uint)(((uint)sys_gui));
+  *(uint *)(esp + 0x38u) = (uint)(((uint)FUN_00692fb0));
+  *(uint *)(esp + 0x3cu) = (uint)(((uint)FUN_00bca7a0));
+  *(uint *)(esp + 0x40u) = (uint)(((uint)FUN_00bcb160));
+  *(uint *)(esp + 0x10u) = (uint)(0x60cu);
+  while (ecx) { *(uint *)edi = *(uint *)esi; edi += 4u; esi += 4u; ecx--; }
+  tmp = *(uint *)esp; esp += 4u; edi = (uint)(tmp);
+  tmp = *(uint *)esp; esp += 4u; esi = (uint)(tmp);
+  esp += 0x3cu;
+  ghidra_edx = edx; return eax;
+}
+
+/* lifted from 0x01329880 (4 insns) */
+uint FUN_01329880(void)
+{
+  uint eax = 0u, ecx = 0u, edx = 0u, ebx = 0u, esi = 0u, edi = 0u, ebp = 0u, esp, tmp = 0u, fa = 0u, fb = 0u, fr = 0u;
+  uint stk[66];
+  esp = (uint)&stk[65]; stk[65] = 0u;
+  tmp = (uint)(((uint)GIMG(0x156d500u))); esp -= 4u; *(uint *)esp = tmp;
+  ecx = (uint)(((uint)GIMG(0x168b5b1u)));
+  eax = (uint)(FUN_00695450(ecx, *(uint *)esp));
+  esp += 0x4u;
+  ghidra_edx = edx; return eax;
+}

@@ -1,0 +1,2 @@
+// EA/AutoOSGlobalPtr_EA__AutoRefCount_EA__UTFWin__IGraphicsDevice__49559470_.h
+#include "EA/AutoOSGlobalPtr_EA__AutoRefCount_EA__UTFWin__IGraphicsDevice__49559470_.h"

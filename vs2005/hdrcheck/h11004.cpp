@@ -1,0 +1,2 @@
+// eastl/pair_SP__tPoliticalIDPair_const__SP__tTribeRelationshipData_.h
+#include "eastl/pair_SP__tPoliticalIDPair_const__SP__tTribeRelationshipData_.h"

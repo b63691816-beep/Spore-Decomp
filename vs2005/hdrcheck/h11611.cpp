@@ -1,0 +1,2 @@
+// eastl/pair_unsigned___int64_nSPCreatureAnim__creature_static_data___.h
+#include "eastl/pair_unsigned___int64_nSPCreatureAnim__creature_static_data___.h"

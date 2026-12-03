@@ -1,0 +1,2 @@
+// SP/cNounCOMFactory/RegisterClasses/__l45/cNounMaker_cSPPlaceholderColonyEditorCursorAttachment.h
+#include "SP/cNounCOMFactory/RegisterClasses/__l45/cNounMaker_cSPPlaceholderColonyEditorCursorAttachment.h"

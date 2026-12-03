@@ -1,0 +1,2 @@
+// eastl/rb_base_EA__ResourceMan__Manager__ChangeNotificationInfo_EA__ResourceMan__Manager__ChangeN_a3a3b75f.h
+#include "eastl/rb_base_EA__ResourceMan__Manager__ChangeNotificationInfo_EA__ResourceMan__Manager__ChangeN_a3a3b75f.h"

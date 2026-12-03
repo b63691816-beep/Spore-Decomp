@@ -1,0 +1,2 @@
+// eastl/map_EA__ResourceMan__Key_EA__AutoRefCount_SP__cSPPlantCargoInfo__eastl__less_EA__ResourceM_6e912512.h
+#include "eastl/map_EA__ResourceMan__Key_EA__AutoRefCount_SP__cSPPlantCargoInfo__eastl__less_EA__ResourceM_6e912512.h"
