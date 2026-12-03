@@ -1,5 +1,10 @@
 # OpenSpore
 
+# License
+
+Original materials, copyrighted by project contributors,
+are distributed under the [MIT](LICENSE). This license permits... 
+
 ## Лицензия
 
 Оригинальные материалы, права на которые принадлежат участникам проекта,
