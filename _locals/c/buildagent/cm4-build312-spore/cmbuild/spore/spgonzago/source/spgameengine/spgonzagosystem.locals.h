@@ -1,0 +1,25 @@
+// types declared inside functions of c/buildagent/cm4-build312-spore/cmbuild/spore/spgonzago/source/spgameengine/spgonzagosystem.cpp (stage 1d)
+#include <SP/cGonzagoSystem/HandleMessage/__l23/cData.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l101/cCOMFactory_SP_SimulatorcPlayerCityMusic0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l106/cCOMFactory_SP_SimulatorcNPCCityMusic0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l11/cCOMFactory_SP_SimulatorcNpcTribeController0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l111/cCOMFactory_SP_SimulatorcEmpireGrowthSim0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l116/cCOMFactory_SP_SimulatorcRelationshipManager0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l16/cCOMFactory_SP_SimulatorcTribePlanner0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l21/cCOMFactory_SP_SimulatorcCitySimulator0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l26/cCOMFactory_SP_SimulatorcCombatSimulator0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l31/cCOMFactory_SP_SimulatorcPosseSimulator0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l36/cCOMFactory_SP_SimulatorcSPSimulatorSpaceGame0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l41/cCOMFactory_SP_SimulatorcSPSimPlanetHighLOD0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l46/cCOMFactory_SP_SimulatorcVehicleTicker0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l51/cCOMFactory_SP_SimulatorcSPBadgeManager0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l56/cCOMFactory_SP_SimulatorcSPMissionManager0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l6/cCOMFactory_SP_SimulatorcTimeOfDay0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l61/cCOMFactory_SP_SimulatorcSPCreatureMissionManager0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l66/cCOMFactory_SP_SimulatorcSPTribeMissionManager0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l71/cCOMFactory_SP_SimulatorcSPCivMissionManager0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l76/cCOMFactory_SP_SimulatorcSimulatorUniverse0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l81/cCOMFactory_SP_SimulatorcSPSimulatorPlayerUFO0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l86/cCOMFactory_SP_SimulatorcSPSimulatorWalkAround0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l91/cCOMFactory_SP_SimulatorcSPDramaManager0.h>
+#include <SP/cGonzagoSystem/InitForGGE/__l96/cCOMFactory_SP_SimulatorcSPHerdEffects0.h>

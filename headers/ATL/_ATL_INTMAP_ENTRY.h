@@ -1,0 +1,17 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0x30121, size=0xc
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+class _GUID;
+
+namespace ATL {
+    class _ATL_INTMAP_ENTRY
+    {
+    public:
+        const _GUID * piid;  // 0x0
+        unsigned long dw;  // 0x4
+        HRESULT (__near_std *pFunc)(void *, const _GUID *, void * *, unsigned long);  // 0x8
+    };
+
+    static_assert(sizeof(_ATL_INTMAP_ENTRY) == 0xc, "ATL::_ATL_INTMAP_ENTRY size mismatch vs pre-release PDB");
+}

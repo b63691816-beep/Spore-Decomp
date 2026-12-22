@@ -1,0 +1,22 @@
+#pragma once
+#include "SP/STLMapsInsertResult_eastl__vector_map_enum_EA__COM__ClassId_SP__cCastInfo_eastl__less_enum_e3d88cbf.h"
+namespace eastl { class pair_eastl__pair_enum_EA__COM__ClassId_SP__cCastInfo____bool_; }
+namespace eastl { class pair_enum_EA__COM__ClassId_SP__cCastInfo_; }
+#include "eastl/pair_eastl__pair_enum_EA__COM__ClassId_SP__cCastInfo____bool_.h"
+#include "eastl/pair_enum_EA__COM__ClassId_SP__cCastInfo_.h"
+// Generated from App1.pdb TPI stream - type_index=0x337bf, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace SP {
+    class STLMapsInsertResult_eastl__vector_map_enum_EA__COM__ClassId_SP__cCastInfo_eastl__less_enum_EA__COM__ClassId__eastl__allocator_eastl__vector_eastl__pair_enum_EA__COM__ClassId_SP__cCastInfo__eastl__allocator_____
+    {
+    public:
+        eastl::pair_enum_EA__COM__ClassId_SP__cCastInfo_ * first;  // 0x0
+        bool8 second;  // 0x4
+        STLMapsInsertResult_eastl__vector_map_enum_EA__COM__ClassId_SP__cCastInfo_eastl__less_enum_EA__COM__ClassId__eastl__allocator_eastl__vector_eastl__pair_enum_EA__COM__ClassId_SP__cCastInfo__eastl__allocator_____();
+        STLMapsInsertResult_eastl__vector_map_enum_EA__COM__ClassId_SP__cCastInfo_eastl__less_enum_EA__COM__ClassId__eastl__allocator_eastl__vector_eastl__pair_enum_EA__COM__ClassId_SP__cCastInfo__eastl__allocator_____(eastl::pair_enum_EA__COM__ClassId_SP__cCastInfo_ * *);
+        STLMapsInsertResult_eastl__vector_map_enum_EA__COM__ClassId_SP__cCastInfo_eastl__less_enum_EA__COM__ClassId__eastl__allocator_eastl__vector_eastl__pair_enum_EA__COM__ClassId_SP__cCastInfo__eastl__allocator_____(eastl::pair_eastl__pair_enum_EA__COM__ClassId_SP__cCastInfo____bool_ *);
+    };
+
+    static_assert(sizeof(STLMapsInsertResult_eastl__vector_map_enum_EA__COM__ClassId_SP__cCastInfo_eastl__less_enum_EA__COM__ClassId__eastl__allocator_eastl__vector_eastl__pair_enum_EA__COM__ClassId_SP__cCastInfo__eastl__allocator_____) == 0x8, "SP::STLMapsInsertResult_eastl__vector_map_enum_EA__COM__ClassId_SP__cCastInfo_eastl__less_enum_EA__COM__ClassId__eastl__allocator_eastl__vector_eastl__pair_enum_EA__COM__ClassId_SP__cCastInfo__eastl__allocator_____ size mismatch vs pre-release PDB");
+}

@@ -1,0 +1,37 @@
+// === ВРУЧНУЮ ПРОВЕРЕНО (verified/) - приоритет над авто-сгенерированным ===
+namespace SP { class cIObjectDatabaseOStream; }
+
+namespace SP {
+
+bool8 cSoundLoopObject::Write(cIObjectDatabaseOStream *stream) const
+{
+    // TODO: decompile-хвост misattributed (param_1&1 как битовая маска указателя,
+    // вызов cMeshSimplifier::Simplify - известная адрес-коллизия, "return (int)this"
+    // вместо bool8). Первые два vtable-вызова (на полях +8/+0xc) правдоподобны -
+    // похоже на уведомление/release двух owned-ресурсов перед записью, но не
+    // подтверждено. Реальная логика: сериализовать состояние объекта в поток.
+    return true;
+}
+
+} // namespace SP
+
+// ==== merged from src/auto/full/generated_bodies/SPSoundLoopObject_clean.cpp ====
+
+
+
+// [PDB] SP::cSoundLoopObject::Write - see headers/SP/cSoundLoopObject.h
+// [PDB] authentic signature: thiscall bool8 (this: const SP::cSoundLoopObject *; SP::cIObjectDatabaseOStream *)
+// [PDB] SP::cSoundLoopObject::Write - see headers/SP/cSoundLoopObject.h
+// [PDB] authentic signature: thiscall bool8 (this: const SP::cSoundLoopObject *; SP::cIObjectDatabaseOStream *)
+bool8 __thiscall SP::cSoundLoopObject::Write(const SP::cSoundLoopObject *this, SP::cIObjectDatabaseOStream *param_1)
+{
+    // TODO: decompile-тело отклонено автоматически (auto_stub.py), найдены признаки misattribution:
+    //   - KNOWN_COLLISION_CALL (cMeshSimplifier::Simplify)
+    return compat_zero_t();
+}
+
+
+
+
+
+

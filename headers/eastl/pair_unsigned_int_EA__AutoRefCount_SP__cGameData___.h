@@ -1,0 +1,21 @@
+#pragma once
+namespace EA { class AutoRefCount_SP__cGameData_; }
+#include "EA/AutoRefCount_SP__cGameData_.h"
+// Generated from App1.pdb TPI stream - type_index=0x267c0, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class pair_unsigned_int_EA__AutoRefCount_SP__cGameData___
+    {
+    public:
+        unsigned int first;  // 0x0
+        EA::AutoRefCount_SP__cGameData_ second;  // 0x4
+        pair_unsigned_int_EA__AutoRefCount_SP__cGameData___(const eastl::pair_unsigned_int_EA__AutoRefCount_SP__cGameData___ *);
+        pair_unsigned_int_EA__AutoRefCount_SP__cGameData___(const unsigned int *, const EA::AutoRefCount_SP__cGameData_ *);
+        pair_unsigned_int_EA__AutoRefCount_SP__cGameData___();
+        ~pair_unsigned_int_EA__AutoRefCount_SP__cGameData___();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(pair_unsigned_int_EA__AutoRefCount_SP__cGameData___) == 0x8, "eastl::pair_unsigned_int_EA__AutoRefCount_SP__cGameData___ size mismatch vs pre-release PDB");
+}

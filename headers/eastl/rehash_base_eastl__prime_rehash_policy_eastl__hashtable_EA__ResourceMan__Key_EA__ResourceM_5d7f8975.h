@@ -1,0 +1,14 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0x17586, size=0x1
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rehash_base_eastl__prime_rehash_policy_eastl__hashtable_EA__ResourceMan__Key_EA__ResourceMan__Key_eastl__fixed_hashtable_allocator_66_16_64_4_0_1__eastl__use_self_EA__ResourceMan__Key__eastl__equal_to_EA__ResourceMan__Key__EA__ResourceMan__KeyHash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_0_1___
+    {
+    public:
+        float get_max_load_factor();
+        void set_max_load_factor(float);
+    };
+
+    static_assert(sizeof(rehash_base_eastl__prime_rehash_policy_eastl__hashtable_EA__ResourceMan__Key_EA__ResourceMan__Key_eastl__fixed_hashtable_allocator_66_16_64_4_0_1__eastl__use_self_EA__ResourceMan__Key__eastl__equal_to_EA__ResourceMan__Key__EA__ResourceMan__KeyHash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_0_1___) == 0x1, "eastl::rehash_base_eastl__prime_rehash_policy_eastl__hashtable_EA__ResourceMan__Key_EA__ResourceMan__Key_eastl__fixed_hashtable_allocator_66_16_64_4_0_1__eastl__use_self_EA__ResourceMan__Key__eastl__equal_to_EA__ResourceMan__Key__EA__ResourceMan__KeyHash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_0_1___ size mismatch vs pre-release PDB");
+}

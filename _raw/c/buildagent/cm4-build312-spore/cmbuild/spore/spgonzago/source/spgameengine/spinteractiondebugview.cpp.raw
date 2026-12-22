@@ -1,0 +1,38 @@
+// === ВРУЧНУЮ ПРОВЕРЕНО (verified/) - приоритет над авто-сгенерированным ===
+namespace SP { class cInteractionAgent; }
+
+namespace SP {
+
+void cInteractionDebugView::UpdateInteractionDebugDisplay(cInteractionAgent *agent)
+{
+    // TODO: decompile-тело было misattributed - рекурсивный вызов самой себя
+    // с неверной arity, "param_1 & 1" трактует указатель как битовую маску,
+    // вызов cMeshSimplifier::Simplify (та самая известная коллизия адресов),
+    // "return this;" в void-функции (не валидный C++). Реальная логика:
+    // отрисовка debug-инфы взаимодействия для агента.
+}
+
+} // namespace SP
+
+// ==== merged from src/auto/full/generated_bodies/SPInteractionDebugView_clean.cpp ====
+
+
+
+// [PDB] SP::cInteractionDebugView::UpdateInteractionDebugDisplay - see headers/SP/cInteractionDebugView.h
+// [PDB] authentic signature: thiscall void (this: SP::cInteractionDebugView *; SP::cInteractionAgent *)
+// [PDB] SP::cInteractionDebugView::UpdateInteractionDebugDisplay - see headers/SP/cInteractionDebugView.h
+// [PDB] authentic signature: thiscall void (this: SP::cInteractionDebugView *; SP::cInteractionAgent *)
+void __thiscall SP::cInteractionDebugView::UpdateInteractionDebugDisplay(SP::cInteractionDebugView *this, SP::cInteractionAgent *param_1)
+{
+    // TODO: decompile-тело отклонено автоматически (auto_stub.py), найдены признаки misattribution:
+    //   - RETURN_MISMATCH (void заявлен, тело возвращает значение)
+    //   - KNOWN_COLLISION_CALL (cMeshSimplifier::Simplify)
+    //   - SELF_RECURSION (функция зовёт сама себя - почти всегда misattribution)
+    return compat_zero_t();
+}
+
+
+
+
+
+

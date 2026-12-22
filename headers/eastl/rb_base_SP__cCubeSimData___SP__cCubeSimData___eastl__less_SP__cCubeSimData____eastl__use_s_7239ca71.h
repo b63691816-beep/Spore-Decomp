@@ -1,0 +1,19 @@
+#pragma once
+namespace SP { class cCubeSimData; }
+namespace eastl { class less_SP__cCubeSimData___; }
+#include "eastl/less_SP__cCubeSimData___.h"
+#include "eastl/use_self_SP__cCubeSimData___.h"
+// Generated from App1.pdb TPI stream - type_index=0x29868, size=0x1
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rb_base_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__use_self_SP__cCubeSimData____1_eastl__rbtree_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__allocator_eastl__use_self_SP__cCubeSimData____0_1___
+    {
+    public:
+        eastl::less_SP__cCubeSimData___ mCompare;  // 0x0
+        rb_base_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__use_self_SP__cCubeSimData____1_eastl__rbtree_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__allocator_eastl__use_self_SP__cCubeSimData____0_1___(const eastl::less_SP__cCubeSimData___ *);
+        rb_base_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__use_self_SP__cCubeSimData____1_eastl__rbtree_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__allocator_eastl__use_self_SP__cCubeSimData____0_1___();
+    };
+
+    static_assert(sizeof(rb_base_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__use_self_SP__cCubeSimData____1_eastl__rbtree_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__allocator_eastl__use_self_SP__cCubeSimData____0_1___) == 0x1, "eastl::rb_base_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__use_self_SP__cCubeSimData____1_eastl__rbtree_SP__cCubeSimData___SP__cCubeSimData___eastl__less_SP__cCubeSimData____eastl__allocator_eastl__use_self_SP__cCubeSimData____0_1___ size mismatch vs pre-release PDB");
+}

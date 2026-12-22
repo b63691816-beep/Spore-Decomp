@@ -1,0 +1,7 @@
+// bridge: stage 1b
+#include <eastl/fixed_set_EA__AutoRefCount_EA__Text__Font__8_1_eastl__less_EA__AutoRefCount_EA__Text__Font_____.h>
+#include <eastl/fixed_set_EA__Text__Rectangle_4_1_eastl__less_EA__Text__Rectangle___.h>
+#include <eastl/fixed_set_int_32_1_eastl__less_int___.h>
+#include <eastl/fixed_set_unsigned_int_16_1_eastl__less_unsigned_int___.h>
+#include <eastl/fixed_set_unsigned_long_255_1_eastl__less_unsigned_long___.h>
+#include <eastl/fixed_set_wchar_t_const___64_1_eastl__less_wchar_t_const_____.h>

@@ -1,0 +1,17 @@
+#pragma once
+namespace eastl { class pair_unsigned_int_const__eastl__multimap_enum_SP__eCreatureSchedulerVerb_SP__cCreatureScheduler__cActivity_eastl__less_enum_SP__eCreatureSchedulerVerb__eastl__allocator___; }
+#include "eastl/less_enum_SP__eCreatureSchedulerVerb_.h"
+#include "eastl/multimap_enum_SP__eCreatureSchedulerVerb_SP__cCreatureScheduler__cActivity_eastl__less_enu_43732cc3.h"
+#include "eastl/pair_unsigned_int_const__eastl__multimap_enum_SP__eCreatureSchedulerVerb_SP__cCreatureSche_1eddc9fb.h"
+// Generated from App1.pdb TPI stream - type_index=0x209e9, size=0x1
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class use_first_eastl__pair_unsigned_int_const__eastl__multimap_enum_SP__eCreatureSchedulerVerb_SP__cCreatureScheduler__cActivity_eastl__less_enum_SP__eCreatureSchedulerVerb__eastl__allocator_____
+    {
+    public:
+        const unsigned int * operator()(const eastl::pair_unsigned_int_const__eastl__multimap_enum_SP__eCreatureSchedulerVerb_SP__cCreatureScheduler__cActivity_eastl__less_enum_SP__eCreatureSchedulerVerb__eastl__allocator___ *);
+    };
+
+    static_assert(sizeof(use_first_eastl__pair_unsigned_int_const__eastl__multimap_enum_SP__eCreatureSchedulerVerb_SP__cCreatureScheduler__cActivity_eastl__less_enum_SP__eCreatureSchedulerVerb__eastl__allocator_____) == 0x1, "eastl::use_first_eastl__pair_unsigned_int_const__eastl__multimap_enum_SP__eCreatureSchedulerVerb_SP__cCreatureScheduler__cActivity_eastl__less_enum_SP__eCreatureSchedulerVerb__eastl__allocator_____ size mismatch vs pre-release PDB");
+}

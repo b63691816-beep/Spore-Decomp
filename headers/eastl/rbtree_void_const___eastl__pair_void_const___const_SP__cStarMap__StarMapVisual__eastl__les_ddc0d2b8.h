@@ -1,0 +1,79 @@
+#pragma once
+#include "eastl/allocator.h"
+#include "eastl/rbtree_node_base.h"
+namespace eastl { class less_void_const___; }
+namespace eastl { class pair_void_const___const_SP__cStarMap__StarMapVisual_; }
+namespace eastl { class rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___; }
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+#include "eastl/less_void_const___.h"
+#include "eastl/pair_void_const___const_SP__cStarMap__StarMapVisual_.h"
+#include "eastl/rb_base_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__le_b4e071d9.h"
+#include "eastl/rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_vo_7f313f3c.h"
+#include "eastl/rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___.h"
+#include "eastl/use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___.h"
+// Generated from App1.pdb TPI stream - type_index=0x11df2, size=0x1c
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class allocator;
+}
+namespace eastl {
+    class rbtree_node_base;
+}
+
+namespace eastl {
+    class rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0_ : public eastl::rb_base_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____0_eastl__rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0___
+    {
+    public:
+        static const unsigned int kKeyAlignment;  // static const/member (value not captured)
+        static const unsigned int kKeyAlignmentOffset;  // static const/member (value not captured)
+        static const unsigned int kValueAlignment;  // static const/member (value not captured)
+        static const unsigned int kValueAlignmentOffset;  // static const/member (value not captured)
+        eastl::rbtree_node_base mAnchor;  // 0x4
+        unsigned int mnSize;  // 0x14
+        eastl::allocator mAllocator;  // 0x18
+        rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0_(const eastl::rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0_ *);
+        rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0_(const eastl::less_void_const___ *, const eastl::allocator *);
+        rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0_(const eastl::allocator *);
+        ~rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0_();
+        eastl::allocator * get_allocator();
+        void set_allocator(const eastl::allocator *);
+        unsigned int size();
+        bool8 empty();
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ begin();
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ end();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ > rbegin();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ > rend();
+        void swap(eastl::rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0_ *);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ insert(eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____, const eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ *);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ insert(const eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ *);
+        void clear();
+        void reset();
+        void erase(const void * *, const void * *);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ erase(eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____, eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ erase(eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ find(const void * *);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ lower_bound(const void * *);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ upper_bound(const void * *);
+        bool8 validate();
+        int validate_iterator(eastl::rbtree_iterator<eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_,eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ const *,eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ const &>);
+    protected:
+        eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ * DoAllocateNode();
+        void DoFreeNode(eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ *);
+        eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ * DoCreateNode(const eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ *, eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ *);
+        eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ * DoCreateNode(const eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ *);
+        eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ * DoCopySubtree(const eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ *, eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ *);
+        void DoNukeSubtree(eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ *);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ DoInsertValue(eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____, const eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ *, eastl::integral_constant_bool_0_);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ DoInsertValue(eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____, const eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ DoInsertValue(const eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ *, eastl::integral_constant_bool_0_);
+        eastl::pair<eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____,bool> DoInsertValue(const eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____ DoInsertValueImpl(eastl::rbtree_node_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___ *, const eastl::pair_void_const___const_SP__cStarMap__StarMapVisual_ *, bool8);
+    public:
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0_) == 0x1c, "eastl::rbtree_void_const___eastl__pair_void_const___const_SP__cStarMap__StarMapVisual__eastl__less_void_const____eastl__allocator_eastl__use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual____1_0_ size mismatch vs pre-release PDB");
+}

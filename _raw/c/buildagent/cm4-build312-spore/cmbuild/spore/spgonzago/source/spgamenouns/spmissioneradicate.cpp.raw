@@ -1,0 +1,38 @@
+// === ВРУЧНУЮ ПРОВЕРЕНО (verified/) - приоритет над авто-сгенерированным ===
+namespace SP { class cIObjectDatabaseOStream; }
+
+namespace SP {
+
+bool8 cSPMissionEradicate::Write(cIObjectDatabaseOStream *stream) const
+{
+    // TODO: decompile-тело misattributed - трактует указатель на поток как
+    // число (арифметика "< param_1", "/0x28"), нет return-значения при
+    // заявленном bool8. Реальная логика: сериализация состояния миссии.
+    return true;
+}
+
+} // namespace SP
+
+// ==== merged from src/auto/full/generated_bodies/SPMissionEradicate_clean.cpp ====
+// [PDB] SP::cSPMissionEradicate::Write - see headers/SP/cSPMissionEradicate.h
+// [PDB] authentic signature: thiscall bool8 (this: const SP::cSPMissionEradicate *; SP::cIObjectDatabaseOStream *)
+// [PDB] SP::cSPMissionEradicate::Write - see headers/SP/cSPMissionEradicate.h
+// [PDB] authentic signature: thiscall bool8 (this: const SP::cSPMissionEradicate *; SP::cIObjectDatabaseOStream *)
+bool8 __thiscall SP::cSPMissionEradicate::Write(const SP::cSPMissionEradicate *this, SP::cIObjectDatabaseOStream *param_1)
+{
+    // TODO: decompile-тело отклонено автоматически (auto_stub.py), найдены признаки misattribution:
+    //   - RETURN_MISMATCH (не-void заявлен, тело делает голый return;)
+    return compat_zero_t();
+}
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,80 @@
+#pragma once
+#include "eastl/allocator.h"
+#include "eastl/rbtree_node_base.h"
+namespace SP { class cPlanet; }
+namespace eastl { class less_SP__cPlanet___; }
+namespace eastl { class pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___; }
+namespace eastl { class rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____; }
+#include "EA/AutoRefCount_SP__cMWModel_.h"
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+#include "eastl/less_SP__cPlanet___.h"
+#include "eastl/pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___.h"
+#include "eastl/rb_base_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eas_1d5fde66.h"
+#include "eastl/rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pa_c9645403.h"
+#include "eastl/rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____.h"
+// Generated from App1.pdb TPI stream - type_index=0x12052, size=0x1c
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class allocator;
+}
+namespace eastl {
+    class rbtree_node_base;
+}
+
+namespace eastl {
+    class rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1_ : public eastl::rb_base_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_eastl__rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1___
+    {
+    public:
+        static const unsigned int kKeyAlignment;  // static const/member (value not captured)
+        static const unsigned int kKeyAlignmentOffset;  // static const/member (value not captured)
+        static const unsigned int kValueAlignment;  // static const/member (value not captured)
+        static const unsigned int kValueAlignmentOffset;  // static const/member (value not captured)
+        eastl::rbtree_node_base mAnchor;  // 0x4
+        unsigned int mnSize;  // 0x14
+        eastl::allocator mAllocator;  // 0x18
+        rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1_(const eastl::rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1_ *);
+        rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1_(const eastl::less_SP__cPlanet___ *, const eastl::allocator *);
+        rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1_(const eastl::allocator *);
+        ~rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1_();
+        eastl::allocator * get_allocator();
+        void set_allocator(const eastl::allocator *);
+        unsigned int size();
+        bool8 empty();
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ begin();
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ end();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ > rbegin();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ > rend();
+        void swap(eastl::rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1_ *);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ insert(eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______, const eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ *);
+        eastl::pair<eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______,bool> insert(const eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ *);
+        void clear();
+        void reset();
+        void erase(SP::cPlanet * *, SP::cPlanet * *);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ erase(eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______, eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ erase(eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ find(SP::cPlanet * *);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ lower_bound(SP::cPlanet * *);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ upper_bound(SP::cPlanet * *);
+        bool8 validate();
+        int validate_iterator(eastl::rbtree_iterator<eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___,eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ const *,eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ const &>);
+    protected:
+        eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ * DoAllocateNode();
+        void DoFreeNode(eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ *);
+        eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ * DoCreateNode(const eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ *, eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ *);
+        eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ * DoCreateNode(const eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ *);
+        eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ * DoCopySubtree(const eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ *, eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ *);
+        void DoNukeSubtree(eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ *);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ DoInsertValue(eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______, const eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ *, eastl::integral_constant_bool_0_);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ DoInsertValue(eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______, const eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ DoInsertValue(const eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ *, eastl::integral_constant_bool_0_);
+        eastl::pair<eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______,bool> DoInsertValue(const eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______ DoInsertValueImpl(eastl::rbtree_node_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel_____ *, const eastl::pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel___ *, bool8);
+    public:
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1_) == 0x1c, "eastl::rbtree_SP__cPlanet___eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel____eastl__less_SP__cPlanet____eastl__allocator_eastl__use_first_eastl__pair_SP__cPlanet___const_EA__AutoRefCount_SP__cMWModel______1_1_ size mismatch vs pre-release PDB");
+}

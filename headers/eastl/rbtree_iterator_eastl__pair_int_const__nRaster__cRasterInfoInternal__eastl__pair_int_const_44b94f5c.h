@@ -1,0 +1,26 @@
+#pragma once
+namespace eastl { class pair_int_const__nRaster__cRasterInfoInternal_; }
+namespace eastl { class rbtree_node_eastl__pair_int_const__nRaster__cRasterInfoInternal___; }
+#include "eastl/pair_int_const__nRaster__cRasterInfoInternal_.h"
+#include "eastl/rbtree_node_eastl__pair_int_const__nRaster__cRasterInfoInternal___.h"
+// Generated from App1.pdb TPI stream - type_index=0x4e536, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____
+    {
+    public:
+        eastl::rbtree_node_eastl__pair_int_const__nRaster__cRasterInfoInternal___ * mpNode;  // 0x0
+        rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____(const eastl::rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____ *);
+        rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____(const eastl::rbtree_node_eastl__pair_int_const__nRaster__cRasterInfoInternal___ *);
+        rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____();
+        eastl::pair_int_const__nRaster__cRasterInfoInternal_ * operator*();
+        eastl::pair_int_const__nRaster__cRasterInfoInternal_ * operator->();
+        eastl::rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____ operator++(int);
+        eastl::rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____ * operator++();
+        eastl::rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____ operator--(int);
+        eastl::rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____ * operator--();
+    };
+
+    static_assert(sizeof(rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____) == 0x4, "eastl::rbtree_iterator_eastl__pair_int_const__nRaster__cRasterInfoInternal__eastl__pair_int_const__nRaster__cRasterInfoInternal____eastl__pair_int_const__nRaster__cRasterInfoInternal____ size mismatch vs pre-release PDB");
+}

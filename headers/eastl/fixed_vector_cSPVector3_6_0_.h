@@ -1,0 +1,30 @@
+#pragma once
+#include "eastl/aligned_buffer_72_4_.h"
+#include "eastl/fixed_vector_allocator_12_6_4_0_0_.h"
+#include "eastl/vector_cSPVector3_eastl__fixed_vector_allocator_12_6_4_0_0___.h"
+#include "cSPVector3.h"
+// Generated from App1.pdb TPI stream - type_index=0x211fc, size=0x58
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class fixed_vector_cSPVector3_6_0_ : public eastl::vector_cSPVector3_eastl__fixed_vector_allocator_12_6_4_0_0___
+    {
+    public:
+        static const unsigned int kMaxSize;  // static const/member (value not captured)
+    protected:
+        eastl::aligned_buffer_72_4_ mBuffer;  // 0x10
+    public:
+        fixed_vector_cSPVector3_6_0_(const eastl::fixed_vector_cSPVector3_6_0_ *);
+        fixed_vector_cSPVector3_6_0_(unsigned int, const cSPVector3 *);
+        fixed_vector_cSPVector3_6_0_(unsigned int);
+        fixed_vector_cSPVector3_6_0_();
+        void swap(eastl::fixed_vector_cSPVector3_6_0_ *);
+        void set_capacity(unsigned int);
+        void reset();
+        unsigned int max_size();
+        ~fixed_vector_cSPVector3_6_0_();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(fixed_vector_cSPVector3_6_0_) == 0x58, "eastl::fixed_vector_cSPVector3_6_0_ size mismatch vs pre-release PDB");
+}

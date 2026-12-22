@@ -1,0 +1,4 @@
+// bridge: stage 1b
+#include <eastl/queue_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__eastl__deque_EA__AutoRefCount_SP__cSPU_af954217.h>
+#include <eastl/queue_SP__cCinematicManager__tQueueData_eastl__deque_SP__cCinematicManager__tQueueData_eas_58a28c25.h>
+#include <eastl/queue_unsigned_int_eastl__deque_unsigned_int_eastl__allocator_64___.h>

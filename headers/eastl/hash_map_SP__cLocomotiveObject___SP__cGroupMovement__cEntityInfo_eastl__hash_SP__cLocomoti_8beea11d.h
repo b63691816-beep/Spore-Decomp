@@ -1,0 +1,33 @@
+#pragma once
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+#include "SP/cActionCircle.h"
+#include "SP/cGroupMovement_cEntityInfo.h"
+namespace SP { class cLocomotiveObject; }
+namespace eastl { class equal_to_SP__cLocomotiveObject___; }
+namespace eastl { class fixed_hashtable_allocator_10_20_8_4_0_1_; }
+namespace eastl { class hash_SP__cLocomotiveObject___; }
+#include "eastl/equal_to_SP__cLocomotiveObject___.h"
+#include "eastl/fixed_hashtable_allocator_10_20_8_4_0_1_.h"
+#include "eastl/hash_SP__cLocomotiveObject___.h"
+#include "eastl/hashtable_SP__cLocomotiveObject___eastl__pair_SP__cLocomotiveObject___const_SP__cGroupMove_c0607490.h"
+#include "eastl/pair_SP__cLocomotiveObject___const_SP__cGroupMovement__cEntityInfo_.h"
+#include "eastl/use_first_eastl__pair_SP__cLocomotiveObject___const_SP__cGroupMovement__cEntityInfo___.h"
+// Generated from App1.pdb TPI stream - type_index=0x20cee, size=0x34
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_SP__cLocomotiveObject___SP__cGroupMovement__cEntityInfo_eastl__hash_SP__cLocomotiveObject____eastl__equal_to_SP__cLocomotiveObject____eastl__fixed_hashtable_allocator_10_20_8_4_0_1__0_ : public eastl::hashtable_SP__cLocomotiveObject___eastl__pair_SP__cLocomotiveObject___const_SP__cGroupMovement__cEntityInfo__eastl__fixed_hashtable_allocator_10_20_8_4_0_1__eastl__use_first_eastl__pair_SP__cLocomotiveObject___const_SP__cGroupMovement__cEntityInfo____eastl__equal_to_SP__cLocomotiveObject____eastl__hash_SP__cLocomotiveObject____eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_SP__cLocomotiveObject___SP__cGroupMovement__cEntityInfo_eastl__hash_SP__cLocomotiveObject____eastl__equal_to_SP__cLocomotiveObject____eastl__fixed_hashtable_allocator_10_20_8_4_0_1__0_(const eastl::hash_map_SP__cLocomotiveObject___SP__cGroupMovement__cEntityInfo_eastl__hash_SP__cLocomotiveObject____eastl__equal_to_SP__cLocomotiveObject____eastl__fixed_hashtable_allocator_10_20_8_4_0_1__0_ *);
+        hash_map_SP__cLocomotiveObject___SP__cGroupMovement__cEntityInfo_eastl__hash_SP__cLocomotiveObject____eastl__equal_to_SP__cLocomotiveObject____eastl__fixed_hashtable_allocator_10_20_8_4_0_1__0_(unsigned int, const eastl::hash_SP__cLocomotiveObject___ *, const eastl::equal_to_SP__cLocomotiveObject___ *, const eastl::fixed_hashtable_allocator_10_20_8_4_0_1_ *);
+        hash_map_SP__cLocomotiveObject___SP__cGroupMovement__cEntityInfo_eastl__hash_SP__cLocomotiveObject____eastl__equal_to_SP__cLocomotiveObject____eastl__fixed_hashtable_allocator_10_20_8_4_0_1__0_(const eastl::fixed_hashtable_allocator_10_20_8_4_0_1_ *);
+        SP::cGroupMovement_cEntityInfo * operator[](SP::cLocomotiveObject * *);
+        ~hash_map_SP__cLocomotiveObject___SP__cGroupMovement__cEntityInfo_eastl__hash_SP__cLocomotiveObject____eastl__equal_to_SP__cLocomotiveObject____eastl__fixed_hashtable_allocator_10_20_8_4_0_1__0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_SP__cLocomotiveObject___SP__cGroupMovement__cEntityInfo_eastl__hash_SP__cLocomotiveObject____eastl__equal_to_SP__cLocomotiveObject____eastl__fixed_hashtable_allocator_10_20_8_4_0_1__0_) == 0x34, "eastl::hash_map_SP__cLocomotiveObject___SP__cGroupMovement__cEntityInfo_eastl__hash_SP__cLocomotiveObject____eastl__equal_to_SP__cLocomotiveObject____eastl__fixed_hashtable_allocator_10_20_8_4_0_1__0_ size mismatch vs pre-release PDB");
+}

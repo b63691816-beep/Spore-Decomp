@@ -1,0 +1,26 @@
+#pragma once
+namespace eastl { class pair_unsigned_int_const__SP__EmpireStarData_; }
+namespace eastl { class rbtree_node_eastl__pair_unsigned_int_const__SP__EmpireStarData___; }
+#include "eastl/pair_unsigned_int_const__SP__EmpireStarData_.h"
+#include "eastl/rbtree_node_eastl__pair_unsigned_int_const__SP__EmpireStarData___.h"
+// Generated from App1.pdb TPI stream - type_index=0x2b9e7, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____
+    {
+    public:
+        eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__EmpireStarData___ * mpNode;  // 0x0
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____(const eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____ *);
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____(const eastl::rbtree_node_eastl__pair_unsigned_int_const__SP__EmpireStarData___ *);
+        rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____();
+        eastl::pair_unsigned_int_const__SP__EmpireStarData_ * operator*();
+        eastl::pair_unsigned_int_const__SP__EmpireStarData_ * operator->();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____ operator++(int);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____ * operator++();
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____ operator--(int);
+        eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____ * operator--();
+    };
+
+    static_assert(sizeof(rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____) == 0x4, "eastl::rbtree_iterator_eastl__pair_unsigned_int_const__SP__EmpireStarData__eastl__pair_unsigned_int_const__SP__EmpireStarData____eastl__pair_unsigned_int_const__SP__EmpireStarData____ size mismatch vs pre-release PDB");
+}

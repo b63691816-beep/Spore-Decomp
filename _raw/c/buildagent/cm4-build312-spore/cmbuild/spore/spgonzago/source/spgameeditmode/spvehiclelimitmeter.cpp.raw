@@ -1,0 +1,34 @@
+// ==== merged from src/auto/full/generated_bodies/SPVehicleLimitMeter_clean.cpp ====
+// [PDB] SP::cSPVehicleLimitMeter::Update - see headers/SP/cSPVehicleLimitMeter.h
+// [PDB] authentic signature: thiscall void (this: SP::cSPVehicleLimitMeter *; void)
+// [PDB] SP::cSPVehicleLimitMeter::Update - see headers/SP/cSPVehicleLimitMeter.h
+// [PDB] authentic signature: thiscall void (this: SP::cSPVehicleLimitMeter *; void)
+void SP::cSPVehicleLimitMeter::Update(SP::cSPVehicleLimitMeter *param_1)
+{
+    // TODO: decompile-тело отклонено автоматически (auto_stub.py), найдены признаки misattribution:
+    //   - RETURN_MISMATCH (void заявлен, тело возвращает значение)
+    return;
+}
+
+
+
+
+
+
+
+
+
+
+// === ВРУЧНУЮ ПРОВЕРЕНО (verified/) - приоритет над авто-сгенерированным ===
+namespace SP {
+
+void cSPVehicleLimitMeter::Update()
+{
+    // TODO: misattributed - реальная сигнатура void(void), тело делало
+    // бинарный поиск по таблице (UNK_0141a1c0) и возвращало значения -
+    // return-type mismatch выдаёт чужую функцию (похоже на строковый/enum
+    // lookup-хелпер, не на Update()).
+}
+
+} // namespace SP
+

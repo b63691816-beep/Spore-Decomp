@@ -1,0 +1,26 @@
+#pragma once
+namespace eastl { class pair_int_const__SP__cSPConversationAnimationGroup_; }
+namespace eastl { class rbtree_node_eastl__pair_int_const__SP__cSPConversationAnimationGroup___; }
+#include "eastl/pair_int_const__SP__cSPConversationAnimationGroup_.h"
+#include "eastl/rbtree_node_eastl__pair_int_const__SP__cSPConversationAnimationGroup___.h"
+// Generated from App1.pdb TPI stream - type_index=0x32e44, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____
+    {
+    public:
+        eastl::rbtree_node_eastl__pair_int_const__SP__cSPConversationAnimationGroup___ * mpNode;  // 0x0
+        rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____(const eastl::rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____ *);
+        rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____(const eastl::rbtree_node_eastl__pair_int_const__SP__cSPConversationAnimationGroup___ *);
+        rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____();
+        eastl::pair_int_const__SP__cSPConversationAnimationGroup_ * operator*();
+        eastl::pair_int_const__SP__cSPConversationAnimationGroup_ * operator->();
+        eastl::rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____ operator++(int);
+        eastl::rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____ * operator++();
+        eastl::rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____ operator--(int);
+        eastl::rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____ * operator--();
+    };
+
+    static_assert(sizeof(rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____) == 0x4, "eastl::rbtree_iterator_eastl__pair_int_const__SP__cSPConversationAnimationGroup__eastl__pair_int_const__SP__cSPConversationAnimationGroup____eastl__pair_int_const__SP__cSPConversationAnimationGroup____ size mismatch vs pre-release PDB");
+}

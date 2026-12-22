@@ -1,0 +1,45 @@
+#pragma once
+namespace eastl { class DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_; }
+namespace eastl { class basic_string_char_eastl__allocator_; }
+#include "eastl/DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__a_b4286938.h"
+#include "eastl/basic_string_char_eastl__allocator_.h"
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+// Generated from App1.pdb TPI stream - type_index=0x346f5, size=0x10
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_
+    {
+        class Decrement {};
+        class Increment {};
+
+    public:
+        eastl::basic_string_char_eastl__allocator_ * mpCurrent;  // 0x0
+        eastl::basic_string_char_eastl__allocator_ * mpBegin;  // 0x4
+        eastl::basic_string_char_eastl__allocator_ * mpEnd;  // 0x8
+        eastl::basic_string_char_eastl__allocator_ * * mpCurrentArrayPtr;  // 0xc
+        DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_(const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_::Decrement);
+        DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_(const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_::Increment);
+        DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_(const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *);
+        DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_(eastl::basic_string_char_eastl__allocator_ * *, eastl::basic_string_char_eastl__allocator_ *);
+        DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_();
+        eastl::basic_string_char_eastl__allocator_ * operator->();
+        eastl::basic_string_char_eastl__allocator_ * operator*();
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ operator++(int);
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ * operator++();
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ operator--(int);
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ * operator--();
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ * operator+=(int);
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ * operator-=(int);
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ operator+(int);
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ operator-(int);
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ copy(const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, eastl::integral_constant_bool_0_);
+        eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ copy(const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, eastl::integral_constant_bool_1_);
+        void copy_backward(const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, eastl::integral_constant_bool_0_);
+        void copy_backward(const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, const eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator____eastl__basic_string_char_eastl__allocator____16_ *, eastl::integral_constant_bool_1_);
+        void SetSubarray(eastl::basic_string_char_eastl__allocator_ * *);
+    };
+
+    static_assert(sizeof(DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_) == 0x10, "eastl::DequeIterator_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__allocator__const___eastl__basic_string_char_eastl__allocator__const___16_ size mismatch vs pre-release PDB");
+}

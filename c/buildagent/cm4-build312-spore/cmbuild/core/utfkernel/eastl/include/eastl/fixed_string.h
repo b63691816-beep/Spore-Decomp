@@ -1,0 +1,34 @@
+// bridge: stage 1b
+#include <eastl/fixed_string_char_1024_1_.h>
+#include <eastl/fixed_string_char_128_1_.h>
+#include <eastl/fixed_string_char_12_1_.h>
+#include <eastl/fixed_string_char_16_1_.h>
+#include <eastl/fixed_string_char_2048_1_.h>
+#include <eastl/fixed_string_char_255_1_.h>
+#include <eastl/fixed_string_char_256_1_.h>
+#include <eastl/fixed_string_char_32_1_.h>
+#include <eastl/fixed_string_char_4096_1_.h>
+#include <eastl/fixed_string_char_512_1_.h>
+#include <eastl/fixed_string_char_513_1_.h>
+#include <eastl/fixed_string_char_64_1_.h>
+#include <eastl/fixed_string_char_768_1_.h>
+#include <eastl/fixed_string_char_8_1_.h>
+#include <eastl/fixed_string_wchar_t_1024_1_.h>
+#include <eastl/fixed_string_wchar_t_128_1_.h>
+#include <eastl/fixed_string_wchar_t_129_1_.h>
+#include <eastl/fixed_string_wchar_t_16_1_.h>
+#include <eastl/fixed_string_wchar_t_255_1_.h>
+#include <eastl/fixed_string_wchar_t_256_1_.h>
+#include <eastl/fixed_string_wchar_t_260_1_.h>
+#include <eastl/fixed_string_wchar_t_32_1_.h>
+#include <eastl/fixed_string_wchar_t_384_1_.h>
+#include <eastl/fixed_string_wchar_t_48_1_.h>
+#include <eastl/fixed_string_wchar_t_512_1_.h>
+#include <eastl/fixed_string_wchar_t_64_1_.h>
+#include <eastl/fixed_string_wchar_t_96_1_.h>
+// stage 1c (dependency heuristic, verify by build)
+#include <EA/Locale/LocaleFormatter/FormatElement.h>
+#include <EA/Locale/_anonymous_namespace_/LocaleInfo.h>
+#include <EA/Locale/_anonymous_namespace_/LocaleTraits.h>
+#include <EA/Text/Collator.h>
+#include <EA/Text/FontFileLineReader.h>

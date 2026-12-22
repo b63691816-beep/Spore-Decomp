@@ -1,0 +1,28 @@
+#pragma once
+#include "SP/Thumbnail/cImportExport_AssetGUID.h"
+#include "SP/Thumbnail/cImportExport_AssetGUIDHash.h"
+namespace EA { namespace ResourceMan { class Key; }}
+namespace eastl { class allocator; }
+namespace eastl { class equal_to_SP__Thumbnail__cImportExport__AssetGUID_; }
+#include "eastl/equal_to_SP__Thumbnail__cImportExport__AssetGUID_.h"
+#include "eastl/hashtable_SP__Thumbnail__cImportExport__AssetGUID_eastl__pair_SP__Thumbnail__cImportExport_72a8f211.h"
+#include "eastl/pair_SP__Thumbnail__cImportExport__AssetGUID_const__EA__ResourceMan__Key_.h"
+#include "eastl/use_first_eastl__pair_SP__Thumbnail__cImportExport__AssetGUID_const__EA__ResourceMan__Key___.h"
+// Generated from App1.pdb TPI stream - type_index=0xfb9a, size=0x20
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_SP__Thumbnail__cImportExport__AssetGUID_EA__ResourceMan__Key_SP__Thumbnail__cImportExport__AssetGUIDHash_eastl__equal_to_SP__Thumbnail__cImportExport__AssetGUID__eastl__allocator_0_ : public eastl::hashtable_SP__Thumbnail__cImportExport__AssetGUID_eastl__pair_SP__Thumbnail__cImportExport__AssetGUID_const__EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_SP__Thumbnail__cImportExport__AssetGUID_const__EA__ResourceMan__Key____eastl__equal_to_SP__Thumbnail__cImportExport__AssetGUID__SP__Thumbnail__cImportExport__AssetGUIDHash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_SP__Thumbnail__cImportExport__AssetGUID_EA__ResourceMan__Key_SP__Thumbnail__cImportExport__AssetGUIDHash_eastl__equal_to_SP__Thumbnail__cImportExport__AssetGUID__eastl__allocator_0_(const eastl::hash_map_SP__Thumbnail__cImportExport__AssetGUID_EA__ResourceMan__Key_SP__Thumbnail__cImportExport__AssetGUIDHash_eastl__equal_to_SP__Thumbnail__cImportExport__AssetGUID__eastl__allocator_0_ *);
+        hash_map_SP__Thumbnail__cImportExport__AssetGUID_EA__ResourceMan__Key_SP__Thumbnail__cImportExport__AssetGUIDHash_eastl__equal_to_SP__Thumbnail__cImportExport__AssetGUID__eastl__allocator_0_(unsigned int, const SP::Thumbnail::cImportExport_AssetGUIDHash *, const eastl::equal_to_SP__Thumbnail__cImportExport__AssetGUID_ *, const eastl::allocator *);
+        hash_map_SP__Thumbnail__cImportExport__AssetGUID_EA__ResourceMan__Key_SP__Thumbnail__cImportExport__AssetGUIDHash_eastl__equal_to_SP__Thumbnail__cImportExport__AssetGUID__eastl__allocator_0_(const eastl::allocator *);
+        EA::ResourceMan::Key * operator[](const SP::Thumbnail::cImportExport_AssetGUID *);
+        ~hash_map_SP__Thumbnail__cImportExport__AssetGUID_EA__ResourceMan__Key_SP__Thumbnail__cImportExport__AssetGUIDHash_eastl__equal_to_SP__Thumbnail__cImportExport__AssetGUID__eastl__allocator_0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_SP__Thumbnail__cImportExport__AssetGUID_EA__ResourceMan__Key_SP__Thumbnail__cImportExport__AssetGUIDHash_eastl__equal_to_SP__Thumbnail__cImportExport__AssetGUID__eastl__allocator_0_) == 0x20, "eastl::hash_map_SP__Thumbnail__cImportExport__AssetGUID_EA__ResourceMan__Key_SP__Thumbnail__cImportExport__AssetGUIDHash_eastl__equal_to_SP__Thumbnail__cImportExport__AssetGUID__eastl__allocator_0_ size mismatch vs pre-release PDB");
+}

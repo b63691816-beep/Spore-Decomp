@@ -1,0 +1,41 @@
+// ==== from src/auto/stubbed/SPSimulatorPlanet.cpp ====
+#include "compat.h"
+#include "rw/math/fpu/Vector3Template_float_0_.h"
+#include "cSPQuaternion.h"
+#include "cSPVector3.h"
+#include "SP/cSPSimPlanetHighLOD.h"
+#include "eastl/list_SP__cCropCircleData_eastl__fixed_node_pool_24_10_4_0_1___.h"
+// free-function declarations (no header exists; reconstructed from Ghidra signatures)
+namespace EA { namespace Swarm { float len(const rw::math::fpu::Vector3Template_float_0_*); }}
+float EA::Swarm::len(const rw::math::fpu::Vector3Template_float_0_ *param_1)
+{
+    // TODO: implement
+    return compat_zero_t();
+}
+
+// ==== from src/auto/typed/EA_Swarm.cpp ====
+#include "compat.h"
+
+// HaltonSequence2 (SporeApp(V2).c:1044078, name via short-name+pdb-sig, signature from App1.pdb)
+namespace EA { namespace Swarm { float HaltonSequence2(int); }}
+float EA::Swarm::HaltonSequence2(int n)
+{
+  uint param_1 = (uint)n;
+  float fVar1;
+  float fVar2;
+  float local_4;
+  
+  fVar2 = 0.0;
+  local_4 = 0.0;
+  fVar1 = 0.5;
+  for (; 0 < (int)param_1; param_1 = (int)param_1 >> 1) {
+    if ((param_1 & 1) != 0) {
+      fVar2 = fVar1 + fVar2;
+      local_4 = fVar2;
+    }
+    fVar1 = fVar1 * 0.5;
+  }
+  return (double)local_4;
+}
+
+

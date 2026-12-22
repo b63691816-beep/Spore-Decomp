@@ -1,0 +1,11 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0x2f3ce, size=0x1
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class iterator_std__bidirectional_iterator_tag_eastl__pair_unsigned_int_const__eastl__pair_hkRigidBody___hkRigidBody______int_eastl__pair_unsigned_int_const__eastl__pair_hkRigidBody___hkRigidBody________eastl__pair_unsigned_int_const__eastl__pair_hkRigidBody___hkRigidBody________
+    {
+    };
+
+    static_assert(sizeof(iterator_std__bidirectional_iterator_tag_eastl__pair_unsigned_int_const__eastl__pair_hkRigidBody___hkRigidBody______int_eastl__pair_unsigned_int_const__eastl__pair_hkRigidBody___hkRigidBody________eastl__pair_unsigned_int_const__eastl__pair_hkRigidBody___hkRigidBody________) == 0x1, "eastl::iterator_std__bidirectional_iterator_tag_eastl__pair_unsigned_int_const__eastl__pair_hkRigidBody___hkRigidBody______int_eastl__pair_unsigned_int_const__eastl__pair_hkRigidBody___hkRigidBody________eastl__pair_unsigned_int_const__eastl__pair_hkRigidBody___hkRigidBody________ size mismatch vs pre-release PDB");
+}

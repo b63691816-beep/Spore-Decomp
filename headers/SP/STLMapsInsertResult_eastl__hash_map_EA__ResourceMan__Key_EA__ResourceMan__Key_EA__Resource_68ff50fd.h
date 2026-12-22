@@ -1,0 +1,24 @@
+#pragma once
+#include "SP/STLMapsInsertResult_eastl__hash_map_EA__ResourceMan__Key_EA__ResourceMan__Key_EA__Resource_68ff50fd.h"
+namespace eastl { class hashtable_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__0_0_; }
+namespace eastl { class pair_eastl__hashtable_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__0_0__bool_; }
+#include "eastl/hashtable_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__0_0_.h"
+#include "eastl/pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_.h"
+#include "eastl/pair_eastl__hashtable_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Ke_b78b78d0.h"
+// Generated from App1.pdb TPI stream - type_index=0x2d136, size=0xc
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace SP {
+    class STLMapsInsertResult_eastl__hash_map_EA__ResourceMan__Key_EA__ResourceMan__Key_EA__ResourceMan__KeyHash_eastl__equal_to_EA__ResourceMan__Key__eastl__allocator_0___
+    {
+    public:
+        eastl::hashtable_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__0_0_ first;  // 0x0
+        bool8 second;  // 0x8
+        STLMapsInsertResult_eastl__hash_map_EA__ResourceMan__Key_EA__ResourceMan__Key_EA__ResourceMan__KeyHash_eastl__equal_to_EA__ResourceMan__Key__eastl__allocator_0___(const SP::STLMapsInsertResult_eastl__hash_map_EA__ResourceMan__Key_EA__ResourceMan__Key_EA__ResourceMan__KeyHash_eastl__equal_to_EA__ResourceMan__Key__eastl__allocator_0___ *);
+        STLMapsInsertResult_eastl__hash_map_EA__ResourceMan__Key_EA__ResourceMan__Key_EA__ResourceMan__KeyHash_eastl__equal_to_EA__ResourceMan__Key__eastl__allocator_0___();
+        STLMapsInsertResult_eastl__hash_map_EA__ResourceMan__Key_EA__ResourceMan__Key_EA__ResourceMan__KeyHash_eastl__equal_to_EA__ResourceMan__Key__eastl__allocator_0___(eastl::hashtable_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__0_0_ *);
+        STLMapsInsertResult_eastl__hash_map_EA__ResourceMan__Key_EA__ResourceMan__Key_EA__ResourceMan__KeyHash_eastl__equal_to_EA__ResourceMan__Key__eastl__allocator_0___(eastl::pair_eastl__hashtable_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__0_0__bool_ *);
+    };
+
+    static_assert(sizeof(STLMapsInsertResult_eastl__hash_map_EA__ResourceMan__Key_EA__ResourceMan__Key_EA__ResourceMan__KeyHash_eastl__equal_to_EA__ResourceMan__Key__eastl__allocator_0___) == 0xc, "SP::STLMapsInsertResult_eastl__hash_map_EA__ResourceMan__Key_EA__ResourceMan__Key_EA__ResourceMan__KeyHash_eastl__equal_to_EA__ResourceMan__Key__eastl__allocator_0___ size mismatch vs pre-release PDB");
+}

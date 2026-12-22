@@ -1,0 +1,28 @@
+#pragma once
+#include "EA/Audio/Eapd/Collection_atomvec.h"
+#include "EA/Audio/Eapd/Collection_keynode.h"
+#include "EA/Audio/Eapd/Collection_keynode_equal_to.h"
+#include "EA/Audio/Eapd/Collection_keynode_hash.h"
+namespace EA { namespace Audio { namespace Eapd { class FixedHashtableAllocator_32_; }}}
+#include "EA/Audio/Eapd/FixedHashtableAllocator_32_.h"
+#include "eastl/hashtable_EA__Audio__Eapd__Collection__keynode_eastl__pair_EA__Audio__Eapd__Collection__ke_b27c310b.h"
+#include "eastl/pair_EA__Audio__Eapd__Collection__keynode_const__EA__Audio__Eapd__Collection__atomvec_.h"
+#include "eastl/use_first_eastl__pair_EA__Audio__Eapd__Collection__keynode_const__EA__Audio__Eapd__Collect_c45b94bc.h"
+// Generated from App1.pdb TPI stream - type_index=0x5cb99, size=0x54
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_EA__Audio__Eapd__Collection__keynode_EA__Audio__Eapd__Collection__atomvec_EA__Audio__Eapd__Collection__keynode_hash_EA__Audio__Eapd__Collection__keynode_equal_to_EA__Audio__Eapd__FixedHashtableAllocator_32__0_ : public eastl::hashtable_EA__Audio__Eapd__Collection__keynode_eastl__pair_EA__Audio__Eapd__Collection__keynode_const__EA__Audio__Eapd__Collection__atomvec__EA__Audio__Eapd__FixedHashtableAllocator_32__eastl__use_first_eastl__pair_EA__Audio__Eapd__Collection__keynode_const__EA__Audio__Eapd__Collection__atomvec____EA__Audio__Eapd__Collection__keynode_equal_to_EA__Audio__Eapd__Collection__keynode_hash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_EA__Audio__Eapd__Collection__keynode_EA__Audio__Eapd__Collection__atomvec_EA__Audio__Eapd__Collection__keynode_hash_EA__Audio__Eapd__Collection__keynode_equal_to_EA__Audio__Eapd__FixedHashtableAllocator_32__0_(const eastl::hash_map_EA__Audio__Eapd__Collection__keynode_EA__Audio__Eapd__Collection__atomvec_EA__Audio__Eapd__Collection__keynode_hash_EA__Audio__Eapd__Collection__keynode_equal_to_EA__Audio__Eapd__FixedHashtableAllocator_32__0_ *);
+        hash_map_EA__Audio__Eapd__Collection__keynode_EA__Audio__Eapd__Collection__atomvec_EA__Audio__Eapd__Collection__keynode_hash_EA__Audio__Eapd__Collection__keynode_equal_to_EA__Audio__Eapd__FixedHashtableAllocator_32__0_(unsigned int, const EA::Audio::Eapd::Collection_keynode_hash *, const EA::Audio::Eapd::Collection_keynode_equal_to *, const EA::Audio::Eapd::FixedHashtableAllocator_32_ *);
+        hash_map_EA__Audio__Eapd__Collection__keynode_EA__Audio__Eapd__Collection__atomvec_EA__Audio__Eapd__Collection__keynode_hash_EA__Audio__Eapd__Collection__keynode_equal_to_EA__Audio__Eapd__FixedHashtableAllocator_32__0_(const EA::Audio::Eapd::FixedHashtableAllocator_32_ *);
+        EA::Audio::Eapd::Collection_atomvec * operator[](const EA::Audio::Eapd::Collection_keynode *);
+        ~hash_map_EA__Audio__Eapd__Collection__keynode_EA__Audio__Eapd__Collection__atomvec_EA__Audio__Eapd__Collection__keynode_hash_EA__Audio__Eapd__Collection__keynode_equal_to_EA__Audio__Eapd__FixedHashtableAllocator_32__0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_EA__Audio__Eapd__Collection__keynode_EA__Audio__Eapd__Collection__atomvec_EA__Audio__Eapd__Collection__keynode_hash_EA__Audio__Eapd__Collection__keynode_equal_to_EA__Audio__Eapd__FixedHashtableAllocator_32__0_) == 0x54, "eastl::hash_map_EA__Audio__Eapd__Collection__keynode_EA__Audio__Eapd__Collection__atomvec_EA__Audio__Eapd__Collection__keynode_hash_EA__Audio__Eapd__Collection__keynode_equal_to_EA__Audio__Eapd__FixedHashtableAllocator_32__0_ size mismatch vs pre-release PDB");
+}

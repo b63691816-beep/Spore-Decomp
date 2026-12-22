@@ -1,0 +1,25 @@
+// bridge: classes defined in this PDB header (from C11 line info / name match)
+#include <SP/ImpostorGenerationSteps.h>
+#include <SP/TerrainBackgroundGenerationSteps.h>
+#include <SP/TerrainForegroundGenerationSteps.h>
+#include <SP/cAddModelBrushesStep.h>
+#include <SP/cAddModelDecalsStep.h>
+#include <SP/cAddModelsAndEffectsStep.h>
+#include <SP/cAddPlayerBrushesStep.h>
+#include <SP/cClearRenderingToHeightMapStep.h>
+#include <SP/cClearStallOnBrushTextureStep.h>
+#include <SP/cGetHeightMapStep.h>
+#include <SP/cLastStep.h>
+#include <SP/cLoadStampTexturesNowStep.h>
+#include <SP/cLoadTerrainTexturesNowStep.h>
+#include <SP/cPostLoadPlanetInitStep.h>
+#include <SP/cRequestStampTexturesStep.h>
+#include <SP/cResetWaterLevelStep.h>
+#include <SP/cSaveResourceStep.h>
+#include <SP/cSetCloudTypeStep.h>
+#include <SP/cSetRenderingToHeightMapStep.h>
+#include <SP/cSetStallOnBrushTextureStep.h>
+#include <SP/cStartBrushRendering.h>
+#include <SP/cWaitForBrushPaintStep.h>
+#include <SP/cWaitForStampTexturesStep.h>
+#include <SP/cWaitForTerrainTexturesStep.h>

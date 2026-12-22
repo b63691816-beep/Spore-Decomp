@@ -1,0 +1,31 @@
+#pragma once
+#include "SP/cGonzagoTimer.h"
+#include "SP/cDamageDisplay_cAttackerStats.h"
+namespace EA { class AutoRefCount_SP__cCombatant_; }
+namespace eastl { class allocator; }
+namespace eastl { class equal_to_EA__AutoRefCount_SP__cCombatant___; }
+namespace eastl { class hash_EA__AutoRefCount_SP__cCombatant___; }
+#include "EA/AutoRefCount_SP__cCombatant_.h"
+#include "eastl/equal_to_EA__AutoRefCount_SP__cCombatant___.h"
+#include "eastl/hash_EA__AutoRefCount_SP__cCombatant___.h"
+#include "eastl/hashtable_EA__AutoRefCount_SP__cCombatant__eastl__pair_EA__AutoRefCount_SP__cCombatant__co_c0263bab.h"
+#include "eastl/pair_EA__AutoRefCount_SP__cCombatant__const__SP__cDamageDisplay__cAttackerStats_.h"
+#include "eastl/use_first_eastl__pair_EA__AutoRefCount_SP__cCombatant__const__SP__cDamageDisplay__cAttackerStats___.h"
+// Generated from App1.pdb TPI stream - type_index=0x2a7d4, size=0x20
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_EA__AutoRefCount_SP__cCombatant__SP__cDamageDisplay__cAttackerStats_eastl__hash_EA__AutoRefCount_SP__cCombatant____eastl__equal_to_EA__AutoRefCount_SP__cCombatant____eastl__allocator_0_ : public eastl::hashtable_EA__AutoRefCount_SP__cCombatant__eastl__pair_EA__AutoRefCount_SP__cCombatant__const__SP__cDamageDisplay__cAttackerStats__eastl__allocator_eastl__use_first_eastl__pair_EA__AutoRefCount_SP__cCombatant__const__SP__cDamageDisplay__cAttackerStats____eastl__equal_to_EA__AutoRefCount_SP__cCombatant____eastl__hash_EA__AutoRefCount_SP__cCombatant____eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_EA__AutoRefCount_SP__cCombatant__SP__cDamageDisplay__cAttackerStats_eastl__hash_EA__AutoRefCount_SP__cCombatant____eastl__equal_to_EA__AutoRefCount_SP__cCombatant____eastl__allocator_0_(const eastl::hash_map_EA__AutoRefCount_SP__cCombatant__SP__cDamageDisplay__cAttackerStats_eastl__hash_EA__AutoRefCount_SP__cCombatant____eastl__equal_to_EA__AutoRefCount_SP__cCombatant____eastl__allocator_0_ *);
+        hash_map_EA__AutoRefCount_SP__cCombatant__SP__cDamageDisplay__cAttackerStats_eastl__hash_EA__AutoRefCount_SP__cCombatant____eastl__equal_to_EA__AutoRefCount_SP__cCombatant____eastl__allocator_0_(unsigned int, const eastl::hash_EA__AutoRefCount_SP__cCombatant___ *, const eastl::equal_to_EA__AutoRefCount_SP__cCombatant___ *, const eastl::allocator *);
+        hash_map_EA__AutoRefCount_SP__cCombatant__SP__cDamageDisplay__cAttackerStats_eastl__hash_EA__AutoRefCount_SP__cCombatant____eastl__equal_to_EA__AutoRefCount_SP__cCombatant____eastl__allocator_0_(const eastl::allocator *);
+        SP::cDamageDisplay_cAttackerStats * operator[](const EA::AutoRefCount_SP__cCombatant_ *);
+        ~hash_map_EA__AutoRefCount_SP__cCombatant__SP__cDamageDisplay__cAttackerStats_eastl__hash_EA__AutoRefCount_SP__cCombatant____eastl__equal_to_EA__AutoRefCount_SP__cCombatant____eastl__allocator_0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_EA__AutoRefCount_SP__cCombatant__SP__cDamageDisplay__cAttackerStats_eastl__hash_EA__AutoRefCount_SP__cCombatant____eastl__equal_to_EA__AutoRefCount_SP__cCombatant____eastl__allocator_0_) == 0x20, "eastl::hash_map_EA__AutoRefCount_SP__cCombatant__SP__cDamageDisplay__cAttackerStats_eastl__hash_EA__AutoRefCount_SP__cCombatant____eastl__equal_to_EA__AutoRefCount_SP__cCombatant____eastl__allocator_0_ size mismatch vs pre-release PDB");
+}

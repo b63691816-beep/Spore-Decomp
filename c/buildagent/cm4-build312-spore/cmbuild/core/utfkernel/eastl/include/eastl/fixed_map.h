@@ -1,0 +1,9 @@
+// bridge: stage 1b
+#include <eastl/fixed_map_EA__ResourceMan__Key_EA__AutoRefCount_EA__Audio__ResourceConfiguration__20000_1__59e3b248.h>
+#include <eastl/fixed_map_EA__ResourceMan__Key_const__EA__AutoRefCount_SP__cAsyncResourceRequest__64_1_eas_7ed3961c.h>
+#include <eastl/fixed_map_EA__ResourceMan__Key_int_128_1_eastl__less_EA__ResourceMan__Key___.h>
+#include <eastl/fixed_map_EA__ResourceMan__Key_int_32_1_eastl__less_EA__ResourceMan__Key___.h>
+#include <eastl/fixed_map_unsigned_int_SP__cDistributeFruitTreeLink_1024_1_eastl__less_unsigned_int___.h>
+#include <eastl/fixed_map_unsigned_int_float_32_1_eastl__less_unsigned_int___.h>
+#include <eastl/fixed_map_unsigned_int_int_32_1_eastl__less_unsigned_int___.h>
+#include <eastl/fixed_map_unsigned_int_void___8_1_eastl__less_unsigned_int___.h>

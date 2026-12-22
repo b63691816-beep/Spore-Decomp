@@ -1,0 +1,40 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0xf191
+
+namespace SP {
+    enum tEditorGroupKindsSet1 {
+        kGroupKindRigBlock = 96,
+        kGroupKindRuntimeRigBlock = 97,
+        kGroupKindEditorModel = 98,
+        kGroupKindAnimation = 99,
+        kGroupKindHair = 100,
+        kGroupKindLimbTuning = 101,
+        kGroupKindMuscles = 102,
+        kGroupKindPaints = 103,
+        kGroupKindPalettes = 104,
+        kGroupKindStats = 105,
+        kPaletteKindDefinition = 106,
+        kPaletteKindDefinitionPart = 107,
+        kPaletteKindPage = 108,
+        kPaletteKindPagePart = 109,
+        kPaletteKindCategory = 110,
+        kPaletteKindFilter = 111,
+        kGroupKindPlayModeBG = 112,
+        kGroupKindEditorModelHi = 113,
+        kGroupKindEditorModelMax = 114,
+        kGroupKindPlayModeMisc = 115,
+        kPaletteKindBlock = 116,
+        kPaletteKindBlockAssembly = 117,
+        kPaletteKindSkinPaint = 118,
+        kPaletteKindSkinPaintTheme = 119,
+        kPaletteKindBlockPaint = 120,
+        kPaletteKindBlockPaintTheme = 121,
+        kGroupKindAnimButton = 122,
+        kPaletteKindManifest = 123,
+        kGroupKindScaleSet = 124,
+        kGroupKindRigBlockTemplate = 125,
+        kGroupKindRubbleModel = 126,
+        kGroupKindPlayModeModels = 127,
+        kMaxEditorGroupSet1Kinds = 128,
+    };
+}

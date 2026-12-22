@@ -1,0 +1,43 @@
+#pragma once
+// Extracted from SP::cVehicle::eVehicleEvent (nested enum) to break circular include.
+// See SP/cVehicle.h for `using eVehicleEvent = SP::cVehicle_eVehicleEvent;`
+namespace SP {
+    enum cVehicle_eVehicleEvent {
+        kStackEmpty = 0,
+        kFiredWeapon = 1,
+        kSinging = 2,
+        kFinishedSinging = 3,
+        kAttacking = 4,
+        kFinishedAttacking = 5,
+        kTrading = 6,
+        kFinishedTrading = 7,
+        kNegotiating = 8,
+        kFinishedNegotiating = 9,
+        kConverted = 10,
+        kNoMoneyForWeapon = 11,
+        kVehicleSmoking = 12,
+        kVehicleAppearance = 13,
+        kUserAttackOrder = 14,
+        kBeginHarvest = 15,
+        kEndHarvest = 16,
+        kInterruptHarvest = 17,
+        kBeginHarvestTransport = 18,
+        kEndHarvestTransport = 19,
+        kEndHarvestBalloonDeflation = 20,
+        kBeginGiftCityTransport = 21,
+        kEndGiftCityTransport = 22,
+        kBeginProposeTradeRoute = 23,
+        kEndProposeTradeRoute = 24,
+        kBeginTradingToAway = 25,
+        kBeginTradingToHome = 26,
+        kEndTradingToAway = 27,
+        kEndTradingToHome = 28,
+        kBeginOfferToBuyCity = 29,
+        kEndOfferToBuyCity = 30,
+        kBeginCulturallyTargeted = 31,
+        kEndCulturallyTargeted = 32,
+        kBeginAngryCrowdTargeted = 33,
+        kEndAngryCrowdTargeted = 34,
+        kEndAngryCrowdTargetedHard = 35,
+    };
+}

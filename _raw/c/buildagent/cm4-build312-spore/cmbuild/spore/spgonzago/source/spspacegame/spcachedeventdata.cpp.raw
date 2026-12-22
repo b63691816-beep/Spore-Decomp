@@ -1,0 +1,43 @@
+// === ВРУЧНУЮ ПРОВЕРЕНО (verified/) - приоритет над авто-сгенерированным ===
+namespace SP {
+
+void cCachedEventData::RebuildNearbyEmpireStarsCache()
+{
+    // TODO: misattributed - decompile-тело содержит unaff_ESI (Ghidra не смогла
+    // восстановить регистр - явный признак ненадёжности) + calling convention
+    // не совпадает (__cdecl вместо thiscall).
+}
+
+} // namespace SP
+
+// ==== merged from src/auto/full/generated_bodies/SPCachedEventData_clean.cpp ====
+// [PDB] SP::cCachedEventData::~cCachedEventData - see headers/SP/cCachedEventData.h
+// [PDB] authentic signature: thiscall void (this: SP::cCachedEventData *; void)
+// [PDB] SP::cCachedEventData::~cCachedEventData - see headers/SP/cCachedEventData.h
+// [PDB] authentic signature: thiscall void (this: SP::cCachedEventData *; void)
+void SP::cCachedEventData::_cCachedEventData(SP::cCachedEventData * pThis)
+{
+    // TODO: decompile-тело отклонено автоматически (auto_stub.py), найдены признаки misattribution:
+    //   - NEVER_TOUCHES_THIS (тело не ссылается на this/первый параметр)
+    return;
+}
+
+
+
+
+
+// [PDB] SP::cCachedEventData::RebuildNearbyEmpireStarsCache - see headers/SP/cCachedEventData.h
+// [PDB] authentic signature: thiscall void (this: SP::cCachedEventData *; void)
+// [PDB] SP::cCachedEventData::RebuildNearbyEmpireStarsCache - see headers/SP/cCachedEventData.h
+// [PDB] authentic signature: thiscall void (this: SP::cCachedEventData *; void)
+void SP::cCachedEventData::RebuildNearbyEmpireStarsCache(SP::cCachedEventData *param_1)
+{
+    return;
+}
+
+
+
+
+
+
+

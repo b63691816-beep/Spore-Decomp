@@ -1,0 +1,17 @@
+#pragma once
+namespace eastl { class less_wchar_t_const___; }
+#include "eastl/less_wchar_t_const___.h"
+// Generated from App1.pdb TPI stream - type_index=0x5352c, size=0x1
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rb_base_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__use_self_wchar_t_const____1_eastl__rbtree_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__fixed_node_pool_20_64_4_0_1__eastl__use_self_wchar_t_const____0_1___
+    {
+    public:
+        eastl::less_wchar_t_const___ mCompare;  // 0x0
+        rb_base_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__use_self_wchar_t_const____1_eastl__rbtree_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__fixed_node_pool_20_64_4_0_1__eastl__use_self_wchar_t_const____0_1___(const eastl::less_wchar_t_const___ *);
+        rb_base_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__use_self_wchar_t_const____1_eastl__rbtree_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__fixed_node_pool_20_64_4_0_1__eastl__use_self_wchar_t_const____0_1___();
+    };
+
+    static_assert(sizeof(rb_base_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__use_self_wchar_t_const____1_eastl__rbtree_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__fixed_node_pool_20_64_4_0_1__eastl__use_self_wchar_t_const____0_1___) == 0x1, "eastl::rb_base_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__use_self_wchar_t_const____1_eastl__rbtree_wchar_t_const___wchar_t_const___eastl__less_wchar_t_const____eastl__fixed_node_pool_20_64_4_0_1__eastl__use_self_wchar_t_const____0_1___ size mismatch vs pre-release PDB");
+}

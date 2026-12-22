@@ -1,0 +1,17 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0x2cfb5
+
+namespace SP {
+    enum tTerrainDistributeType {
+        kDT_PlantLarge1 = 0,
+        kDT_PlantLarge2 = 1,
+        kDT_PlantLarge3 = 2,
+        kDT_PlantMedium1 = 3,
+        kDT_PlantMedium2 = 4,
+        kDT_PlantMedium3 = 5,
+        kDT_PlantSmall1 = 6,
+        kDT_PlantSmall2 = 7,
+        kDT_PlantSmall3 = 8,
+        kMaxTerrainDistributeTypes = 9,
+    };
+}

@@ -1,0 +1,40 @@
+// bridge: classes defined in this PDB header (from C11 line info / name match)
+#include <SP/cStatusDisplayVar.h>
+// stage 1b (neighbour/namespace heuristic, verify by build)
+#include <SP/cStatusDisplay.h>
+// stage 1d (usage heuristic: type used by modules including this header, verify by build)
+#include <EA/UTFWinControls/WatchFunction_bool_.h>
+#include <EA/UTFWinControls/WatchFunction_char___.h>
+#include <EA/UTFWinControls/WatchFunction_char_const___.h>
+#include <EA/UTFWinControls/WatchFunction_double_.h>
+#include <EA/UTFWinControls/WatchFunction_float_.h>
+#include <EA/UTFWinControls/WatchFunction_int_.h>
+#include <EA/UTFWinControls/WatchFunction_unsigned_int_.h>
+#include <EA/UTFWinControls/WatchFunction_wchar_t___.h>
+#include <EA/UTFWinControls/WatchFunction_wchar_t_const___.h>
+#include <EA/UTFWinControls/WatchMethod_bool_SP__cIStatusInfoT_bool___.h>
+#include <EA/UTFWinControls/WatchMethod_char___SP__cIStatusInfoT_char_____.h>
+#include <EA/UTFWinControls/WatchMethod_char_const___SP__cIStatusInfoT_char_const_____.h>
+#include <EA/UTFWinControls/WatchMethod_double_SP__cIStatusInfoT_double___.h>
+#include <EA/UTFWinControls/WatchMethod_float_SP__cIStatusInfoT_float___.h>
+#include <EA/UTFWinControls/WatchMethod_int_SP__cIStatusInfoT_int___.h>
+#include <EA/UTFWinControls/WatchMethod_unsigned_int_SP__cIStatusInfoT_unsigned_int___.h>
+#include <EA/UTFWinControls/WatchMethod_wchar_t___SP__cIStatusInfoT_wchar_t_____.h>
+#include <EA/UTFWinControls/WatchMethod_wchar_t_const___SP__cIStatusInfoT_wchar_t_const_____.h>
+#include <EA/UTFWinControls/WatchRef_bool_.h>
+#include <EA/UTFWinControls/WatchRef_char___.h>
+#include <EA/UTFWinControls/WatchRef_char_const___.h>
+#include <EA/UTFWinControls/WatchRef_double_.h>
+#include <EA/UTFWinControls/WatchRef_float_.h>
+#include <EA/UTFWinControls/WatchRef_int_.h>
+#include <EA/UTFWinControls/WatchRef_unsigned_int_.h>
+#include <EA/UTFWinControls/WatchRef_wchar_t___.h>
+#include <EA/UTFWinControls/WatchRef_wchar_t_const___.h>
+#include <SP/cIStatusInfoT_bool_.h>
+#include <SP/cIStatusInfoT_char___.h>
+#include <SP/cIStatusInfoT_char_const___.h>
+#include <SP/cIStatusInfoT_double_.h>
+#include <SP/cIStatusInfoT_float_.h>
+#include <SP/cIStatusInfoT_int_.h>
+#include <SP/cIStatusInfoT_unsigned_int_.h>
+#include <SP/cIStatusInfoT_wchar_t___.h>

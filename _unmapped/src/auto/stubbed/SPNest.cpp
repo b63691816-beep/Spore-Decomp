@@ -1,0 +1,5 @@
+#include "compat.h"
+#include "cSPVector3.h"
+#include "SP/cHerd.h"
+#include "eastl/vector_EA__AutoRefCount_SP__cEgg__eastl__sp_vector_allocator_.h"
+#include "eastl/vector_enum_SP__cHerd__eTriState_eastl__sp_vector_allocator_.h"

@@ -1,0 +1,21 @@
+#pragma once
+namespace eastl { class pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar___; }
+#include "EA/AutoRefCount_SP__cTestScriptVar_.h"
+#include "eastl/basic_string_char_eastl__allocator_.h"
+#include "eastl/pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar___.h"
+// Generated from App1.pdb TPI stream - type_index=0x4cfb5, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class pair_eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______
+    {
+    public:
+        eastl::pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar___ * first;  // 0x0
+        eastl::pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar___ * second;  // 0x4
+        pair_eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______(const eastl::pair_eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______ *);
+        pair_eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______(eastl::pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar___ * *, eastl::pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar___ * *);
+        pair_eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______();
+    };
+
+    static_assert(sizeof(pair_eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______) == 0x8, "eastl::pair_eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______eastl__pair_eastl__basic_string_char_eastl__allocator__EA__AutoRefCount_SP__cTestScriptVar______ size mismatch vs pre-release PDB");
+}

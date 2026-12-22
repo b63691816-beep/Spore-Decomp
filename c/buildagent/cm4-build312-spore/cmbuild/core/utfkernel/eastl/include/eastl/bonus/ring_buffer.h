@@ -1,0 +1,5 @@
+// bridge: stage 1b
+#include <eastl/ring_buffer_SP__Audio__cResourceCityMusic_eastl__vector_SP__Audio__cResourceCityMusic_SP___ad8d51dc.h>
+#include <eastl/ring_buffer_iterator_SP__Audio__cResourceCityMusic_SP__Audio__cResourceCityMusic___SP__Aud_1803d07e.h>
+#include <eastl/ring_buffer_iterator_SP__Audio__cResourceCityMusic_SP__Audio__cResourceCityMusic_const___S_ce18b84b.h>
+#include <eastl/ring_buffer_unsigned_int_eastl__fixed_vector_unsigned_int_1001_1___.h>

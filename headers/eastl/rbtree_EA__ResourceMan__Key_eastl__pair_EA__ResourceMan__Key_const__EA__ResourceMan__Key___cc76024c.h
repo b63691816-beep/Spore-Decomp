@@ -1,0 +1,81 @@
+#pragma once
+#include "eastl/allocator.h"
+#include "eastl/rbtree_node_base.h"
+namespace EA { namespace ResourceMan { class Key; }}
+namespace eastl { class less_EA__ResourceMan__Key_; }
+namespace eastl { class pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_; }
+namespace eastl { class rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___; }
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+#include "eastl/less_EA__ResourceMan__Key_.h"
+#include "eastl/pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_.h"
+#include "eastl/pair_eastl__rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___77bfad3e.h"
+#include "eastl/rb_base_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__0f5ff57d.h"
+#include "eastl/rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair__04e3fa63.h"
+#include "eastl/rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___.h"
+#include "eastl/use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___.h"
+// Generated from App1.pdb TPI stream - type_index=0x382c2, size=0x1c
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class allocator;
+}
+namespace eastl {
+    class rbtree_node_base;
+}
+
+namespace eastl {
+    class rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1_ : public eastl::rb_base_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_eastl__rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1___
+    {
+    public:
+        static const unsigned int kKeyAlignment;  // static const/member (value not captured)
+        static const unsigned int kKeyAlignmentOffset;  // static const/member (value not captured)
+        static const unsigned int kValueAlignment;  // static const/member (value not captured)
+        static const unsigned int kValueAlignmentOffset;  // static const/member (value not captured)
+        eastl::rbtree_node_base mAnchor;  // 0x4
+        unsigned int mnSize;  // 0x14
+        eastl::allocator mAllocator;  // 0x18
+        rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1_(const eastl::rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1_ *);
+        rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1_(const eastl::less_EA__ResourceMan__Key_ *, const eastl::allocator *);
+        rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1_(const eastl::allocator *);
+        ~rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1_();
+        eastl::allocator * get_allocator();
+        void set_allocator(const eastl::allocator *);
+        unsigned int size();
+        bool8 empty();
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ begin();
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ end();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ > rbegin();
+        eastl::reverse_iterator<eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ > rend();
+        void swap(eastl::rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1_ *);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ insert(eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____, const eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ *);
+        eastl::pair_eastl__rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_____bool_ insert(const eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ *);
+        void clear();
+        void reset();
+        void erase(const EA::ResourceMan::Key *, const EA::ResourceMan::Key *);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ erase(eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____, eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ erase(eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ find(const EA::ResourceMan::Key *);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ lower_bound(const EA::ResourceMan::Key *);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ upper_bound(const EA::ResourceMan::Key *);
+        bool8 validate();
+        int validate_iterator(eastl::rbtree_iterator<eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_,eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ const *,eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ const &>);
+    protected:
+        eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ * DoAllocateNode();
+        void DoFreeNode(eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ *);
+        eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ * DoCreateNode(const eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ *, eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ *);
+        eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ * DoCreateNode(const eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ *);
+        eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ * DoCopySubtree(const eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ *, eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ *);
+        void DoNukeSubtree(eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ *);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ DoInsertValue(eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____, const eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ *, eastl::integral_constant_bool_0_);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ DoInsertValue(eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____, const eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ DoInsertValue(const eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ *, eastl::integral_constant_bool_0_);
+        eastl::pair_eastl__rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_____bool_ DoInsertValue(const eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ *, eastl::integral_constant_bool_1_);
+        eastl::rbtree_iterator_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____ DoInsertValueImpl(eastl::rbtree_node_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key___ *, const eastl::pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key_ *, bool8);
+    public:
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1_) == 0x1c, "eastl::rbtree_EA__ResourceMan__Key_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key__eastl__less_EA__ResourceMan__Key__eastl__allocator_eastl__use_first_eastl__pair_EA__ResourceMan__Key_const__EA__ResourceMan__Key____1_1_ size mismatch vs pre-release PDB");
+}

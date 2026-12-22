@@ -1,0 +1,8 @@
+// bridge: classes defined in this PDB header (from C11 line info / name match)
+#include <SP/cGameDataView.h>
+#include <SP/cGameViewManager.h>
+// stage 1c (dependency heuristic, verify by build)
+#include <EA/AutoRefCount_SP__cIViewObjectPool_.h>
+#include <SP/cCityFeedbackView.h>
+// stage 1d (usage heuristic: type used by modules including this header, verify by build)
+#include <SP/cViewManagerCommand.h>

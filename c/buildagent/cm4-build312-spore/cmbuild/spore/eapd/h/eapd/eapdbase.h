@@ -1,0 +1,41 @@
+// bridge: classes defined in this PDB header (from C11 line info / name match)
+#include <EA/Audio/Eapd/Symbol.h>
+// stage 1b (neighbour/namespace heuristic, verify by build)
+#include <EA/Audio/Eapd/SymbolManager.h>
+// stage 1c (dependency heuristic, verify by build)
+#include <EA/Audio/Eapd/_canvasenvironment.h>
+#include <EA/Audio/Eapd/_class.h>
+#include <EA/Audio/Eapd/_forward.h>
+#include <EA/Audio/Eapd/_gatom.h>
+#include <EA/Audio/Eapd/_gfxstub.h>
+#include <EA/Audio/Eapd/_glist.h>
+#include <EA/Audio/Eapd/_gstack.h>
+#include <EA/Audio/Eapd/_guiconnect.h>
+#include <EA/Audio/Eapd/_inlet.h>
+#include <EA/Audio/Eapd/_makefilename.h>
+#include <EA/Audio/Eapd/_methodentry.h>
+#include <EA/Audio/Eapd/_namecanvas.h>
+#include <EA/Audio/Eapd/_openpanel.h>
+#include <EA/Audio/Eapd/_outlet.h>
+#include <EA/Audio/Eapd/_pdsymbol.h>
+#include <EA/Audio/Eapd/_print.h>
+#include <EA/Audio/Eapd/_receive.h>
+#include <EA/Audio/Eapd/_savepanel.h>
+#include <EA/Audio/Eapd/_send.h>
+#include <EA/Audio/Eapd/_tabread.h>
+#include <EA/Audio/Eapd/_tabread4.h>
+#include <EA/Audio/Eapd/_tabwrite.h>
+#include <EA/Audio/Eapd/_text.h>
+#include <EA/Audio/Eapd/_value.h>
+#include <EA/Audio/Eapd/inletunion.h>
+#include <EA/Audio/Eapd/t_bng.h>
+#include <EA/Audio/Eapd/t_control.h>
+#include <EA/Audio/Eapd/t_group.h>
+#include <EA/Audio/Eapd/t_inputobject.h>
+#include <EA/Audio/Eapd/t_list_message.h>
+#include <EA/Audio/Eapd/t_play.h>
+#include <EA/Audio/Eapd/t_slider.h>
+#include <EA/Audio/Eapd/t_table.h>
+#include <EA/Audio/Eapd/t_toggle.h>
+#include <EA/Audio/Eapd/word.h>
+#include <SP/Audio/t_sendgame.h>

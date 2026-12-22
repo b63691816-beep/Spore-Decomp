@@ -1,0 +1,33 @@
+#pragma once
+namespace EA { class AutoRefCount_SP__cInteraction_; }
+#include "EA/AutoRefCount_SP__cInteraction_.h"
+#include "eastl/DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const__0ea35411.h"
+#include "eastl/iterator_std__random_access_iterator_tag_EA__AutoRefCount_SP__cInteraction__int_EA__AutoRe_90bdcd4d.h"
+// Generated from App1.pdb TPI stream - type_index=0x3470b, size=0x10
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ : public eastl::iterator_std__random_access_iterator_tag_EA__AutoRefCount_SP__cInteraction__int_EA__AutoRefCount_SP__cInteraction____EA__AutoRefCount_SP__cInteraction____
+    {
+    protected:
+        eastl::DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64_ mIterator;  // 0x0
+    public:
+        reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___(const eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ *);
+        reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___(eastl::DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64_);
+        reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___();
+        eastl::DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64_ base();
+        EA::AutoRefCount_SP__cInteraction_ * operator*();
+        EA::AutoRefCount_SP__cInteraction_ * operator->();
+        eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ operator++(int);
+        eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ * operator++();
+        eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ operator--(int);
+        eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ * operator--();
+        eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ operator+(int);
+        eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ * operator+=(int);
+        eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ operator-(int);
+        eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ * operator-=(int);
+        EA::AutoRefCount_SP__cInteraction_ * operator[](int);
+    };
+
+    static_assert(sizeof(reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___) == 0x10, "eastl::reverse_iterator_eastl__DequeIterator_EA__AutoRefCount_SP__cInteraction__EA__AutoRefCount_SP__cInteraction__const___EA__AutoRefCount_SP__cInteraction__const___64___ size mismatch vs pre-release PDB");
+}

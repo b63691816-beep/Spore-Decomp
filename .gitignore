@@ -1,2 +1,7 @@
-.vscode/
 *.ncb
+*.sdf
+*.ipch
+*.db
+*.suo
+*.user
+cachepk/

@@ -1,0 +1,20 @@
+#pragma once
+#include "nSPSkinner/cPaintJobBase.h"
+// Generated from App1.pdb TPI stream - type_index=0x397bb, size=0x10
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace nSPSkinner {
+    class cPaintAmbOccJob : public nSPSkinner::cPaintJobBase
+    {
+    protected:
+        virtual bool8 Render();
+    public:
+        cPaintAmbOccJob(const nSPSkinner::cPaintAmbOccJob *);
+        cPaintAmbOccJob();
+        virtual ~cPaintAmbOccJob();
+        // __local_vftable_ctor_closure: compiler-generated in MSVC, not declared
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(cPaintAmbOccJob) == 0x10, "nSPSkinner::cPaintAmbOccJob size mismatch vs pre-release PDB");
+}

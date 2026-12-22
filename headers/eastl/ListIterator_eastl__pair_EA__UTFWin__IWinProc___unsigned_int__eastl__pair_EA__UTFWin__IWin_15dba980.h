@@ -1,0 +1,29 @@
+#pragma once
+namespace eastl { class ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int____eastl__pair_EA__UTFWin__IWinProc___unsigned_int____; }
+namespace eastl { class ListNodeBase; }
+namespace eastl { class ListNode_eastl__pair_EA__UTFWin__IWinProc___unsigned_int___; }
+namespace eastl { class pair_EA__UTFWin__IWinProc___unsigned_int_; }
+#include "eastl/ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWin_1f4c83cf.h"
+#include "eastl/ListNode_eastl__pair_EA__UTFWin__IWinProc___unsigned_int___.h"
+#include "eastl/pair_EA__UTFWin__IWinProc___unsigned_int_.h"
+// Generated from App1.pdb TPI stream - type_index=0x4df9e, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___
+    {
+    public:
+        eastl::ListNode_eastl__pair_EA__UTFWin__IWinProc___unsigned_int___ * mpNode;  // 0x0
+        ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___(const eastl::ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int____eastl__pair_EA__UTFWin__IWinProc___unsigned_int____ *);
+        ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___(const eastl::ListNodeBase *);
+        ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___();
+        const eastl::pair_EA__UTFWin__IWinProc___unsigned_int_ * operator*();
+        const eastl::pair_EA__UTFWin__IWinProc___unsigned_int_ * operator->();
+        eastl::ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___ operator++(int);
+        eastl::ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___ * operator++();
+        eastl::ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___ operator--(int);
+        eastl::ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___ * operator--();
+    };
+
+    static_assert(sizeof(ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___) == 0x4, "eastl::ListIterator_eastl__pair_EA__UTFWin__IWinProc___unsigned_int__eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___eastl__pair_EA__UTFWin__IWinProc___unsigned_int__const___ size mismatch vs pre-release PDB");
+}

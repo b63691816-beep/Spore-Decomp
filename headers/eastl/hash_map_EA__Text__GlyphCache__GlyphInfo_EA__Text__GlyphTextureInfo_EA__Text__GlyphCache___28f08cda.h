@@ -1,0 +1,28 @@
+#pragma once
+#include "EA/Text/GlyphCache_GlyphInfoHash.h"
+#include "EA/Text/GlyphCache_GlyphInfo.h"
+namespace EA { namespace Allocator { class EASTLCoreAllocator; }}
+namespace EA { namespace Text { class GlyphTextureInfo; }}
+namespace eastl { class equal_to_EA__Text__GlyphCache__GlyphInfo_; }
+#include "eastl/equal_to_EA__Text__GlyphCache__GlyphInfo_.h"
+#include "eastl/hashtable_EA__Text__GlyphCache__GlyphInfo_eastl__pair_EA__Text__GlyphCache__GlyphInfo_cons_01293146.h"
+#include "eastl/pair_EA__Text__GlyphCache__GlyphInfo_const__EA__Text__GlyphTextureInfo_.h"
+#include "eastl/use_first_eastl__pair_EA__Text__GlyphCache__GlyphInfo_const__EA__Text__GlyphTextureInfo___.h"
+// Generated from App1.pdb TPI stream - type_index=0x3908, size=0x28
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphTextureInfo_EA__Text__GlyphCache__GlyphInfoHash_eastl__equal_to_EA__Text__GlyphCache__GlyphInfo__EA__Allocator__EASTLCoreAllocator_0_ : public eastl::hashtable_EA__Text__GlyphCache__GlyphInfo_eastl__pair_EA__Text__GlyphCache__GlyphInfo_const__EA__Text__GlyphTextureInfo__EA__Allocator__EASTLCoreAllocator_eastl__use_first_eastl__pair_EA__Text__GlyphCache__GlyphInfo_const__EA__Text__GlyphTextureInfo____eastl__equal_to_EA__Text__GlyphCache__GlyphInfo__EA__Text__GlyphCache__GlyphInfoHash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphTextureInfo_EA__Text__GlyphCache__GlyphInfoHash_eastl__equal_to_EA__Text__GlyphCache__GlyphInfo__EA__Allocator__EASTLCoreAllocator_0_(const eastl::hash_map_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphTextureInfo_EA__Text__GlyphCache__GlyphInfoHash_eastl__equal_to_EA__Text__GlyphCache__GlyphInfo__EA__Allocator__EASTLCoreAllocator_0_ *);
+        hash_map_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphTextureInfo_EA__Text__GlyphCache__GlyphInfoHash_eastl__equal_to_EA__Text__GlyphCache__GlyphInfo__EA__Allocator__EASTLCoreAllocator_0_(unsigned int, const EA::Text::GlyphCache_GlyphInfoHash *, const eastl::equal_to_EA__Text__GlyphCache__GlyphInfo_ *, const EA::Allocator::EASTLCoreAllocator *);
+        hash_map_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphTextureInfo_EA__Text__GlyphCache__GlyphInfoHash_eastl__equal_to_EA__Text__GlyphCache__GlyphInfo__EA__Allocator__EASTLCoreAllocator_0_(const EA::Allocator::EASTLCoreAllocator *);
+        EA::Text::GlyphTextureInfo * operator[](const EA::Text::GlyphCache_GlyphInfo *);
+        ~hash_map_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphTextureInfo_EA__Text__GlyphCache__GlyphInfoHash_eastl__equal_to_EA__Text__GlyphCache__GlyphInfo__EA__Allocator__EASTLCoreAllocator_0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphTextureInfo_EA__Text__GlyphCache__GlyphInfoHash_eastl__equal_to_EA__Text__GlyphCache__GlyphInfo__EA__Allocator__EASTLCoreAllocator_0_) == 0x28, "eastl::hash_map_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphTextureInfo_EA__Text__GlyphCache__GlyphInfoHash_eastl__equal_to_EA__Text__GlyphCache__GlyphInfo__EA__Allocator__EASTLCoreAllocator_0_ size mismatch vs pre-release PDB");
+}

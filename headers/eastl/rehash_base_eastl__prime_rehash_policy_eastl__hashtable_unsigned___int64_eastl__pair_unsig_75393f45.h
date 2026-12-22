@@ -1,0 +1,14 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0x246ab, size=0x1
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class rehash_base_eastl__prime_rehash_policy_eastl__hashtable_unsigned___int64_eastl__pair_unsigned___int64_const__int__eastl__allocator_eastl__use_first_eastl__pair_unsigned___int64_const__int____eastl__equal_to_unsigned___int64__eastl__hash_unsigned___int64__eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1___
+    {
+    public:
+        float get_max_load_factor();
+        void set_max_load_factor(float);
+    };
+
+    static_assert(sizeof(rehash_base_eastl__prime_rehash_policy_eastl__hashtable_unsigned___int64_eastl__pair_unsigned___int64_const__int__eastl__allocator_eastl__use_first_eastl__pair_unsigned___int64_const__int____eastl__equal_to_unsigned___int64__eastl__hash_unsigned___int64__eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1___) == 0x1, "eastl::rehash_base_eastl__prime_rehash_policy_eastl__hashtable_unsigned___int64_eastl__pair_unsigned___int64_const__int__eastl__allocator_eastl__use_first_eastl__pair_unsigned___int64_const__int____eastl__equal_to_unsigned___int64__eastl__hash_unsigned___int64__eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1___ size mismatch vs pre-release PDB");
+}

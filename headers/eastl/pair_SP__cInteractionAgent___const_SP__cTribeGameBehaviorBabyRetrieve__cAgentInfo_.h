@@ -1,0 +1,21 @@
+#pragma once
+#include "SP/cTribeGameBehaviorBabyRetrieve_cAgentInfo.h"
+// Generated from App1.pdb TPI stream - type_index=0x21f88, size=0x8
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace SP {
+    class cInteractionAgent;
+}
+
+namespace eastl {
+    class pair_SP__cInteractionAgent___const_SP__cTribeGameBehaviorBabyRetrieve__cAgentInfo_
+    {
+    public:
+        SP::cInteractionAgent * first;  // 0x0
+        SP::cTribeGameBehaviorBabyRetrieve_cAgentInfo second;  // 0x4
+        pair_SP__cInteractionAgent___const_SP__cTribeGameBehaviorBabyRetrieve__cAgentInfo_(SP::cInteractionAgent * *, const SP::cTribeGameBehaviorBabyRetrieve_cAgentInfo *);
+        pair_SP__cInteractionAgent___const_SP__cTribeGameBehaviorBabyRetrieve__cAgentInfo_();
+    };
+
+    static_assert(sizeof(pair_SP__cInteractionAgent___const_SP__cTribeGameBehaviorBabyRetrieve__cAgentInfo_) == 0x8, "eastl::pair_SP__cInteractionAgent___const_SP__cTribeGameBehaviorBabyRetrieve__cAgentInfo_ size mismatch vs pre-release PDB");
+}

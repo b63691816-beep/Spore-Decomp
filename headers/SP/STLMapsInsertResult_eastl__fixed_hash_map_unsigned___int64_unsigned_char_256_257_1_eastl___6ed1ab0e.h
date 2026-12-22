@@ -1,0 +1,24 @@
+#pragma once
+#include "SP/STLMapsInsertResult_eastl__fixed_hash_map_unsigned___int64_unsigned_char_256_257_1_eastl___6ed1ab0e.h"
+namespace eastl { class hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned_char__0_0_; }
+namespace eastl { class pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned_char__0_0__bool_; }
+#include "eastl/hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned_char__0_0_.h"
+#include "eastl/pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned_char__0_0__bool_.h"
+#include "eastl/pair_unsigned___int64_const__unsigned_char_.h"
+// Generated from App1.pdb TPI stream - type_index=0x3b623, size=0xc
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace SP {
+    class STLMapsInsertResult_eastl__fixed_hash_map_unsigned___int64_unsigned_char_256_257_1_eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__0___
+    {
+    public:
+        eastl::hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned_char__0_0_ first;  // 0x0
+        bool8 second;  // 0x8
+        STLMapsInsertResult_eastl__fixed_hash_map_unsigned___int64_unsigned_char_256_257_1_eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__0___(const SP::STLMapsInsertResult_eastl__fixed_hash_map_unsigned___int64_unsigned_char_256_257_1_eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__0___ *);
+        STLMapsInsertResult_eastl__fixed_hash_map_unsigned___int64_unsigned_char_256_257_1_eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__0___();
+        STLMapsInsertResult_eastl__fixed_hash_map_unsigned___int64_unsigned_char_256_257_1_eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__0___(eastl::hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned_char__0_0_ *);
+        STLMapsInsertResult_eastl__fixed_hash_map_unsigned___int64_unsigned_char_256_257_1_eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__0___(eastl::pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned_char__0_0__bool_ *);
+    };
+
+    static_assert(sizeof(STLMapsInsertResult_eastl__fixed_hash_map_unsigned___int64_unsigned_char_256_257_1_eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__0___) == 0xc, "SP::STLMapsInsertResult_eastl__fixed_hash_map_unsigned___int64_unsigned_char_256_257_1_eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__0___ size mismatch vs pre-release PDB");
+}

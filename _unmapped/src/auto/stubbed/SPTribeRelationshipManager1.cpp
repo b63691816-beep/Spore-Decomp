@@ -1,0 +1,6 @@
+#include "compat.h"
+#include "SP/cTribeRelationshipManager.h"
+#include "eastl/hash_code_base_SP__tPoliticalIDPair_eastl__pair_SP__tPoliticalIDPair_const__SP__tTribeRela_28d5e026.h"
+#include "eastl/hash_map_SP__tPoliticalIDPair_SP__tTribeRelationshipData_SP__tPoliticalIDHash_eastl__equal_5d82cfee.h"
+#include "eastl/hashtable_iterator_eastl__pair_SP__tPoliticalIDPair_const__SP__tTribeRelationshipData__0_0_.h"
+#include "eastl/use_first_eastl__pair_SP__tPoliticalIDPair_const__SP__tTribeRelationshipData___.h"

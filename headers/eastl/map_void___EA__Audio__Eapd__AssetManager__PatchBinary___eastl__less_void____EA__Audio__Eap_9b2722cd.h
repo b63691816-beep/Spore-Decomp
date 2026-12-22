@@ -1,0 +1,32 @@
+#pragma once
+#include "EA/Audio/Eapd/AssetManager_PatchBinary.h"
+namespace EA { namespace Audio { namespace Eapd { class StlAllocator; }}}
+namespace eastl { class less_void___; }
+#include "eastl/less_void___.h"
+#include "eastl/pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary___.h"
+#include "eastl/rbtree_iterator_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eas_a6e4a3d1.h"
+#include "eastl/rbtree_void___eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eastl_39aeee6e.h"
+#include "eastl/use_first_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary_____.h"
+// Generated from App1.pdb TPI stream - type_index=0x5bcb8, size=0x24
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eapd__StlAllocator_ : public eastl::rbtree_void___eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eastl__less_void____EA__Audio__Eapd__StlAllocator_eastl__use_first_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______1_1_
+    {
+    public:
+        map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eapd__StlAllocator_(const eastl::map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eapd__StlAllocator_ *);
+        map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eapd__StlAllocator_(const eastl::less_void___ *, const EA::Audio::Eapd::StlAllocator *);
+        map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eapd__StlAllocator_(const EA::Audio::Eapd::StlAllocator *);
+        eastl::rbtree_iterator_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______ erase(eastl::rbtree_iterator_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______, eastl::rbtree_iterator_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______);
+        eastl::rbtree_iterator_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______ erase(eastl::rbtree_iterator_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______);
+        unsigned int erase(void * *);
+        unsigned int count(void * *);
+        eastl::pair<eastl::rbtree_iterator_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______,eastl::rbtree_iterator_eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary____eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______eastl__pair_void___const_EA__Audio__Eapd__AssetManager__PatchBinary______ > equal_range(void * *);
+        EA::Audio::Eapd::AssetManager_PatchBinary * * operator[](void * *);
+        ~map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eapd__StlAllocator_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eapd__StlAllocator_) == 0x24, "eastl::map_void___EA__Audio__Eapd__AssetManager__PatchBinary___eastl__less_void____EA__Audio__Eapd__StlAllocator_ size mismatch vs pre-release PDB");
+}

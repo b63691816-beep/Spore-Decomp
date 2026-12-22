@@ -1,0 +1,34 @@
+#pragma once
+namespace SP { class tBuildingLinkEffect; }
+namespace eastl { class allocator; }
+namespace eastl { class less_eastl__pair_int_int___; }
+namespace eastl { class pair_int_int_; }
+#include "eastl/less_eastl__pair_int_int___.h"
+#include "eastl/pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect_.h"
+#include "eastl/pair_int_int_.h"
+#include "eastl/rbtree_eastl__pair_int_int__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffec_12b26182.h"
+#include "eastl/rbtree_iterator_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect__eastl__pa_1d9967b5.h"
+#include "eastl/use_first_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect___.h"
+// Generated from App1.pdb TPI stream - type_index=0x13a80, size=0x1c
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class map_eastl__pair_int_int__SP__tBuildingLinkEffect_eastl__less_eastl__pair_int_int____eastl__allocator_ : public eastl::rbtree_eastl__pair_int_int__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect__eastl__less_eastl__pair_int_int____eastl__allocator_eastl__use_first_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____1_1_
+    {
+    public:
+        map_eastl__pair_int_int__SP__tBuildingLinkEffect_eastl__less_eastl__pair_int_int____eastl__allocator_(const eastl::map_eastl__pair_int_int__SP__tBuildingLinkEffect_eastl__less_eastl__pair_int_int____eastl__allocator_ *);
+        map_eastl__pair_int_int__SP__tBuildingLinkEffect_eastl__less_eastl__pair_int_int____eastl__allocator_(const eastl::less_eastl__pair_int_int___ *, const eastl::allocator *);
+        map_eastl__pair_int_int__SP__tBuildingLinkEffect_eastl__less_eastl__pair_int_int____eastl__allocator_(const eastl::allocator *);
+        eastl::rbtree_iterator_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____ erase(eastl::rbtree_iterator_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____, eastl::rbtree_iterator_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____);
+        eastl::rbtree_iterator_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____ erase(eastl::rbtree_iterator_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____);
+        unsigned int erase(const eastl::pair_int_int_ *);
+        unsigned int count(const eastl::pair_int_int_ *);
+        eastl::pair<eastl::rbtree_iterator_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____,eastl::rbtree_iterator_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect__eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect____ > equal_range(const eastl::pair_int_int_ *);
+        SP::tBuildingLinkEffect * operator[](const eastl::pair_int_int_ *);
+        ~map_eastl__pair_int_int__SP__tBuildingLinkEffect_eastl__less_eastl__pair_int_int____eastl__allocator_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(map_eastl__pair_int_int__SP__tBuildingLinkEffect_eastl__less_eastl__pair_int_int____eastl__allocator_) == 0x1c, "eastl::map_eastl__pair_int_int__SP__tBuildingLinkEffect_eastl__less_eastl__pair_int_int____eastl__allocator_ size mismatch vs pre-release PDB");
+}

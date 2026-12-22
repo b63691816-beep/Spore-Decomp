@@ -1,0 +1,36 @@
+// bridge: classes defined in this PDB header (from C11 line info / name match)
+#include <SP/Traits/cAuthorClassifier.h>
+#include <SP/Traits/cBaseColorClassifier.h>
+#include <SP/Traits/cBlockTypePercentClassifier.h>
+#include <SP/Traits/cEditorPartCount.h>
+#include <SP/Traits/cEditorRigBlockType.h>
+#include <SP/Traits/cFeedClassifier.h>
+#include <SP/Traits/cRegionColorClassifier.h>
+#include <SP/Traits/cRigBlockTag.h>
+#include <SP/Traits/cTallnessClassifier.h>
+#include <SP/Traits/cTextureClassifier.h>
+#include <SP/Traits/cTextureTag.h>
+#include <SP/Traits/cRigBlockTag_BlockKey.h>
+#include <SP/Traits/cRigBlockTag_BlockKeyHash.h>
+// stage 1b (neighbour/namespace heuristic, verify by build)
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cAuthorClassifier_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cBaseColorClassifier_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cBlockTypePercentClassifier_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cEditorPartCount_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cEditorRigBlockType_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cFeedClassifier_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cRegionColorClassifier_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cRigBlockTag_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cTallnessClassifier_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cTextureClassifier_.h>
+#include <SP/Traits/ClassifierFactoryFunction_SP__Traits__cTextureTag_.h>
+#include <SP/Traits/DistanceType.h>
+#include <SP/Traits/IClassifierFactoryFunction.h>
+#include <SP/Traits/ManhattanDistance.h>
+#include <SP/Traits/MutliModeDistance.h>
+#include <SP/Traits/cClassifierFactory.h>
+#include <SP/Traits/cFeatureVector.h>
+#include <SP/Traits/cIClassifier.h>
+#include <SP/Traits/cID.h>
+#include <SP/Traits/cIMatchTuning.h>
+#include <SP/Traits/cSwatchColorLookup.h>

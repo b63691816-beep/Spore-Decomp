@@ -1,0 +1,32 @@
+#pragma once
+#include "MatrixRow.h"
+namespace eastl { class allocator; }
+namespace eastl { class less_int_; }
+#include "eastl/less_int_.h"
+#include "eastl/pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData_____.h"
+#include "eastl/rbtree_int_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData______ea_62244dfb.h"
+#include "eastl/rbtree_iterator_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData____f1f3ef74.h"
+#include "eastl/use_first_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData_______.h"
+// Generated from App1.pdb TPI stream - type_index=0x56353, size=0x1c
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class map_int_MatrixRow_EA__UTFWinControls__IWinGrid__CellData____eastl__less_int__eastl__allocator_ : public eastl::rbtree_int_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData______eastl__less_int__eastl__allocator_eastl__use_first_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________1_1_
+    {
+    public:
+        map_int_MatrixRow_EA__UTFWinControls__IWinGrid__CellData____eastl__less_int__eastl__allocator_(const eastl::map_int_MatrixRow_EA__UTFWinControls__IWinGrid__CellData____eastl__less_int__eastl__allocator_ *);
+        map_int_MatrixRow_EA__UTFWinControls__IWinGrid__CellData____eastl__less_int__eastl__allocator_(const eastl::less_int_ *, const eastl::allocator *);
+        map_int_MatrixRow_EA__UTFWinControls__IWinGrid__CellData____eastl__less_int__eastl__allocator_(const eastl::allocator *);
+        eastl::rbtree_iterator_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData______eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________ erase(eastl::rbtree_iterator_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData______eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________, eastl::rbtree_iterator_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData______eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________);
+        eastl::rbtree_iterator_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData______eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________ erase(eastl::rbtree_iterator_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData______eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________);
+        unsigned int erase(const int *);
+        unsigned int count(const int *);
+        eastl::pair<eastl::rbtree_iterator_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData______eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________,eastl::rbtree_iterator_eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData______eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________eastl__pair_int_const__MatrixRow_EA__UTFWinControls__IWinGrid__CellData________ > equal_range(const int *);
+        MatrixRow<EA::UTFWinControls::IWinGrid::CellData *> * operator[](const int *);
+        ~map_int_MatrixRow_EA__UTFWinControls__IWinGrid__CellData____eastl__less_int__eastl__allocator_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(map_int_MatrixRow_EA__UTFWinControls__IWinGrid__CellData____eastl__less_int__eastl__allocator_) == 0x1c, "eastl::map_int_MatrixRow_EA__UTFWinControls__IWinGrid__CellData____eastl__less_int__eastl__allocator_ size mismatch vs pre-release PDB");
+}

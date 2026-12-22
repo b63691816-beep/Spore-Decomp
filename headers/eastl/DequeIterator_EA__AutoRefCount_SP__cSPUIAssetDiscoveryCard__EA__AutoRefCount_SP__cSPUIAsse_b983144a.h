@@ -1,0 +1,47 @@
+#pragma once
+namespace EA { class AutoRefCount_SP__cSPUIAssetDiscoveryCard_; }
+#include "EA/AutoRefCount_SP__cSPUIAssetDiscoveryCard_.h"
+#include "eastl/integral_constant_bool_0_.h"
+#include "eastl/integral_constant_bool_1_.h"
+// Generated from App1.pdb TPI stream - type_index=0x1a984, size=0x10
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_
+    {
+        class Decrement
+        {
+        };
+        class Increment
+        {
+        };
+
+    public:
+        EA::AutoRefCount_SP__cSPUIAssetDiscoveryCard_ * mpCurrent;  // 0x0
+        EA::AutoRefCount_SP__cSPUIAssetDiscoveryCard_ * mpBegin;  // 0x4
+        EA::AutoRefCount_SP__cSPUIAssetDiscoveryCard_ * mpEnd;  // 0x8
+        EA::AutoRefCount_SP__cSPUIAssetDiscoveryCard_ * * mpCurrentArrayPtr;  // 0xc
+        DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_(const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_::Decrement);
+        DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_(const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_::Increment);
+        DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_(const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *);
+        DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_(EA::AutoRefCount_SP__cSPUIAssetDiscoveryCard_ * *, EA::AutoRefCount_SP__cSPUIAssetDiscoveryCard_ *);
+        DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_();
+        EA::AutoRefCount_SP__cSPUIAssetDiscoveryCard_ * operator->();
+        EA::AutoRefCount_SP__cSPUIAssetDiscoveryCard_ * operator*();
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ operator++(int);
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ * operator++();
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ operator--(int);
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ * operator--();
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ * operator+=(int);
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ * operator-=(int);
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ operator+(int);
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ operator-(int);
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ copy(const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, eastl::integral_constant_bool_0_);
+        eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ copy(const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, eastl::integral_constant_bool_1_);
+        void copy_backward(const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, eastl::integral_constant_bool_0_);
+        void copy_backward(const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, const eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ *, eastl::integral_constant_bool_1_);
+        void SetSubarray(EA::AutoRefCount_SP__cSPUIAssetDiscoveryCard_ * *);
+    };
+
+    static_assert(sizeof(DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_) == 0x10, "eastl::DequeIterator_EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard__EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____EA__AutoRefCount_SP__cSPUIAssetDiscoveryCard____64_ size mismatch vs pre-release PDB");
+}

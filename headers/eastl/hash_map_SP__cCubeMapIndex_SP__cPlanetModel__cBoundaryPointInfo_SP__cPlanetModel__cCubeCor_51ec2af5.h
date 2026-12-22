@@ -1,0 +1,26 @@
+#pragma once
+#include "SP/cPlanetModel_cBoundaryPointInfo.h"
+namespace SP { class cCubeMapIndex; }
+namespace eastl { class fixed_hashtable_allocator_513_36_2048_4_0_1_; }
+#include "eastl/fixed_hashtable_allocator_513_36_2048_4_0_1_.h"
+#include "eastl/hashtable_SP__cCubeMapIndex_eastl__pair_SP__cCubeMapIndex_const__SP__cPlanetModel__cBounda_96a34cc7.h"
+#include "eastl/pair_SP__cCubeMapIndex_const__SP__cPlanetModel__cBoundaryPointInfo_.h"
+#include "eastl/use_first_eastl__pair_SP__cCubeMapIndex_const__SP__cPlanetModel__cBoundaryPointInfo___.h"
+// Generated from App1.pdb TPI stream - type_index=0x4fa3, size=0x34
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_SP__cCubeMapIndex_SP__cPlanetModel__cBoundaryPointInfo_SP__cPlanetModel__cCubeCornerHash_SP__cPlanetModel__cCubeMapIndexEqual_eastl__fixed_hashtable_allocator_513_36_2048_4_0_1__0_ : public eastl::hashtable_SP__cCubeMapIndex_eastl__pair_SP__cCubeMapIndex_const__SP__cPlanetModel__cBoundaryPointInfo__eastl__fixed_hashtable_allocator_513_36_2048_4_0_1__eastl__use_first_eastl__pair_SP__cCubeMapIndex_const__SP__cPlanetModel__cBoundaryPointInfo____SP__cPlanetModel__cCubeMapIndexEqual_SP__cPlanetModel__cCubeCornerHash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_SP__cCubeMapIndex_SP__cPlanetModel__cBoundaryPointInfo_SP__cPlanetModel__cCubeCornerHash_SP__cPlanetModel__cCubeMapIndexEqual_eastl__fixed_hashtable_allocator_513_36_2048_4_0_1__0_(const eastl::hash_map_SP__cCubeMapIndex_SP__cPlanetModel__cBoundaryPointInfo_SP__cPlanetModel__cCubeCornerHash_SP__cPlanetModel__cCubeMapIndexEqual_eastl__fixed_hashtable_allocator_513_36_2048_4_0_1__0_ *);
+        hash_map_SP__cCubeMapIndex_SP__cPlanetModel__cBoundaryPointInfo_SP__cPlanetModel__cCubeCornerHash_SP__cPlanetModel__cCubeMapIndexEqual_eastl__fixed_hashtable_allocator_513_36_2048_4_0_1__0_(unsigned int, const SP::cPlanetModel_cCubeCornerHash *, const SP::cPlanetModel_cCubeMapIndexEqual *, const eastl::fixed_hashtable_allocator_513_36_2048_4_0_1_ *);
+        hash_map_SP__cCubeMapIndex_SP__cPlanetModel__cBoundaryPointInfo_SP__cPlanetModel__cCubeCornerHash_SP__cPlanetModel__cCubeMapIndexEqual_eastl__fixed_hashtable_allocator_513_36_2048_4_0_1__0_(const eastl::fixed_hashtable_allocator_513_36_2048_4_0_1_ *);
+        SP::cPlanetModel_cBoundaryPointInfo * operator[](const SP::cCubeMapIndex *);
+        ~hash_map_SP__cCubeMapIndex_SP__cPlanetModel__cBoundaryPointInfo_SP__cPlanetModel__cCubeCornerHash_SP__cPlanetModel__cCubeMapIndexEqual_eastl__fixed_hashtable_allocator_513_36_2048_4_0_1__0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_SP__cCubeMapIndex_SP__cPlanetModel__cBoundaryPointInfo_SP__cPlanetModel__cCubeCornerHash_SP__cPlanetModel__cCubeMapIndexEqual_eastl__fixed_hashtable_allocator_513_36_2048_4_0_1__0_) == 0x34, "eastl::hash_map_SP__cCubeMapIndex_SP__cPlanetModel__cBoundaryPointInfo_SP__cPlanetModel__cCubeCornerHash_SP__cPlanetModel__cCubeMapIndexEqual_eastl__fixed_hashtable_allocator_513_36_2048_4_0_1__0_ size mismatch vs pre-release PDB");
+}

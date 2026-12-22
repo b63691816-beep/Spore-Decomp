@@ -1,0 +1,17 @@
+#pragma once
+namespace eastl { class pair_eastl__pair_enum_EA__Variant__eOperationId_unsigned_short__const__bool____cdecl___enum_EA__Variant__eOperationId_EA__Variant___EA__Variant_const_____int_EA__Variant_____int__; }
+namespace eastl { class pair_enum_EA__Variant__eOperationId_unsigned_short_; }
+#include "eastl/pair_eastl__pair_enum_EA__Variant__eOperationId_unsigned_short__const__bool____cdecl___enu_b4fb0094.h"
+#include "eastl/pair_enum_EA__Variant__eOperationId_unsigned_short_.h"
+// Generated from App1.pdb TPI stream - type_index=0x5506e, size=0x1
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class use_first_eastl__pair_eastl__pair_enum_EA__Variant__eOperationId_unsigned_short__const__bool____cdecl___enum_EA__Variant__eOperationId_EA__Variant___EA__Variant_const_____int_EA__Variant_____int____
+    {
+    public:
+        const eastl::pair_enum_EA__Variant__eOperationId_unsigned_short_ * operator()(const eastl::pair_eastl__pair_enum_EA__Variant__eOperationId_unsigned_short__const__bool____cdecl___enum_EA__Variant__eOperationId_EA__Variant___EA__Variant_const_____int_EA__Variant_____int__ *);
+    };
+
+    static_assert(sizeof(use_first_eastl__pair_eastl__pair_enum_EA__Variant__eOperationId_unsigned_short__const__bool____cdecl___enum_EA__Variant__eOperationId_EA__Variant___EA__Variant_const_____int_EA__Variant_____int____) == 0x1, "eastl::use_first_eastl__pair_eastl__pair_enum_EA__Variant__eOperationId_unsigned_short__const__bool____cdecl___enum_EA__Variant__eOperationId_EA__Variant___EA__Variant_const_____int_EA__Variant_____int____ size mismatch vs pre-release PDB");
+}

@@ -1,0 +1,6 @@
+// bridge: stage 1b
+#include <eastl/stack_EA__ArgScript__cIParser___eastl__vector_EA__ArgScript__cIParser___eastl__sp_vector_a_2f8e64fc.h>
+#include <eastl/stack_SP__SphereTreeNode___eastl__vector_SP__SphereTreeNode___eastl__sp_vector_allocator___.h>
+#include <eastl/stack_float_eastl__vector_float_eastl__sp_vector_allocator___.h>
+#include <eastl/stack_int_eastl__vector_int_eastl__sp_vector_allocator___.h>
+#include <eastl/stack_unsigned_int_eastl__vector_unsigned_int_eastl__sp_vector_allocator___.h>

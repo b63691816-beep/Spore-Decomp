@@ -1,0 +1,28 @@
+#pragma once
+namespace eastl { class equal_to_unsigned___int64_; }
+namespace eastl { class fixed_hashtable_allocator_258_24_256_8_0_1_; }
+namespace eastl { class hash_unsigned___int64_; }
+#include "EA/AutoRefCount_SP__Obstacle_.h"
+#include "eastl/equal_to_unsigned___int64_.h"
+#include "eastl/fixed_hashtable_allocator_258_24_256_8_0_1_.h"
+#include "eastl/hash_unsigned___int64_.h"
+#include "eastl/hashtable_unsigned___int64_eastl__pair_unsigned___int64_const__EA__AutoRefCount_SP__Obstac_660b19f4.h"
+#include "eastl/pair_unsigned___int64_const__EA__AutoRefCount_SP__Obstacle___.h"
+#include "eastl/use_first_eastl__pair_unsigned___int64_const__EA__AutoRefCount_SP__Obstacle_____.h"
+// Generated from App1.pdb TPI stream - type_index=0xd8ac, size=0x34
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_multimap_unsigned___int64_EA__AutoRefCount_SP__Obstacle__eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__eastl__fixed_hashtable_allocator_258_24_256_8_0_1__0_ : public eastl::hashtable_unsigned___int64_eastl__pair_unsigned___int64_const__EA__AutoRefCount_SP__Obstacle____eastl__fixed_hashtable_allocator_258_24_256_8_0_1__eastl__use_first_eastl__pair_unsigned___int64_const__EA__AutoRefCount_SP__Obstacle______eastl__equal_to_unsigned___int64__eastl__hash_unsigned___int64__eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_0_
+    {
+    public:
+        hash_multimap_unsigned___int64_EA__AutoRefCount_SP__Obstacle__eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__eastl__fixed_hashtable_allocator_258_24_256_8_0_1__0_(const eastl::hash_multimap_unsigned___int64_EA__AutoRefCount_SP__Obstacle__eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__eastl__fixed_hashtable_allocator_258_24_256_8_0_1__0_ *);
+        hash_multimap_unsigned___int64_EA__AutoRefCount_SP__Obstacle__eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__eastl__fixed_hashtable_allocator_258_24_256_8_0_1__0_(unsigned int, const eastl::hash_unsigned___int64_ *, const eastl::equal_to_unsigned___int64_ *, const eastl::fixed_hashtable_allocator_258_24_256_8_0_1_ *);
+        hash_multimap_unsigned___int64_EA__AutoRefCount_SP__Obstacle__eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__eastl__fixed_hashtable_allocator_258_24_256_8_0_1__0_(const eastl::fixed_hashtable_allocator_258_24_256_8_0_1_ *);
+        ~hash_multimap_unsigned___int64_EA__AutoRefCount_SP__Obstacle__eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__eastl__fixed_hashtable_allocator_258_24_256_8_0_1__0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_multimap_unsigned___int64_EA__AutoRefCount_SP__Obstacle__eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__eastl__fixed_hashtable_allocator_258_24_256_8_0_1__0_) == 0x34, "eastl::hash_multimap_unsigned___int64_EA__AutoRefCount_SP__Obstacle__eastl__hash_unsigned___int64__eastl__equal_to_unsigned___int64__eastl__fixed_hashtable_allocator_258_24_256_8_0_1__0_ size mismatch vs pre-release PDB");
+}

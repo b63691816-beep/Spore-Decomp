@@ -1,0 +1,22 @@
+// bridge: stage 1b
+#include <eastl/copy_backward_generic_iterator_0_0_.h>
+#include <eastl/copy_backward_generic_iterator_0_1_.h>
+#include <eastl/copy_backward_generic_iterator_1_0_.h>
+#include <eastl/copy_backward_generic_iterator_1_1_.h>
+#include <eastl/copy_backward_impl_0_std__bidirectional_iterator_tag_.h>
+#include <eastl/copy_backward_impl_0_std__random_access_iterator_tag_.h>
+#include <eastl/copy_backward_impl_1_std__random_access_iterator_tag_.h>
+#include <eastl/copy_generic_iterator_0_0_.h>
+#include <eastl/copy_generic_iterator_0_1_.h>
+#include <eastl/copy_generic_iterator_1_0_.h>
+#include <eastl/copy_generic_iterator_1_1_.h>
+#include <eastl/copy_impl_0_std__bidirectional_iterator_tag_.h>
+#include <eastl/copy_impl_0_std__random_access_iterator_tag_.h>
+#include <eastl/copy_impl_1_std__random_access_iterator_tag_.h>
+#include <eastl/fill_imp_0_.h>
+#include <eastl/fill_imp_1_.h>
+#include <eastl/fill_n_imp_0_.h>
+#include <eastl/fill_n_imp_1_.h>
+#include <eastl/insert_iterator_eastl__vector_float_eastl__sp_vector_allocator___.h>
+#include <eastl/insert_iterator_eastl__vector_int_eastl__sp_vector_allocator___.h>
+#include <eastl/insert_iterator_eastl__vector_set_unsigned_int_eastl__less_unsigned_int__eastl__allocator__cac8f22d.h>

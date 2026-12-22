@@ -1,0 +1,20 @@
+#pragma once
+namespace eastl { class hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0_; }
+#include "eastl/hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0_.h"
+#include "eastl/pair_unsigned___int64_const__unsigned___int64_.h"
+// Generated from App1.pdb TPI stream - type_index=0x3b8ca, size=0x10
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0__eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0___
+    {
+    public:
+        eastl::hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0_ first;  // 0x0
+        eastl::hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0_ second;  // 0x8
+        pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0__eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0___(const eastl::pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0__eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0___ *);
+        pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0__eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0___(const eastl::hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0_ *, const eastl::hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0_ *);
+        pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0__eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0___();
+    };
+
+    static_assert(sizeof(pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0__eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0___) == 0x10, "eastl::pair_eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0__eastl__hashtable_iterator_eastl__pair_unsigned___int64_const__unsigned___int64__0_0___ size mismatch vs pre-release PDB");
+}

@@ -1,0 +1,26 @@
+#pragma once
+#include "EA/Trace/TempTraceHelperMap_ReportingLocationHash.h"
+namespace EA { namespace Trace { class ReportingLocation; }}
+namespace EA { namespace Trace { class TraceHelper; }}
+namespace eastl { class allocator; }
+#include "eastl/hashtable_EA__Trace__ReportingLocation_eastl__pair_EA__Trace__ReportingLocation_const__EA__bc3d719d.h"
+#include "eastl/pair_EA__Trace__ReportingLocation_const__EA__Trace__TraceHelper___.h"
+#include "eastl/use_first_eastl__pair_EA__Trace__ReportingLocation_const__EA__Trace__TraceHelper_____.h"
+// Generated from App1.pdb TPI stream - type_index=0x1651a, size=0x20
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace eastl {
+    class hash_map_EA__Trace__ReportingLocation_EA__Trace__TraceHelper___EA__Trace__TempTraceHelperMap__ReportingLocationHash_EA__Trace__TempTraceHelperMap__ReportingLocationHash_eastl__allocator_0_ : public eastl::hashtable_EA__Trace__ReportingLocation_eastl__pair_EA__Trace__ReportingLocation_const__EA__Trace__TraceHelper____eastl__allocator_eastl__use_first_eastl__pair_EA__Trace__ReportingLocation_const__EA__Trace__TraceHelper______EA__Trace__TempTraceHelperMap__ReportingLocationHash_EA__Trace__TempTraceHelperMap__ReportingLocationHash_eastl__mod_range_hashing_eastl__default_ranged_hash_eastl__prime_rehash_policy_0_1_1_
+    {
+    public:
+        hash_map_EA__Trace__ReportingLocation_EA__Trace__TraceHelper___EA__Trace__TempTraceHelperMap__ReportingLocationHash_EA__Trace__TempTraceHelperMap__ReportingLocationHash_eastl__allocator_0_(const eastl::hash_map_EA__Trace__ReportingLocation_EA__Trace__TraceHelper___EA__Trace__TempTraceHelperMap__ReportingLocationHash_EA__Trace__TempTraceHelperMap__ReportingLocationHash_eastl__allocator_0_ *);
+        hash_map_EA__Trace__ReportingLocation_EA__Trace__TraceHelper___EA__Trace__TempTraceHelperMap__ReportingLocationHash_EA__Trace__TempTraceHelperMap__ReportingLocationHash_eastl__allocator_0_(unsigned int, const EA::Trace::TempTraceHelperMap_ReportingLocationHash *, const EA::Trace::TempTraceHelperMap_ReportingLocationHash *, const eastl::allocator *);
+        hash_map_EA__Trace__ReportingLocation_EA__Trace__TraceHelper___EA__Trace__TempTraceHelperMap__ReportingLocationHash_EA__Trace__TempTraceHelperMap__ReportingLocationHash_eastl__allocator_0_(const eastl::allocator *);
+        EA::Trace::TraceHelper * * operator[](const EA::Trace::ReportingLocation *);
+        ~hash_map_EA__Trace__ReportingLocation_EA__Trace__TraceHelper___EA__Trace__TempTraceHelperMap__ReportingLocationHash_EA__Trace__TempTraceHelperMap__ReportingLocationHash_eastl__allocator_0_();
+        void __dflt_ctor_closure();
+        // __vecDelDtor: compiler-generated in MSVC, not declared
+    };
+
+    static_assert(sizeof(hash_map_EA__Trace__ReportingLocation_EA__Trace__TraceHelper___EA__Trace__TempTraceHelperMap__ReportingLocationHash_EA__Trace__TempTraceHelperMap__ReportingLocationHash_eastl__allocator_0_) == 0x20, "eastl::hash_map_EA__Trace__ReportingLocation_EA__Trace__TraceHelper___EA__Trace__TempTraceHelperMap__ReportingLocationHash_EA__Trace__TempTraceHelperMap__ReportingLocationHash_eastl__allocator_0_ size mismatch vs pre-release PDB");
+}

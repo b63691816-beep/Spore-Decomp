@@ -1,0 +1,47 @@
+#pragma once
+#include "SP/cBreakpointFileNameHash.h"
+#include "eastl/mod_range_hashing.h"
+namespace eastl { class default_ranged_hash; }
+namespace eastl { class hash_node_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____0_; }
+namespace eastl { class use_first_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0_____; }
+#include "eastl/equal_to_int_.h"
+#include "eastl/hash_int_.h"
+#include "eastl/hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0_.h"
+#include "eastl/hash_node_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__ha_70b8eaa8.h"
+#include "eastl/pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__eq_c4c97c5f.h"
+#include "eastl/use_first_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__ha_b91bbb55.h"
+// Generated from App1.pdb TPI stream - type_index=0x33ca1, size=0x4
+// Pre-release build (cm4-build312) authentic layout - NOT retail/GA ModAPI data.
+
+namespace SP {
+    class cBreakpointFileNameHash;
+}
+namespace eastl {
+    class mod_range_hashing;
+}
+
+namespace eastl {
+    class hash_code_base_char_const___eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____eastl__use_first_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0______SP__cBreakpointFileNameHash_SP__cBreakpointFileNameHash_eastl__mod_range_hashing_eastl__default_ranged_hash_0_
+    {
+    protected:
+        eastl::use_first_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0_____ mExtractKey;  // 0x0
+        SP::cBreakpointFileNameHash mEqual;  // 0x1
+        SP::cBreakpointFileNameHash m_h1;  // 0x2
+        eastl::mod_range_hashing m_h2;  // 0x3
+    public:
+        SP::cBreakpointFileNameHash hash_function();
+        SP::cBreakpointFileNameHash equal_function();
+    protected:
+        hash_code_base_char_const___eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____eastl__use_first_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0______SP__cBreakpointFileNameHash_SP__cBreakpointFileNameHash_eastl__mod_range_hashing_eastl__default_ranged_hash_0_(const eastl::use_first_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0_____ *, const SP::cBreakpointFileNameHash *, const SP::cBreakpointFileNameHash *, const eastl::mod_range_hashing *, const eastl::default_ranged_hash *);
+        unsigned int get_hash_code(const char * *);
+        unsigned int bucket_index(const eastl::hash_node_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____0_ *, unsigned int);
+        unsigned int bucket_index(const char * *, unsigned int, unsigned int);
+        unsigned int bucket_index(unsigned int, unsigned int);
+        bool8 compare(const char * *, unsigned int, eastl::hash_node_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____0_ *);
+        void copy_code(eastl::hash_node_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____0_ *, const eastl::hash_node_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____0_ *);
+        void set_code(eastl::hash_node_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____0_ *, unsigned int);
+        void base_swap(eastl::hash_code_base_char_const___eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____eastl__use_first_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0______SP__cBreakpointFileNameHash_SP__cBreakpointFileNameHash_eastl__mod_range_hashing_eastl__default_ranged_hash_0_ *);
+    };
+
+    static_assert(sizeof(hash_code_base_char_const___eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____eastl__use_first_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0______SP__cBreakpointFileNameHash_SP__cBreakpointFileNameHash_eastl__mod_range_hashing_eastl__default_ranged_hash_0_) == 0x4, "eastl::hash_code_base_char_const___eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0____eastl__use_first_eastl__pair_char_const___const_eastl__hash_map_int_SP__cBreakpointInfo_eastl__hash_int__eastl__equal_to_int__eastl__allocator_0______SP__cBreakpointFileNameHash_SP__cBreakpointFileNameHash_eastl__mod_range_hashing_eastl__default_ranged_hash_0_ size mismatch vs pre-release PDB");
+}

@@ -1,0 +1,42 @@
+#pragma once
+// Generated from App1.pdb TPI stream - type_index=0x27604
+
+namespace SP {
+    enum eEditInputCommands {
+        kTestMessageServer = 22858434,
+        kCommandUpdateGameplayPropertiesWindow = 63998238,
+        kCommandEditMoveObject = 19337067,
+        kCommandEditSelectObject = 19339574,
+        kCommandEditHoverObject = 19350331,
+        kCommandEditRotateObject = 19392396,
+        kCommandEditStartRotatingObject = 19393693,
+        kCommandDropObject = 20346038,
+        kCommandAddNoun = 45067032,
+        kCommandAddTemplate = 61368918,
+        kCommandAddRule = 61368919,
+        kCommandDrawPath = 83250269,
+        kCommandDeleteObject = 20431879,
+        kCommandCopy = -1296405797,
+        kCommandPaste = 314206952,
+        kCommandManipulateObject = 20437246,
+        kCommandEditSpecies = 39273075,
+        kCommandDoAddNoun = 45067015,
+        kCommandDoAddRule = 61368974,
+        kCommandDoDrawPath = 83251321,
+        kCommandDoPaste = 1387951181,
+        kCommandDoAddTemplate = 850997645,
+        kCommandDoDeleteObject = 20448121,
+        kCommandCameraTrackMouse = 22590043,
+        kCommandSelectObjectModel = 22590044,
+        kCommandShowObjectMenu = 38054564,
+        kCommandTrigger = 43268767,
+        kCommandRotateClockwise = -1296388475,
+        kCommandRotateCounterclockwise = -1833259365,
+        kCommandRulerClick = 30144921,
+        kCommandRulerMove = 30144922,
+        kCommandAbortInput = 44456825,
+        kCommandUpdateSelect = 14913908,
+        kCommandStartSelect = 15078847,
+        kCommandEndSelect = 16543547,
+    };
+}
