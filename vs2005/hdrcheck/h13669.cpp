@@ -1,2 +1,0 @@
-// eastl/vector_EA__Text__BmpTextureInfo___eastl__fixed_vector_allocator_4_4_4_0_1___.h
-#include "eastl/vector_EA__Text__BmpTextureInfo___eastl__fixed_vector_allocator_4_4_4_0_1___.h"

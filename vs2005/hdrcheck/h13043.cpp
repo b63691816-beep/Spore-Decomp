@@ -1,2 +1,0 @@
-// eastl/stack_float_eastl__vector_float_eastl__sp_vector_allocator___.h
-#include "eastl/stack_float_eastl__vector_float_eastl__sp_vector_allocator___.h"

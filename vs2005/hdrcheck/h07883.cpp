@@ -1,2 +1,0 @@
-// eastl/binary_function_eastl__pair_SP__Traits__cID_SP__Traits__cAnnotation__eastl__pair_SP__Trait_114ea546.h
-#include "eastl/binary_function_eastl__pair_SP__Traits__cID_SP__Traits__cAnnotation__eastl__pair_SP__Trait_114ea546.h"

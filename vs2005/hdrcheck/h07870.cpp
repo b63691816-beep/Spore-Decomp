@@ -1,2 +1,0 @@
-// eastl/binary_function_cSPVector3_const___cSPVector3_const___bool_.h
-#include "eastl/binary_function_cSPVector3_const___cSPVector3_const___bool_.h"

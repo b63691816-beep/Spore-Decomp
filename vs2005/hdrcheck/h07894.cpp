@@ -1,2 +1,0 @@
-// eastl/binary_function_eastl__pair_int_SP__cCollisionSound__eastl__pair_int_SP__cCollisionSound__bool_.h
-#include "eastl/binary_function_eastl__pair_int_SP__cCollisionSound__eastl__pair_int_SP__cCollisionSound__bool_.h"

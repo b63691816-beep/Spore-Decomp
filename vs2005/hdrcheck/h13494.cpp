@@ -1,2 +1,0 @@
-// eastl/vector_EA__AutoRefCount_EA__Swarm__cDescription__eastl__sp_vector_allocator_.h
-#include "eastl/vector_EA__AutoRefCount_EA__Swarm__cDescription__eastl__sp_vector_allocator_.h"

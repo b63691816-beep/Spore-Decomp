@@ -1,2 +1,0 @@
-// SP/cSPToolStrategy/RegisterToolClasses/__l43/cCOMFactory_SP_SimulatorcSPDefaultProjectileWeapon0.h
-#include "SP/cSPToolStrategy/RegisterToolClasses/__l43/cCOMFactory_SP_SimulatorcSPDefaultProjectileWeapon0.h"

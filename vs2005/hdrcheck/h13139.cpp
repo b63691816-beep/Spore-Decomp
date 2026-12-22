@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_EA__Text__GlyphCache__GlyphInfo_const__EA__Text__GlyphTextureInfo___.h
-#include "eastl/use_first_eastl__pair_EA__Text__GlyphCache__GlyphInfo_const__EA__Text__GlyphTextureInfo___.h"

@@ -1,2 +1,0 @@
-// eastl/unary_function_SP__cSPCreatureAnimal__cInventoryItemSlot_bool_.h
-#include "eastl/unary_function_SP__cSPCreatureAnimal__cInventoryItemSlot_bool_.h"

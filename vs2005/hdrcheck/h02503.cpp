@@ -1,2 +1,0 @@
-// EA/UTFWin/SerBaseAdapter_EA__UTFWinControls__WinMessageBox_EA__UTFWinControls__WinDialog_.h
-#include "EA/UTFWin/SerBaseAdapter_EA__UTFWinControls__WinMessageBox_EA__UTFWinControls__WinDialog_.h"

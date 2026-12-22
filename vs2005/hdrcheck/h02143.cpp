@@ -1,2 +1,0 @@
-// EA/Text/Lexer/MatchExpression_EA__Text__Lexer__Alternative_EA__Text__Lexer__Alternative_EA__Text__Lexer__fdc9ba2c.h
-#include "EA/Text/Lexer/MatchExpression_EA__Text__Lexer__Alternative_EA__Text__Lexer__Alternative_EA__Text__Lexer__fdc9ba2c.h"

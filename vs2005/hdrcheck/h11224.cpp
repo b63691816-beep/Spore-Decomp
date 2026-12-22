@@ -1,2 +1,0 @@
-// eastl/pair_eastl__hashtable_iterator_eastl__pair_unsigned_short_const__EA__Text__BmpGlyphMetrics_1140ac71.h
-#include "eastl/pair_eastl__hashtable_iterator_eastl__pair_unsigned_short_const__EA__Text__BmpGlyphMetrics_1140ac71.h"

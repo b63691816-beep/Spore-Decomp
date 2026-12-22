@@ -1,2 +1,0 @@
-// eastl/pair_EA__Locale__LocaleFormatter__FormatElement_const___EA__Locale__LocaleFormatter__Forma_bf13656d.h
-#include "eastl/pair_EA__Locale__LocaleFormatter__FormatElement_const___EA__Locale__LocaleFormatter__Forma_bf13656d.h"

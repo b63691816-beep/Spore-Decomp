@@ -1,2 +1,0 @@
-// SP/cSPToolStrategy/RegisterToolClasses/__l83/cCOMFactory_SP_SimulatorcSPArtilleryWeaponStrategy0.h
-#include "SP/cSPToolStrategy/RegisterToolClasses/__l83/cCOMFactory_SP_SimulatorcSPArtilleryWeaponStrategy0.h"

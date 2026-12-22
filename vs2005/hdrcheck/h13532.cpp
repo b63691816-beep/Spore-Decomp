@@ -1,2 +1,0 @@
-// eastl/vector_EA__AutoRefCount_SP__cGameBundle__eastl__sp_vector_allocator_.h
-#include "eastl/vector_EA__AutoRefCount_SP__cGameBundle__eastl__sp_vector_allocator_.h"

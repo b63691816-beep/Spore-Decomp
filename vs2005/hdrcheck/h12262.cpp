@@ -1,2 +1,0 @@
-// eastl/rbtree_iterator_eastl__pair_cSPColorRGB_const__float__eastl__pair_cSPColorRGB_const__float_898edf7b.h
-#include "eastl/rbtree_iterator_eastl__pair_cSPColorRGB_const__float__eastl__pair_cSPColorRGB_const__float_898edf7b.h"

@@ -1,2 +1,0 @@
-// eastl/rb_base_cSPColorRGB_eastl__pair_cSPColorRGB_const__float__eastl__less_cSPColorRGB__eastl___77636f30.h
-#include "eastl/rb_base_cSPColorRGB_eastl__pair_cSPColorRGB_const__float__eastl__less_cSPColorRGB__eastl___77636f30.h"

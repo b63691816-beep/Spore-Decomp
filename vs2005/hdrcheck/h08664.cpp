@@ -1,2 +1,0 @@
-// eastl/generic_iterator_EA__UTFWin__IAnimationPath2D__PathVertex_const___void_.h
-#include "eastl/generic_iterator_EA__UTFWin__IAnimationPath2D__PathVertex_const___void_.h"

@@ -1,2 +1,0 @@
-// eastl/vector_nSPCreatureAnim__animation_instance_data__event_record_eastl__sp_vector_allocator_.h
-#include "eastl/vector_nSPCreatureAnim__animation_instance_data__event_record_eastl__sp_vector_allocator_.h"

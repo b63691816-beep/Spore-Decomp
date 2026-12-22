@@ -1,2 +1,0 @@
-// eastl/type_select_1_eastl__pair_eastl__hashtable_iterator_eastl__pair_EA__Text__GlyphCache__Glyp_a423722b.h
-#include "eastl/type_select_1_eastl__pair_eastl__hashtable_iterator_eastl__pair_EA__Text__GlyphCache__Glyp_a423722b.h"

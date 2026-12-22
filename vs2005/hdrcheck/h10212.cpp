@@ -1,2 +1,0 @@
-// eastl/intrusive_hashtable_iterator_base_EA__XHTML__Resource__ResourceCache__ResourceCacheEntry_.h
-#include "eastl/intrusive_hashtable_iterator_base_EA__XHTML__Resource__ResourceCache__ResourceCacheEntry_.h"

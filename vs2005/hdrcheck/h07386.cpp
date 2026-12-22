@@ -1,2 +1,0 @@
-// eastl/VectorBase_eastl__pair_EA__UTFWin__IWindow___int__eastl__allocator_.h
-#include "eastl/VectorBase_eastl__pair_EA__UTFWin__IWindow___int__eastl__allocator_.h"

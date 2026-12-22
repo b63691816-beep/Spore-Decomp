@@ -1,2 +1,0 @@
-// eastl/pair_unsigned_int_const__enum_SP__cSPBadgeManager__eBadgeStatus_.h
-#include "eastl/pair_unsigned_int_const__enum_SP__cSPBadgeManager__eBadgeStatus_.h"

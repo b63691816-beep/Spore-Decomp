@@ -1,2 +1,0 @@
-// EA/UTFWin/SerBaseAdapter_cSPUIBehaviorPredicateWinState_cSPUIBehaviorPredicateBase_.h
-#include "EA/UTFWin/SerBaseAdapter_cSPUIBehaviorPredicateWinState_cSPUIBehaviorPredicateBase_.h"

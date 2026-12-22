@@ -1,2 +1,0 @@
-// eastl/vector_EA__Text__GlyphTextureInfo_eastl__fixed_vector_allocator_20_256_4_0_1___.h
-#include "eastl/vector_EA__Text__GlyphTextureInfo_eastl__fixed_vector_allocator_20_256_4_0_1___.h"

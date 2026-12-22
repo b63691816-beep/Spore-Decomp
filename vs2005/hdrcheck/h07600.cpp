@@ -1,2 +1,0 @@
-// eastl/VectorBase_spstl__slot_vector_entry_SP__cLocalLightingCacheEntry____eastl__allocator_.h
-#include "eastl/VectorBase_spstl__slot_vector_entry_SP__cLocalLightingCacheEntry____eastl__allocator_.h"

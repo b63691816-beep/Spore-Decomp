@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_SP__cSpatialObject___const_cSPVector3___.h
-#include "eastl/use_first_eastl__pair_SP__cSpatialObject___const_cSPVector3___.h"

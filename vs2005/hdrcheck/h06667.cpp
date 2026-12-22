@@ -1,2 +1,0 @@
-// eastl/ListIterator_SP__cSPArchetypesDebugWindow__cImageInfo_SP__cSPArchetypesDebugWindow__cImage_424cf19b.h
-#include "eastl/ListIterator_SP__cSPArchetypesDebugWindow__cImageInfo_SP__cSPArchetypesDebugWindow__cImage_424cf19b.h"

@@ -1,2 +1,0 @@
-// eastl/VectorBase_enum_EA__COM__InterfaceId_eastl__sp_vector_allocator_.h
-#include "eastl/VectorBase_enum_EA__COM__InterfaceId_eastl__sp_vector_allocator_.h"

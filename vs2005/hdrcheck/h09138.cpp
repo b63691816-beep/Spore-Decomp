@@ -1,2 +1,0 @@
-// eastl/hash_code_base_unsigned_short_eastl__pair_unsigned_short_const__EA__Text__PolygonGlyphPtr__e19c9c59.h
-#include "eastl/hash_code_base_unsigned_short_eastl__pair_unsigned_short_const__EA__Text__PolygonGlyphPtr__e19c9c59.h"

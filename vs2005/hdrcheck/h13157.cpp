@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_SP__cLocomotiveObject___const_SP__cMovingFormation__cEntityInfo___.h
-#include "eastl/use_first_eastl__pair_SP__cLocomotiveObject___const_SP__cMovingFormation__cEntityInfo___.h"

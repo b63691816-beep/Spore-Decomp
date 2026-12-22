@@ -1,2 +1,0 @@
-// eastl/generic_iterator_nSPCreatureAnim__creature_body_instance_data___void_.h
-#include "eastl/generic_iterator_nSPCreatureAnim__creature_body_instance_data___void_.h"

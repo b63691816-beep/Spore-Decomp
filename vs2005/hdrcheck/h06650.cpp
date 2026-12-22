@@ -1,2 +1,0 @@
-// eastl/ListIterator_EA__UTFWin__WindowMgr__ModalWindow_EA__UTFWin__WindowMgr__ModalWindow___EA__U_332afc04.h
-#include "eastl/ListIterator_EA__UTFWin__WindowMgr__ModalWindow_EA__UTFWin__WindowMgr__ModalWindow___EA__U_332afc04.h"

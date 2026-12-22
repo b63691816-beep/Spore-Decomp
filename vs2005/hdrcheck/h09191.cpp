@@ -1,2 +1,0 @@
-// eastl/hash_map_SP__tPoliticalIDPair_SP__tTribeRelationshipData_SP__tPoliticalIDHash_eastl__equal_5d82cfee.h
-#include "eastl/hash_map_SP__tPoliticalIDPair_SP__tTribeRelationshipData_SP__tPoliticalIDHash_eastl__equal_5d82cfee.h"

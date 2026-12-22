@@ -1,2 +1,0 @@
-// SP/cSPToolStrategy/RegisterToolClasses/__l88/cCOMFactory_SP_SimulatorcSPPlaceObjectToolStrategy0.h
-#include "SP/cSPToolStrategy/RegisterToolClasses/__l88/cCOMFactory_SP_SimulatorcSPPlaceObjectToolStrategy0.h"

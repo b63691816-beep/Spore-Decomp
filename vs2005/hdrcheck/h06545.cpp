@@ -1,2 +1,0 @@
-// eastl/ListBase_EA__AutoRefCount_SP__cSPCreatureAnimal__spstl__block_allocator_eastl__ListNode_EA_0a7bf5f7.h
-#include "eastl/ListBase_EA__AutoRefCount_SP__cSPCreatureAnimal__spstl__block_allocator_eastl__ListNode_EA_0a7bf5f7.h"

@@ -1,2 +1,0 @@
-// eastl/vector_SP__cMaterialManager__cExternalRef_eastl__fixed_vector_allocator_16_16_4_0_1___.h
-#include "eastl/vector_SP__cMaterialManager__cExternalRef_eastl__fixed_vector_allocator_16_16_4_0_1___.h"

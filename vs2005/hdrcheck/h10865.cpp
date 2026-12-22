@@ -1,2 +1,0 @@
-// eastl/pair_EA__AutoRefCount_SP__cSPCreatureCitizen__const__SP__cTribeDisplayStrategy__cCitizenUIData_.h
-#include "eastl/pair_EA__AutoRefCount_SP__cSPCreatureCitizen__const__SP__cTribeDisplayStrategy__cCitizenUIData_.h"

@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4___.h
-#include "eastl/use_first_eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4___.h"

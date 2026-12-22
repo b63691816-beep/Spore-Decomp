@@ -1,2 +1,0 @@
-// eastl/VectorBase_rw__graphics__IndexBuffer___eastl__sp_vector_allocator_.h
-#include "eastl/VectorBase_rw__graphics__IndexBuffer___eastl__sp_vector_allocator_.h"

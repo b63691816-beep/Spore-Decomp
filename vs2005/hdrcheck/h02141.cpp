@@ -1,2 +1,0 @@
-// EA/Text/Lexer/MatchExpression_EA__Text__Lexer__Alternative_EA__Text__Lexer__Alternative_EA__Text__Lexer__b4d4f886.h
-#include "EA/Text/Lexer/MatchExpression_EA__Text__Lexer__Alternative_EA__Text__Lexer__Alternative_EA__Text__Lexer__b4d4f886.h"

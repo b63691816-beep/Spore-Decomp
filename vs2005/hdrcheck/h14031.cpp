@@ -1,2 +1,0 @@
-// eastl/vector_cSPTransform_eastl__fixed_vector_allocator_56_64_4_0_1___.h
-#include "eastl/vector_cSPTransform_eastl__fixed_vector_allocator_56_64_4_0_1___.h"

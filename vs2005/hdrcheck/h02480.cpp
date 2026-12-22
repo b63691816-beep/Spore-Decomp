@@ -1,2 +1,0 @@
-// EA/UTFWin/SerAliasTypeMarshaller_enum_EA__UTFWinExtras__WinXHTML__tScrollbarEnabled_unsigned_int_.h
-#include "EA/UTFWin/SerAliasTypeMarshaller_enum_EA__UTFWinExtras__WinXHTML__tScrollbarEnabled_unsigned_int_.h"

@@ -1,2 +1,0 @@
-// eastl/VectorBase_SP__cHappinessManager__DEPRECATED__cHappinessEvent___eastl__sp_vector_allocator_.h
-#include "eastl/VectorBase_SP__cHappinessManager__DEPRECATED__cHappinessEvent___eastl__sp_vector_allocator_.h"

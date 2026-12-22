@@ -1,2 +1,0 @@
-// eastl/binary_function_SP__cSPAssetGridEntry_SP__cSPAssetGridEntry_bool_.h
-#include "eastl/binary_function_SP__cSPAssetGridEntry_SP__cSPAssetGridEntry_bool_.h"

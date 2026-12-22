@@ -1,2 +1,0 @@
-// eastl/pair_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int__const_875a0179.h
-#include "eastl/pair_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int__const_875a0179.h"

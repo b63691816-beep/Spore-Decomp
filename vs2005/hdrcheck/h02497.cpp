@@ -1,2 +1,0 @@
-// EA/UTFWin/SerBaseAdapter_EA__UTFWinControls__RelativeNavigator_EA__UTFWinControls__Navigator_.h
-#include "EA/UTFWin/SerBaseAdapter_EA__UTFWinControls__RelativeNavigator_EA__UTFWinControls__Navigator_.h"

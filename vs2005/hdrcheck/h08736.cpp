@@ -1,2 +1,0 @@
-// eastl/generic_iterator_SP__cMaterialManager__cExternalRef___void_.h
-#include "eastl/generic_iterator_SP__cMaterialManager__cExternalRef___void_.h"

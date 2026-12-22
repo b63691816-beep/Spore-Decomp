@@ -1,2 +1,0 @@
-// EA/UTFWin/SerBaseAdapter_cSPUIRotateEffect_EA__UTFWinControls__RotateEffect_.h
-#include "EA/UTFWin/SerBaseAdapter_cSPUIRotateEffect_EA__UTFWinControls__RotateEffect_.h"

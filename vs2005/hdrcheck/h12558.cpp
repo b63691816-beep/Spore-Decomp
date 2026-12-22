@@ -1,2 +1,0 @@
-// eastl/rbtree_node_eastl__pair_int_const__SP__cCreatureDefinition___.h
-#include "eastl/rbtree_node_eastl__pair_int_const__SP__cCreatureDefinition___.h"

@@ -1,2 +1,0 @@
-// eastl/pair_unsigned_int_const__SP__cSPAssetData______cdecl___void__.h
-#include "eastl/pair_unsigned_int_const__SP__cSPAssetData______cdecl___void__.h"

@@ -1,2 +1,0 @@
-// eastl/generic_iterator_EA__Text__Typesetter__RunInfo_const___void_.h
-#include "eastl/generic_iterator_EA__Text__Typesetter__RunInfo_const___void_.h"

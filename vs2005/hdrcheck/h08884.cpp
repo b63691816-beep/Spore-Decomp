@@ -1,2 +1,0 @@
-// eastl/generic_iterator_nSPCreatureAnim__animation_instance_data__event_record___void_.h
-#include "eastl/generic_iterator_nSPCreatureAnim__animation_instance_data__event_record___void_.h"

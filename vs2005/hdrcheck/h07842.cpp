@@ -1,2 +1,0 @@
-// eastl/binary_function_SP__cLocomotiveObject___SP__cLocomotiveObject___bool_.h
-#include "eastl/binary_function_SP__cLocomotiveObject___SP__cLocomotiveObject___bool_.h"

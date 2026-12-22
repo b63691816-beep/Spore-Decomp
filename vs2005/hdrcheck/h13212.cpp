@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect___.h
-#include "eastl/use_first_eastl__pair_eastl__pair_int_int__const__SP__tBuildingLinkEffect___.h"

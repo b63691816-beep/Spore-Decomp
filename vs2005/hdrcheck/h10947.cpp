@@ -1,2 +1,0 @@
-// eastl/pair_EA__Text__Lexer__IStaticDefinition_wchar_t_const__enum_EA__XHTML__Style__PseudoClass__e130fa2c.h
-#include "eastl/pair_EA__Text__Lexer__IStaticDefinition_wchar_t_const__enum_EA__XHTML__Style__PseudoClass__e130fa2c.h"

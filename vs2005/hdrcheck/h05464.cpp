@@ -1,2 +1,0 @@
-// SP/cSPToolStrategy/RegisterToolClasses/__l138/cCOMFactory_SP_SimulatorcSPRallyCallToolStrategy0.h
-#include "SP/cSPToolStrategy/RegisterToolClasses/__l138/cCOMFactory_SP_SimulatorcSPRallyCallToolStrategy0.h"

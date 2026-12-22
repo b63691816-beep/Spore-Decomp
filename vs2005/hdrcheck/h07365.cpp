@@ -1,2 +1,0 @@
-// eastl/VectorBase_char_const___eastl__fixed_vector_allocator_4_32_4_0_0___.h
-#include "eastl/VectorBase_char_const___eastl__fixed_vector_allocator_4_32_4_0_0___.h"

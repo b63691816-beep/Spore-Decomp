@@ -1,2 +1,0 @@
-// eastl/pair_unsigned_int_const__EA__Text__StyleManager__TextStyleEx___.h
-#include "eastl/pair_unsigned_int_const__EA__Text__StyleManager__TextStyleEx___.h"

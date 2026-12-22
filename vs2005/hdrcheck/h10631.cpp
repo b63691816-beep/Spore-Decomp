@@ -1,2 +1,0 @@
-// eastl/map_SP__cCivilization___unsigned_int_eastl__less_SP__cCivilization____eastl__allocator_.h
-#include "eastl/map_SP__cCivilization___unsigned_int_eastl__less_SP__cCivilization____eastl__allocator_.h"

@@ -1,2 +1,0 @@
-// eastl/fixed_vector_rw__math__fpu__Vector3Template_float_0__100_1_.h
-#include "eastl/fixed_vector_rw__math__fpu__Vector3Template_float_0__100_1_.h"

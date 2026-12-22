@@ -1,2 +1,0 @@
-// eastl/pair_nSPCreatureAnim__creature_static_data_const___unsigned_long_.h
-#include "eastl/pair_nSPCreatureAnim__creature_static_data_const___unsigned_long_.h"

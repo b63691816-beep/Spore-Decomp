@@ -1,2 +1,0 @@
-// eastl/pair_EA__Text__Lexer__IStaticDefinition_char_const__enum_EA__Text__HAlignment__const___EA__83bebb9a.h
-#include "eastl/pair_EA__Text__Lexer__IStaticDefinition_char_const__enum_EA__Text__HAlignment__const___EA__83bebb9a.h"

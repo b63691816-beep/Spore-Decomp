@@ -1,2 +1,0 @@
-// eastl/binary_function_EA__UTFWin__IWindow___EA__UTFWin__IWindow___bool_.h
-#include "eastl/binary_function_EA__UTFWin__IWindow___EA__UTFWin__IWindow___bool_.h"

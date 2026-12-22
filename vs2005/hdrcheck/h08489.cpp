@@ -1,2 +1,0 @@
-// eastl/fixed_vector_enum_rw__graphics__VertexDescriptor__ElementType_16_1_.h
-#include "eastl/fixed_vector_enum_rw__graphics__VertexDescriptor__ElementType_16_1_.h"

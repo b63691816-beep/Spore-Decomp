@@ -1,2 +1,0 @@
-// eastl/pair_unsigned_int_const__EA__UTFWinControls__ImageCursorProvider__ImageCursor_.h
-#include "eastl/pair_unsigned_int_const__EA__UTFWinControls__ImageCursorProvider__ImageCursor_.h"

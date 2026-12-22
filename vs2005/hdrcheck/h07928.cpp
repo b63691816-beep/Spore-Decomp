@@ -1,2 +1,0 @@
-// eastl/binary_function_enum_EA__COM__InterfaceId_enum_EA__COM__InterfaceId_bool_.h
-#include "eastl/binary_function_enum_EA__COM__InterfaceId_enum_EA__COM__InterfaceId_bool_.h"

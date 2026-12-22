@@ -1,2 +1,0 @@
-// SP/AtomicPtr_SP__cSafeLinkNode_SP__cGarbageMan__cGarbageEntry___.h
-#include "SP/AtomicPtr_SP__cSafeLinkNode_SP__cGarbageMan__cGarbageEntry___.h"

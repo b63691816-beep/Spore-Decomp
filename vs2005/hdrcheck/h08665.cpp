@@ -1,2 +1,0 @@
-// eastl/generic_iterator_EA__UTFWin__Renderable2DTextGlyphInfo___void_.h
-#include "eastl/generic_iterator_EA__UTFWin__Renderable2DTextGlyphInfo___void_.h"

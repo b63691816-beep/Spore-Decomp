@@ -1,2 +1,0 @@
-// eastl/pair_wchar_t_const___const_EA__AutoRefCount_EA__XHTML__Resource__IProtocolHandler___.h
-#include "eastl/pair_wchar_t_const___const_EA__AutoRefCount_EA__XHTML__Resource__IProtocolHandler___.h"

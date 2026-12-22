@@ -1,2 +1,0 @@
-// eastl/unary_function_SP__cObstacleManager__cAlphaObjectData_bool_.h
-#include "eastl/unary_function_SP__cObstacleManager__cAlphaObjectData_bool_.h"

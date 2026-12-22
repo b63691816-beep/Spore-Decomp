@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___.h
-#include "eastl/use_first_eastl__pair_void_const___const_SP__cStarMap__StarMapVisual___.h"

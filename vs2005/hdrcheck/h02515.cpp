@@ -1,2 +1,0 @@
-// EA/UTFWin/SerBaseAdapter_cSPUIBehaviorTimeFunctionDampedPeriodic_cSPUIBehaviorTimeFunction_.h
-#include "EA/UTFWin/SerBaseAdapter_cSPUIBehaviorTimeFunctionDampedPeriodic_cSPUIBehaviorTimeFunction_.h"

@@ -1,2 +1,0 @@
-// eastl/copy_impl_0_std__bidirectional_iterator_tag_.h
-#include "eastl/copy_impl_0_std__bidirectional_iterator_tag_.h"

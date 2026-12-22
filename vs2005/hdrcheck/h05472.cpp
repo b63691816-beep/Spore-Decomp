@@ -1,2 +1,0 @@
-// SP/cSPToolStrategy/RegisterToolClasses/__l48/cCOMFactory_SP_SimulatorcSPTurretDefenseMissileWeapon0.h
-#include "SP/cSPToolStrategy/RegisterToolClasses/__l48/cCOMFactory_SP_SimulatorcSPTurretDefenseMissileWeapon0.h"

@@ -1,2 +1,0 @@
-// EA/UTFWin/SerBaseAdapter_cSPUIBehaviorWinInterpolatorShadeColor_cSPUIBehaviorWinInterpolatorBase_.h
-#include "EA/UTFWin/SerBaseAdapter_cSPUIBehaviorWinInterpolatorShadeColor_cSPUIBehaviorWinInterpolatorBase_.h"

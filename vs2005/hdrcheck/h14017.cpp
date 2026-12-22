@@ -1,2 +1,0 @@
-// eastl/vector_cArithmeticaProgram__tLabel_eastl__sp_vector_allocator_.h
-#include "eastl/vector_cArithmeticaProgram__tLabel_eastl__sp_vector_allocator_.h"

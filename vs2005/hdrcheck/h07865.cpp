@@ -1,2 +1,0 @@
-// eastl/binary_function_SP__tSPEditorPaint_SP__tSPEditorPaint_bool_.h
-#include "eastl/binary_function_SP__tSPEditorPaint_SP__tSPEditorPaint_bool_.h"

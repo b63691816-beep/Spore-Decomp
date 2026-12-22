@@ -1,2 +1,0 @@
-// eastl/ListIterator_SP__cPlanetRecord___SP__cPlanetRecord_____SP__cPlanetRecord_____.h
-#include "eastl/ListIterator_SP__cPlanetRecord___SP__cPlanetRecord_____SP__cPlanetRecord_____.h"

@@ -1,2 +1,0 @@
-// eastl/fixed_vector_EA__Audio__ResourceVoiceTemplate__tPlugin_30_1_.h
-#include "eastl/fixed_vector_EA__Audio__ResourceVoiceTemplate__tPlugin_30_1_.h"

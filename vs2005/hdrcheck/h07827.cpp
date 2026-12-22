@@ -1,2 +1,0 @@
-// eastl/binary_function_SP__cAnimatingCreature_const___SP__cAnimatingCreature_const___bool_.h
-#include "eastl/binary_function_SP__cAnimatingCreature_const___SP__cAnimatingCreature_const___bool_.h"

@@ -1,2 +1,0 @@
-// eastl/vector_SP__FunctionalMatch__Constraint_eastl__sp_vector_allocator_.h
-#include "eastl/vector_SP__FunctionalMatch__Constraint_eastl__sp_vector_allocator_.h"

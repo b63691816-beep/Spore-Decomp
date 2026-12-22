@@ -1,2 +1,0 @@
-// eastl/rbtree_enum_SP__cSPBadgeManager__eBadgeEventType_eastl__pair_enum_SP__cSPBadgeManager__eBa_3bbf702e.h
-#include "eastl/rbtree_enum_SP__cSPBadgeManager__eBadgeEventType_eastl__pair_enum_SP__cSPBadgeManager__eBa_3bbf702e.h"

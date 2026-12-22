@@ -1,2 +1,0 @@
-// eastl/vector_SP__cRectAllocator__cNode_eastl__sp_vector_allocator_.h
-#include "eastl/vector_SP__cRectAllocator__cNode_eastl__sp_vector_allocator_.h"

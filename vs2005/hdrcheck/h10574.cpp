@@ -1,2 +1,0 @@
-// eastl/list_SP__cGroupData_spstl__block_allocator_eastl__ListNode_SP__cGroupData__32___.h
-#include "eastl/list_SP__cGroupData_spstl__block_allocator_eastl__ListNode_SP__cGroupData__32___.h"

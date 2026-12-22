@@ -1,2 +1,0 @@
-// eastl/binary_function_enum_SP__eVerbIconCategory_enum_SP__eVerbIconCategory_bool_.h
-#include "eastl/binary_function_enum_SP__eVerbIconCategory_enum_SP__eVerbIconCategory_bool_.h"

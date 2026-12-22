@@ -1,2 +1,0 @@
-// eastl/pair_EA__Text__Lexer__IStaticDefinition_char_const__enum_EA__Text__EmphasisStyle__const____44f45cec.h
-#include "eastl/pair_EA__Text__Lexer__IStaticDefinition_char_const__enum_EA__Text__EmphasisStyle__const____44f45cec.h"

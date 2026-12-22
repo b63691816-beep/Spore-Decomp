@@ -1,2 +1,0 @@
-// EA/UTFWin/SerBaseAdapter_EA__UTFWinControls__ModulateEffect_EA__UTFWinControls__BiStateEffect_.h
-#include "EA/UTFWin/SerBaseAdapter_EA__UTFWinControls__ModulateEffect_EA__UTFWinControls__BiStateEffect_.h"

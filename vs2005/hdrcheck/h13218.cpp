@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_eastl__pair_unsigned_short_unsigned_short__const__EA__Text__Kerning___.h
-#include "eastl/use_first_eastl__pair_eastl__pair_unsigned_short_unsigned_short__const__EA__Text__Kerning___.h"

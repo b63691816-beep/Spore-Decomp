@@ -1,2 +1,0 @@
-// EA/UTFWin/SerAutoRefCountMarshaller_EA__UTFWinControls__IScrollbarDrawable_.h
-#include "EA/UTFWin/SerAutoRefCountMarshaller_EA__UTFWinControls__IScrollbarDrawable_.h"

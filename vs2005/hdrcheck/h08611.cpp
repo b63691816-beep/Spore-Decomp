@@ -1,2 +1,0 @@
-// eastl/generic_iterator_EA__AutoRefCount_SP__cStarRecord__const___void_.h
-#include "eastl/generic_iterator_EA__AutoRefCount_SP__cStarRecord__const___void_.h"

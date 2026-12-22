@@ -1,2 +1,0 @@
-// SP/cSPToolStrategy/RegisterToolClasses/__l58/cCOMFactory_SP_SimulatorcSPDragInputProjectileToolStrategy0.h
-#include "SP/cSPToolStrategy/RegisterToolClasses/__l58/cCOMFactory_SP_SimulatorcSPDragInputProjectileToolStrategy0.h"

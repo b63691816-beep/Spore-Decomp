@@ -1,2 +1,0 @@
-// eastl/vector_nSPSkinner__cMesh__chart_packing_row_eastl__fixed_vector_allocator_96_16_4_0_1___.h
-#include "eastl/vector_nSPSkinner__cMesh__chart_packing_row_eastl__fixed_vector_allocator_96_16_4_0_1___.h"

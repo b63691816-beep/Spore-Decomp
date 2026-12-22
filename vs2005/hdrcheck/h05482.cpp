@@ -1,2 +1,0 @@
-// SP/cSPToolStrategy/RegisterToolClasses/__l93/cCOMFactory_SP_SimulatorcSPMindEraseToolStrategy0.h
-#include "SP/cSPToolStrategy/RegisterToolClasses/__l93/cCOMFactory_SP_SimulatorcSPMindEraseToolStrategy0.h"

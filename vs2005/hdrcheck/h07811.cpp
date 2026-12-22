@@ -1,2 +1,0 @@
-// eastl/binary_function_EA__ResourceMan__Key_EA__ResourceMan__Key_bool_.h
-#include "eastl/binary_function_EA__ResourceMan__Key_EA__ResourceMan__Key_bool_.h"

@@ -1,2 +1,0 @@
-// eastl/pair_eastl__rbtree_iterator_eastl__pair_nSPCreatureAnim__creature_static_data_const___cons_c9e5639e.h
-#include "eastl/pair_eastl__rbtree_iterator_eastl__pair_nSPCreatureAnim__creature_static_data_const___cons_c9e5639e.h"

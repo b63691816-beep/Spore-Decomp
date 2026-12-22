@@ -1,2 +1,0 @@
-// eastl/DequeIterator_SP__cLightingInfoInternal_SP__cLightingInfoInternal___SP__cLightingInfoInternal___4_.h
-#include "eastl/DequeIterator_SP__cLightingInfoInternal_SP__cLightingInfoInternal___SP__cLightingInfoInternal___4_.h"

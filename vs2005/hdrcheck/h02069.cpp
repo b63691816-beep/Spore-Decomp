@@ -1,2 +1,0 @@
-// EA/Text/Lexer/Alternative_EA__Text__Lexer__Character_10__EA__Text__Lexer__Character_13___.h
-#include "EA/Text/Lexer/Alternative_EA__Text__Lexer__Character_10__EA__Text__Lexer__Character_13___.h"

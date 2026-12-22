@@ -1,2 +1,0 @@
-// eastl/pair_unsigned___int64_const__SP__cCollectableItems__cStaticItemInfo_.h
-#include "eastl/pair_unsigned___int64_const__SP__cCollectableItems__cStaticItemInfo_.h"

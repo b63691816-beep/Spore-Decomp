@@ -1,2 +1,0 @@
-// eastl/binary_function_SP__cSPEditorBlock___SP__cSPEditorBlock___bool_.h
-#include "eastl/binary_function_SP__cSPEditorBlock___SP__cSPEditorBlock___bool_.h"

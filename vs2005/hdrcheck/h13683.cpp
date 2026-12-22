@@ -1,2 +1,0 @@
-// eastl/vector_EA__Text__Vertex3D_EA__Allocator__EASTLCoreAllocator_.h
-#include "eastl/vector_EA__Text__Vertex3D_EA__Allocator__EASTLCoreAllocator_.h"

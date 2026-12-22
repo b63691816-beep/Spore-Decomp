@@ -1,2 +1,0 @@
-// eastl/vector_rw__graphics__VertexBuffer___eastl__fixed_vector_allocator_4_32_4_0_1___.h
-#include "eastl/vector_rw__graphics__VertexBuffer___eastl__fixed_vector_allocator_4_32_4_0_1___.h"

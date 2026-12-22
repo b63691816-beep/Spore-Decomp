@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_SP__cCubeMapIndex_const__SP__cPlanetModel__cBoundaryPointInfo___.h
-#include "eastl/use_first_eastl__pair_SP__cCubeMapIndex_const__SP__cPlanetModel__cBoundaryPointInfo___.h"

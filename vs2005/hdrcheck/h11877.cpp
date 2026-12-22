@@ -1,2 +1,0 @@
-// eastl/rb_base_SP__cSPCreatureAnimal___eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__east_b390958b.h
-#include "eastl/rb_base_SP__cSPCreatureAnimal___eastl__pair_SP__cSPCreatureAnimal___const_cSPVector4__east_b390958b.h"

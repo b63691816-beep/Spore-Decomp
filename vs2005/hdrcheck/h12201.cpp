@@ -1,2 +1,0 @@
-// eastl/rbtree_iterator_SP__cEmpire___SP__cEmpire_____SP__cEmpire_____.h
-#include "eastl/rbtree_iterator_SP__cEmpire___SP__cEmpire_____SP__cEmpire_____.h"

@@ -1,2 +1,0 @@
-// eastl/binary_function_SP__cArenaResource___SP__cArenaResource___bool_.h
-#include "eastl/binary_function_SP__cArenaResource___SP__cArenaResource___bool_.h"

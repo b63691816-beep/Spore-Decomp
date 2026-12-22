@@ -1,2 +1,0 @@
-// eastl/map_unsigned_int_EA__AutoRefCount_nSPCreatureAnim__latest_version__animation_static_data___3cc25f82.h
-#include "eastl/map_unsigned_int_EA__AutoRefCount_nSPCreatureAnim__latest_version__animation_static_data___3cc25f82.h"

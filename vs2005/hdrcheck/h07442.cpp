@@ -1,2 +1,0 @@
-// eastl/VectorBase_eastl__pair_unsigned_int_cSPUIShaderProxy__cMaterialParamInfo__eastl__fixed_vec_329669de.h
-#include "eastl/VectorBase_eastl__pair_unsigned_int_cSPUIShaderProxy__cMaterialParamInfo__eastl__fixed_vec_329669de.h"

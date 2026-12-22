@@ -1,2 +1,0 @@
-// EA/UTFWin/SerBaseAdapter_cSPUIStdDrawable_EA__UTFWinControls__StdDrawable_.h
-#include "EA/UTFWin/SerBaseAdapter_cSPUIStdDrawable_EA__UTFWinControls__StdDrawable_.h"

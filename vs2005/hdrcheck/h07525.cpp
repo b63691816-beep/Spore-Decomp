@@ -1,2 +1,0 @@
-// eastl/VectorBase_nSPCreatureAnim__creature_body_wiggle_instance_data_eastl__sp_vector_allocator_.h
-#include "eastl/VectorBase_nSPCreatureAnim__creature_body_wiggle_instance_data_eastl__sp_vector_allocator_.h"

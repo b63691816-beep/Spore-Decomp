@@ -1,2 +1,0 @@
-// eastl/rbtree_iterator_EA__Text__Rectangle_EA__Text__Rectangle___EA__Text__Rectangle___.h
-#include "eastl/rbtree_iterator_EA__Text__Rectangle_EA__Text__Rectangle___EA__Text__Rectangle___.h"

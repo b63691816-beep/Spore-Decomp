@@ -1,2 +1,0 @@
-// SP/cSPToolStrategy/RegisterToolClasses/__l103/cCOMFactory_SP_SimulatorcCropCirclesToolStrategy0.h
-#include "SP/cSPToolStrategy/RegisterToolClasses/__l103/cCOMFactory_SP_SimulatorcCropCirclesToolStrategy0.h"

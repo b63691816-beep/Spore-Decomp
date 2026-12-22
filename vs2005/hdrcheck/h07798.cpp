@@ -1,2 +1,0 @@
-// eastl/binary_function_EA__AutoRefCount_SP__cSPCreatureCitizen__EA__AutoRefCount_SP__cSPCreatureC_50545421.h
-#include "eastl/binary_function_EA__AutoRefCount_SP__cSPCreatureCitizen__EA__AutoRefCount_SP__cSPCreatureC_50545421.h"

@@ -1,2 +1,0 @@
-// rw/SimpleVector_rw__core__arena__ArenaSectionSubreferencesRecord_.h
-#include "rw/SimpleVector_rw__core__arena__ArenaSectionSubreferencesRecord_.h"

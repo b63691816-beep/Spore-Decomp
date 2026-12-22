@@ -1,2 +1,0 @@
-// eastl/pair_EA__AutoRefCount_EA__UTFWin__IWindow__const__eastl__vector_EA__AutoRefCount_SP__cSPEd_d06f782c.h
-#include "eastl/pair_EA__AutoRefCount_EA__UTFWin__IWindow__const__eastl__vector_EA__AutoRefCount_SP__cSPEd_d06f782c.h"

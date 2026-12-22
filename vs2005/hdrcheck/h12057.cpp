@@ -1,2 +1,0 @@
-// eastl/rbtree_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___eastl__pair_EA__Auto_a4e629fa.h
-#include "eastl/rbtree_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___eastl__pair_EA__Auto_a4e629fa.h"

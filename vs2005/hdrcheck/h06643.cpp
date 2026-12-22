@@ -1,2 +1,0 @@
-// eastl/ListIterator_EA__Text__Font___EA__Text__Font_____EA__Text__Font_____.h
-#include "eastl/ListIterator_EA__Text__Font___EA__Text__Font_____EA__Text__Font_____.h"

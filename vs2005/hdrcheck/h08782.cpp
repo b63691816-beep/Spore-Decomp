@@ -1,2 +1,0 @@
-// eastl/generic_iterator_SP__cTribeDisplayStrategy__cTargetedNPCEffectInfo___void_.h
-#include "eastl/generic_iterator_SP__cTribeDisplayStrategy__cTargetedNPCEffectInfo___void_.h"

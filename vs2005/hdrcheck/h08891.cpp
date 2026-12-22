@@ -1,2 +1,0 @@
-// eastl/generic_iterator_nSPCreatureAnim__creature_mesh_instance_data__mesh_data__bone___void_.h
-#include "eastl/generic_iterator_nSPCreatureAnim__creature_mesh_instance_data__mesh_data__bone___void_.h"

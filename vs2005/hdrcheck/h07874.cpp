@@ -1,2 +1,0 @@
-// eastl/binary_function_eastl__basic_string_wchar_t_eastl__allocator__const__wchar_t___bool_.h
-#include "eastl/binary_function_eastl__basic_string_wchar_t_eastl__allocator__const__wchar_t___bool_.h"

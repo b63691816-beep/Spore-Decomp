@@ -1,2 +1,0 @@
-// eastl/rbtree_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int__eas_cb1dddfe.h
-#include "eastl/rbtree_eastl__pair_nSPCreatureAnim__latest_version__animation_static_data_const___int__eas_cb1dddfe.h"

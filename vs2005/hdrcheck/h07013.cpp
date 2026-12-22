@@ -1,2 +1,0 @@
-// eastl/VectorBase_EA__UTFWin__Renderable2DPart_eastl__fixed_vector_allocator_12_16_4_0_1___.h
-#include "eastl/VectorBase_EA__UTFWin__Renderable2DPart_eastl__fixed_vector_allocator_12_16_4_0_1___.h"

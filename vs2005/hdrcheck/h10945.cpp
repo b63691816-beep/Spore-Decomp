@@ -1,2 +1,0 @@
-// eastl/pair_EA__Text__Lexer__IStaticDefinition_wchar_t_const__enum_EA__XHTML__Style__ListStyleTyp_0c9477b0.h
-#include "eastl/pair_EA__Text__Lexer__IStaticDefinition_wchar_t_const__enum_EA__XHTML__Style__ListStyleTyp_0c9477b0.h"

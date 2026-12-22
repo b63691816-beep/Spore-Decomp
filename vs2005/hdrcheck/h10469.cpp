@@ -1,2 +1,0 @@
-// eastl/less_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const____.h
-#include "eastl/less_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const____.h"

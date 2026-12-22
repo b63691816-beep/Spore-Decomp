@@ -1,2 +1,0 @@
-// eastl/binary_function_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__b0959c08.h
-#include "eastl/binary_function_eastl__basic_string_char_eastl__allocator__eastl__basic_string_char_eastl__b0959c08.h"

@@ -1,2 +1,0 @@
-// eastl/ListIterator_SP__cVignetteManager__tVignetteInstance_SP__cVignetteManager__tVignetteInstan_90195dfd.h
-#include "eastl/ListIterator_SP__cVignetteManager__tVignetteInstance_SP__cVignetteManager__tVignetteInstan_90195dfd.h"

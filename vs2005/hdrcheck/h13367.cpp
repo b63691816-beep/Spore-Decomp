@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_unsigned_int_const__cSPUIMinimapWin__cIconInfo___.h
-#include "eastl/use_first_eastl__pair_unsigned_int_const__cSPUIMinimapWin__cIconInfo___.h"

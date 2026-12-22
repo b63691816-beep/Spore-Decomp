@@ -1,2 +1,0 @@
-// eastl/VectorBase_eastl__vector_EA__AutoRefCount_SP__cSpatialObject__eastl__sp_vector_allocator___55211a16.h
-#include "eastl/VectorBase_eastl__vector_EA__AutoRefCount_SP__cSpatialObject__eastl__sp_vector_allocator___55211a16.h"

@@ -1,2 +1,0 @@
-// eastl/ListIterator_SP__cCropCircleData_SP__cCropCircleData___SP__cCropCircleData___.h
-#include "eastl/ListIterator_SP__cCropCircleData_SP__cCropCircleData___SP__cCropCircleData___.h"

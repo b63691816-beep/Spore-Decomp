@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_SP__cMWModel___const_SP__cProjectedFootprint___.h
-#include "eastl/use_first_eastl__pair_SP__cMWModel___const_SP__cProjectedFootprint___.h"

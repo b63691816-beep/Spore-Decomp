@@ -1,2 +1,0 @@
-// eastl/VectorBase_EA__XHTML__Layout__PickingContext__IndexTranslation_eastl__fixed_vector_allocat_52a06503.h
-#include "eastl/VectorBase_EA__XHTML__Layout__PickingContext__IndexTranslation_eastl__fixed_vector_allocat_52a06503.h"

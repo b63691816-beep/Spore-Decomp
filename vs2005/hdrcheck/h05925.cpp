@@ -1,2 +1,0 @@
-// SP/cUnionType_SP__cGraphicsResourceFactory__cArenaLoadState_SP__cUnionType_SP__cGraphicsResou_fb90204d.h
-#include "SP/cUnionType_SP__cGraphicsResourceFactory__cArenaLoadState_SP__cUnionType_SP__cGraphicsResou_fb90204d.h"

@@ -1,2 +1,0 @@
-// eastl/vector_EA__Swarm__cModelEffect__cAnimationInfo_eastl__sp_vector_allocator_.h
-#include "eastl/vector_EA__Swarm__cModelEffect__cAnimationInfo_eastl__sp_vector_allocator_.h"

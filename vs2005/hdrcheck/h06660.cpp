@@ -1,2 +1,0 @@
-// eastl/ListIterator_SP__cGroupData_SP__cGroupData___SP__cGroupData___.h
-#include "eastl/ListIterator_SP__cGroupData_SP__cGroupData___SP__cGroupData___.h"

@@ -1,2 +1,0 @@
-// eastl/ListIterator_EA__AutoRefCount_SP__cSPCreatureAnimal__EA__AutoRefCount_SP__cSPCreatureAnima_7f49ea5b.h
-#include "eastl/ListIterator_EA__AutoRefCount_SP__cSPCreatureAnimal__EA__AutoRefCount_SP__cSPCreatureAnima_7f49ea5b.h"

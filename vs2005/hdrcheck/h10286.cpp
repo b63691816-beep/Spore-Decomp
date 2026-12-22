@@ -1,2 +1,0 @@
-// eastl/intrusive_list_iterator_SP__cGCParticle_SP__cGCParticle___SP__cGCParticle___.h
-#include "eastl/intrusive_list_iterator_SP__cGCParticle_SP__cGCParticle___SP__cGCParticle___.h"

@@ -1,2 +1,0 @@
-// eastl/map_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___EA__AutoRefCount_nSPCre_54af47de.h
-#include "eastl/map_EA__AutoRefCount_nSPCreatureAnim__creature_static_data_const___EA__AutoRefCount_nSPCre_54af47de.h"

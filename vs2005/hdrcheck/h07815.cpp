@@ -1,2 +1,0 @@
-// eastl/binary_function_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphCache__GlyphInfo_bool_.h
-#include "eastl/binary_function_EA__Text__GlyphCache__GlyphInfo_EA__Text__GlyphCache__GlyphInfo_bool_.h"

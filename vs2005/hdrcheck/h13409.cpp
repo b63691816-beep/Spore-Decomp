@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_unsigned_short_const__EA__Text__PolygonGlyphPtr___.h
-#include "eastl/use_first_eastl__pair_unsigned_short_const__EA__Text__PolygonGlyphPtr___.h"

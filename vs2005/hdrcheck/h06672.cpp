@@ -1,2 +1,0 @@
-// eastl/ListIterator_SP__cTelemetryItem_SP__cTelemetryItem_const___SP__cTelemetryItem_const___.h
-#include "eastl/ListIterator_SP__cTelemetryItem_SP__cTelemetryItem_const___SP__cTelemetryItem_const___.h"

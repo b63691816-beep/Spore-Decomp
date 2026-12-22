@@ -1,2 +1,0 @@
-// eastl/use_first_eastl__pair_unsigned_int_const__eastl__vector_SP__cVignette_eastl__sp_vector_all_2bb84efe.h
-#include "eastl/use_first_eastl__pair_unsigned_int_const__eastl__vector_SP__cVignette_eastl__sp_vector_all_2bb84efe.h"

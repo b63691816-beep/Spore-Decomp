@@ -1,2 +1,0 @@
-// SP/cGamePersistenceManager/InitGonzagoSubsystem/__l13/cCOMFactory_SP_SimulatorcHappinessManager__DEPRECATED0.h
-#include "SP/cGamePersistenceManager/InitGonzagoSubsystem/__l13/cCOMFactory_SP_SimulatorcHappinessManager__DEPRECATED0.h"

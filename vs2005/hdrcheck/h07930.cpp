@@ -1,2 +1,0 @@
-// eastl/binary_function_enum_SP__cSPBadgeManager__eBadgeEventType_enum_SP__cSPBadgeManager__eBadge_1c7787c2.h
-#include "eastl/binary_function_enum_SP__cSPBadgeManager__eBadgeEventType_enum_SP__cSPBadgeManager__eBadge_1c7787c2.h"

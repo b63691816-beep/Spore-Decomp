@@ -1,2 +1,0 @@
-// eastl/vector_EA__Callstack__MapFileGCC3__EntryPair_eastl__sp_vector_allocator_.h
-#include "eastl/vector_EA__Callstack__MapFileGCC3__EntryPair_eastl__sp_vector_allocator_.h"

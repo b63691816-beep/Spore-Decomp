@@ -1,2 +1,0 @@
-// eastl/intrusive_list_iterator_SP__cLightingInfoInternal_SP__cLightingInfoInternal___SP__cLightin_7137032f.h
-#include "eastl/intrusive_list_iterator_SP__cLightingInfoInternal_SP__cLightingInfoInternal___SP__cLightin_7137032f.h"

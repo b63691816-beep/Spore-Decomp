@@ -1,2 +1,0 @@
-// eastl/iterator_std__forward_iterator_tag_SP__cWorldEvent_int_SP__cWorldEvent___SP__cWorldEvent___.h
-#include "eastl/iterator_std__forward_iterator_tag_SP__cWorldEvent_int_SP__cWorldEvent___SP__cWorldEvent___.h"

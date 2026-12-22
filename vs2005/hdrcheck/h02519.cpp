@@ -1,2 +1,0 @@
-// EA/UTFWin/SerBaseAdapter_cSPUIBehaviorWinEventBase_cSPUIBehaviorEventBase_.h
-#include "EA/UTFWin/SerBaseAdapter_cSPUIBehaviorWinEventBase_cSPUIBehaviorEventBase_.h"

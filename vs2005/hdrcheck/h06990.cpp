@@ -1,2 +1,0 @@
-// eastl/VectorBase_EA__Text__TextureInfo___eastl__sp_vector_allocator_.h
-#include "eastl/VectorBase_EA__Text__TextureInfo___eastl__sp_vector_allocator_.h"

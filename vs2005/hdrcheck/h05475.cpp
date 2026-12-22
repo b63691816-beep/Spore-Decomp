@@ -1,2 +1,0 @@
-// SP/cSPToolStrategy/RegisterToolClasses/__l63/cCOMFactory_SP_SimulatorcSPDeepSpaceProjectileToolStrategy0.h
-#include "SP/cSPToolStrategy/RegisterToolClasses/__l63/cCOMFactory_SP_SimulatorcSPDeepSpaceProjectileToolStrategy0.h"

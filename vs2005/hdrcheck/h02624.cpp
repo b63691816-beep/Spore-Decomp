@@ -1,2 +1,0 @@
-// EA/UTFWin/SerStructAdaptor_EA__UTFWinControls__FrameDrawable__BorderState_.h
-#include "EA/UTFWin/SerStructAdaptor_EA__UTFWinControls__FrameDrawable__BorderState_.h"
