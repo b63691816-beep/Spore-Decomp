@@ -1,5 +1,0 @@
-#include "compat.h"
-#include "EA/AutoRefCount_SP__cTerrainMapUint8_.h"
-#include "SP/cPlanetEffectsMap8Lerp.h"
-#include "SP/cPlanetEffectsMap8Thresholded.h"
-#include "SP/cPlanetEffectsMapBase.h"
